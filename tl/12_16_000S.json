@@ -1,0 +1,895 @@
+{
+ "file": "12_16_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Here's to our victory, men! Cheers!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Ukon's Cohort",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Cheeeeers!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "The inn's dining hall fills with laughter and\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "jovial chatter, giving it a pleasant ambience.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "After the Tatari arrived...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Once it digested the body of the Boro-Gigiri, it\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "quietly slunk away back into its cave.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "From what I've been told, they're loath to come out\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "of their pits, so we shouldn't have to worry.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "And Ukon's company cleaned up the rest of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "gigiri, so...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Travelers can use that mountain pass without any\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "danger, now.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Come now, drink up.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "It's nice to drink and relax like this.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Upon hearing of our victory, the innkeeper broke\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "out some of her best sake to share with everyone.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I had to water it down to be able to drink it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "It's good straight, yeah, but I shouldn't get\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "wasted.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "It's got a peculiar flavor, but it's not bad.\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Just... distinct.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "I wash down a bite of amamunii with the sake as\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "I watch the crowd.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Meanwhile, Kuon has been sitting next to me staring\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "into her cup, not saying a word.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "What's wrong? Not to your liking?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "It's not that it's bad--a little strong, maybe,\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "but...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "At a time like this, it'd be nice to have some\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "mead around.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Despite her disappointed tone, Kuon goes on eating\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "and drinking heartily all the same.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Hey, you kids drinkin' up?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Ukon makes his way over with a particularly...\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "intimidatingly sized cup, his face already red.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "C'mon, why don't you join us instead of lurking in\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "the corner over here?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "You're the stars of this party, after all. Nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "wrong with soaking in the attention a little, huh?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "I'll pass. I'm not too eager to sit in the middle\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "of a crowd of sweaty guys.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Same here. I'm... not really a crowd person.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Ahahaha! You really are something, y'know that,\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "kid? Your plan went off without a hitch!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "That... really wasn't enough to call a \"plan.\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "I was playing things pretty off-the-cuff.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "That's just fine.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "You came up with it under pressure and executed,\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "and got results. It's impressive, staying cool\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "like that.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Most guys in your situation would've buckled or\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "panicked, not scheme a way out.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "You're overpraising me.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "I don't know if you're being modest or this is just\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "how you are, but I'm liking you more an' more.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Though, hey, full disclosure--I admit I was pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "worried by how much the hike wore you out.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Guh... Not like I have a leg to stand on with that.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "And you shone back there, too, missy.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Me?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Yeah. If you hadn't lured that Tatari out of its\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "lair, it all would've been for nothing.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "I didn't think you'd actually pull it off!\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Color me surprised you did something so\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "reckless.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Honestly, when you came up with that plan, I thought\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "you were joking to lighten the mood.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Was it that reckless?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "C'mon, now. If I'd told you to do what she did,\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "would you be able to carry out that order?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "No, I'd tell you it's impossible...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Kuon having to pull me along the first time we ran\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "rises in my mind.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "I sure as hell couldn't run like that, that's for\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "sure.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Ahaha, I'm just a little nimble, that's all.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "I see. We'll leave it at that, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Anyway! The gigiri extermination was a success\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "thanks to you two joining us.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Please accept my gratitude.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Ukon bows deeply.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "C'mon, you're giving us too much credit...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Friendsh, Yamatansh, COUNTRYmen! Exschlude your\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "DEARESHT Maroro nnnot from your rrrevelsh...\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "What SHAY ye?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Ha! And here's our other conquering hero.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "A white shadow, its face fast becoming a fearful\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "red, comes wriggling across toward us.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Oh ho HO! Dosht thou partake of mmmosht SHWEET\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "libations? Come, wet thy shpirit with SHMOOTHESHT\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "sake.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Urk. He reeks of booze...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Since he killed the bulk of the gigiri with his\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "magic, Maroro's being hailed as a hero, too.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "He's being poured drink after drink, and keeps\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "accepting. Guy's already drunk as a fish.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Accoladesh and bonush pay alike FLING themshelves\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "upon my person thanksh to your aid! Nyoho HO!",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Thanks, but I didn't really... do anything that\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "warrants a whole lot of praise.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Ah, ah, pray silence thy proteshts! Th'art SHUCH\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "a hhhumble man, Mashter Haku, truuuuly.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Maroro prods my cheek with his finger. Please,\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "please leave me alone.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "ForSHOOTH, thou nnnnurshed me to health through\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "our journey'sh perils, and protected me from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "loathshome gigiri.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Thou art my BOSHOM friend, Mashter Haku.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Now I'm his \"bosom friend.\" Great. I've ascended\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "the ranks in his eyes.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "And now he's totally attached to me. Cripes.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Hey, missy. Weren't you saying something about\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "heading for the capital?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Mm. We're planning to leave first thing tomorrow.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Meanwhile, Kuon and Ukon have moved on to a\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "completely different subject.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Hey. You two. Help me out, here.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Gonna do more sightseeing while you're there?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "There's that, but... it's more to find a job for\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Haku, I think.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "The kid, huh? So he's not your attendant after all?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Wh--Who's an attendant? She's taking care of me\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "because I was an AMNESIAC LOST IN THE MOUNTAINS.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Ha! Wouldn't it be better for appearances' sake,\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "though? And what's this about having amnesia?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "I don't even remember my own name. \"Haku\" is an\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "alias Kuon gave me.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Since I've accepted looking after him, it's my duty\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "to see him become safely independent.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "And because he's not really suited to physical labor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "I thought we'd try our luck in the capital.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Fortunately, he's quite a wise person.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Ukon takes a gulp from his cup, downing its contents\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "in one go. He places the empty cup on the table.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Aahh. Well, if that's the case, why don't you come\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "along with us?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "To the capital, you mean?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Yeah. We originally came out here to pick up some\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "cargo and escort it back to the capital.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Since the cargo got delayed, I decided to take up\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "the gigiri job, and then...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Well, we know how that turned out.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Ukon's expression grows slightly distant.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "I've got no choice but to leave the incapacitated\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "here in the village, so we're down a few men.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "And if you join up with us, you'll be paid, 'course.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Kuon would be coming onboard as an apothecary, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "the kid... Well, I guess \"consultant\" works for you.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "It's good money. We've got plenty of funds from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "reward for the gigiri hunt, after all.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Aren't you worried, kid? Traveling alone with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "delic--fragi--vuln--...alone with a young lady?",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Why did you keep correcting yourself just now,\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "I wonder?",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Didn't mean anything by it, promise. Two people\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "could get outnumbered easily, that's all.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "It's safer to travel with more companions. More\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "fun, too. What d'you say?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Mm...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Thanks for the offer, but I think we'll have to\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "respectfully decline.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Aw, come on. How come?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "With the number of men you brought with you, that\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "cargo must be something pretty valuable.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Hm. Yeah, I guess you could say that.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "With that in mind, the risk of a bandit attack on\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "your company to get to the cargo is too high.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Oh, no, the cargo's guards'll be augmenting our\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "numbers. No bandit would be dumb enough to try it.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "But I won't make a pest of myself asking you about\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "it. Just think it over, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "With that, Ukon returns to the throng of the party.",
+   "pt": ""
+  }
+ ]
+}

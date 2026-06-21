@@ -1,0 +1,2260 @@
+{
+ "file": "19_05_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Well, not everything went the way I planned it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "but... we did all right in the end...!\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Right?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "I suppose in this case, we may have done too\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "good of a job... so to speak.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "They could be suspicious of us now, as a result.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Crap. If that's true, this could be pretty bad...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "A while after fram--uh, taking down the bandits,\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Oshtor called us to his manor for \"something\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "important.\"",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Something about the way he worded it...\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "This definitely doesn't feel like another\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "undercover mission.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Then, does that mean...?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "I apologize for making you wait.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "After a little while, Oshtor arrives and takes\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "a seat.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "So, what's up? Did they find out about the\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "operation or something?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Operation...? Oh, no. That is not the case.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Although I daresay it may be better for you\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "if they had.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Well, being that you all saved the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "princess, you pleased a certain individual of\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "distinction.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "They would extend their thanks personally.\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "I am to escort you to them as the group's\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "representative.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "An individual of distinction...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Who's this?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "You don't mean...?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Correct... The Mikado himself.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "The Mikado... The god incarnate that rules\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Yamato...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "You're... joking, right? He wants to see me?\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Just a regular old commoner...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Whether you're a \"regular old commoner\"...\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "is a discussion for another time.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "You saved the imperial princess and caught her\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "kidnappers. It is little wonder my liege is\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "pleased.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "In other words, you may have accomplished your\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "task perhaps a little too perfectly.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "So. That is how the matter currently stands.\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "I am afraid I must ask you to accompany me\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "to the palace.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "H-Hold on a sec. You can't be serious! I can't\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "go somewhere like that! That's way too\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "stressful!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "My liege wishes to present your reward directly.\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "It is the highest honor for a citizen of Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "A reward from the most powerful person in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "country!? That's gonna be nothing but trouble!",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "I was expecting a reaction like this... but\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I'm afraid refusing this invitation is not an\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "option.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "My liege issued an imperial order.\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Should you reject it, I am afraid I cannot\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "guarantee your safety.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "What, I'd be executed for insubordination to\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "the emperor or something?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "No. In fact, it would likely not anger my liege\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "in the slightest.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "The citizenry of Yamato, however...\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "To them, the Mikado is akin to the sun.\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Absolute and immutable.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "To refuse the gratitude of such a ruler...\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "I am sure many would see it as grave insult\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "to the throne.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "And I am sure you can imagine what the inevitable\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "consequences would be.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Should someone try to assassinate you, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "people--perhaps even the guards may turn\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "a blind eye.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "In all honesty, even I would have a difficult\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "time ensuring your safety.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "This is so unfair...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "That is what it means to disobey the Mikado.\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "And... I suggest you do not feign illness to\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "escape your obligations.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "I would be forced to cut you down on the spot\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "for attempting to deceive my liege, in that\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "case.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "H-Hey! Y-You can't just say that so nonchalantly!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "I am sorry. But as your friend and ally, I believe\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "I must give you the truth in its entirety.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Then would you at least act like you're\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "ACTUALLY sorry?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Now then. I hope you understand your situation\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "and standing. The carriage awaits us out front.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Ah... Before your audience, you will change into\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "clothes I have prepared. Consider them a gift.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "As Oshtor rises, multiple soldiers rush into the\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "room from both sides and grab me by the arms.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Wait--!? H-Hey, Kuon! Don't just sit there,\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "do someth--",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I look desperately over to Kuon, to try and get\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "some help.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "...Where the hell did she go!?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Lady Kuon left a little while ago.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Sh-She just made a run for it...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "All my struggling amounts to nothing as the\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "soldiers haul me outside the room.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Our guest from afar, Sir Haku, has arrived!",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "I didn't have enough time to straighten out the\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "clothes. I'm all puffed up as I exit the\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "carriage.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "I feel like a clown...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "I look towards the throne. Both sides of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "path are lined by pompous-looking guys.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "I just stand there, clueless. Oshtor, standing\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "at my side, murmurs under his breath for me.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Just do as I do. Walk forward, head down, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "kneel when I do when we arrive before the\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "throne.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "When my liege bids you raise your head, do so.\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Answer honestly, and graciously accept your\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "reward. Simple.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "So do I ask for a brain, a heart, or courage?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Eh, nothing. Obligatory joke.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Well, you needn't be so nervous.\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Just act as your usual brazen self.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "My liege is well aware that you are but a common\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "citizen. Minor breaches of etiquette are fine,\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "and even expected.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "In truth, attempting to keep up some facade or\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "groveling may only sour his impression of you.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "His comments hanging in the air, Oshtor begins\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "moving forward, and I follow suit.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "We both arrive before the throne, and kneel.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "It is an honor to be in your presence, my liege.\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "I trust all is well.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "By your command, I, Oshtor, have brought before\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "you the man you desired an audience with.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "...So the man at your side would be Haku?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "After a short silence, his voice echoes across\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "the audience hall once more.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "I would look upon your face.\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "You may raise your head.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Yes, sir...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "At those words, I slowly lift my head.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "I look up to the throne to see an old man seated\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "there, his face hidden. The Mikado, I presume.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "...More normal than I expected. With all the\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "\"akin to a god\" stuff, I expected someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "more... godly.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "But my train of thought comes to an abrupt halt\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "when I see the face of the young woman standing\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "next to him.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "...Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "H-Honoka...?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "The woman standing there is, without a doubt,\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Honoka.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "What... What's she doing here...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Why is she standing next to the Mikado...?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "I snap back to reality, realizing the Mikado\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "is calling my name.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Haku... is something the matter?\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Perhaps there is something on my face?",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "N-No, not at all.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Is he going senile or something?\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "I can't see his face in the first place...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "This is hardly the time to say I think I know\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "the woman beside him. I'd sound like I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "hitting on her.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "I-I just... I've got a strange feeling we've met\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "somewhere before.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "All officials",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "I try and improvise, but it sounds like I hit\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "a landmine. I feel the air in the hall freeze,\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "but--",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Hohoho... It has been some time since I have\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "appeared in public, but paintings and such do\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "exist.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "I am certain you must have encountered one such\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "depiction.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Y-Yes, probably.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "The tension in the hall fades a little with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Mikado's words, but my questions remain...",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "What does this mean? Is she the same person?\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Maybe they just look alike? Are they sisters?",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Still, I can't say anything careless in front\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "of the Mikado. Just have to keep my mouth shut.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Now then, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "I have heard that it was by your brave actions\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "that my daughter is safe. My gratitude knows\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "no bounds.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "I do not deserve such praise, sir...",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "You have performed admirably. For your\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "accomplishments, I bestow upon you a worthy\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "reward.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Mikado gives a small nod to Honoka, as if to\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "signal her.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Grant it to him.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Honoka gives a deep bow to the Mikado.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Suddenly, I hear music begin to play from\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "somewhere.",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "An elegant and entrancing tune...",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Then two figures gracefully land before me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "like they just flew in somehow.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "These two...",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "It's that mysterious duo... the ones from\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "before, with the aperyu.",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "What are these two doing he--",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Mysterious duo",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "They stand utterly still, back to back... and\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "suddenly, like breaking a spell, they raise\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "their arms.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "They fluidly shift in opposite directions, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "sway their arms and hips to the music's rhythm.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "They gradually lower their arms in time with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "music, and they begin to take steps away from\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "me.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Facing each other, they leap into the air.\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "The aperyu are cast off, fluttering in the air\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "behind them.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Huh--!?",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "They're... girls?",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "They're both stunning. Their faces look almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "sculpted... like a master artisan's finest\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "work.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Their hair glimmers like silk under light,\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "and their smooth skin looks as delicate as\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "porcelain.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "They might be twins... They have identical faces.\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "But their skin tone differs--one fair, one dark.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "They seem to be making some sign with their\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "fingers as they spin around me in their flowing\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "dance.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "I can only stand there mutely, entranced by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "sight.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Their movements quicken as the tempo does.\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Sweat glistens and sparkles in jewels on their\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "skin.",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "They revolve and sway, switching sides again\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "and again until they finally stop right in front\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "of me.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "And as they both kneel before me, the music\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "stops.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Mysterious duo",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Wh-What is...\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "What is going on here...?",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "What are these two doing here...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "I thought he was going to give me a reward\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "or something.",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "This shall be your reward.\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "You may do as you please with them.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "All officials",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Do as I please...?",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "The two of them look up, meeting my eyes with\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "keen stares.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Uruuru.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Beside me is my sister Uruuru.\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "My name is Saraana.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "I feel something oddly... moist and soft\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "on my feet.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "I look down to find the two of them have\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "prostrated themselves to kiss my feet.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "To mark our oath.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "We hereby swear upon this oath,\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "and offer to you everything that we are.",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "Eternal loyalty to our Master.",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "You mean...",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "From this moment on, those two belong to you--\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "body, mind, and soul.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Command them as you see fit. You may treat them\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "with care, or toy with them to satisfy your\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "own desires. You will be denied nothing.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "H-Hold on. This is a little--",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "I thank you, Haku, for time well spent.\\n",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "I look forward to our next meeting.",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Honoka bows quietly at the Mikado's words,\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "and slowly pushes the throne away.",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "Looks like that throne is really an elaborate\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "wheelchair. It glides smoothly toward the back.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "As Honoka leaves, she quickly turns to me.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Please take good care of my daughters.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "...HUH!?",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "Wha--!? Dau--!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "Your daughters!?",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "Her only reply is a smile, and she returns to\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "pushing the wheelchair. The two disappear into\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "the back.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Hey, wait--",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "I rise, calling to them without thinking.",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "But this time, there is no protest, no outcry.\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "The hall remains deadly silent.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "It is time to depart.",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "Huh? But... what about...?",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "We should hurry.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Oshtor sharply looks back--some kind of signal.\\n",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "A clamor begins rippling through the grand\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "hall...",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "Wh-What is the meaning of this!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "H-H-How can an insignificant little boy like\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "him--!?",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "He may have rescued Her Highness, but even so...",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "Granting him the kamunagi? What is my liege\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "thinking...? Or is he truly worthy of such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "gift...?",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "Absolutely right! What in the world is my liege\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "thinking!? This is unforgivable!",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "Silence!",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "Nyergh...!?",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "Unforgivable, you say? And why would the Mikado\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "ever need the forgiveness of offal like you?",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "You dare question the authority of our liege,\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "insolent fool!? You will know your place!",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "Nyeh... H-H-How dare you challenge me--",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "And what of it? Have you deluded yourself into\\n",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "thinking you're special in any way?",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "You disgrace the name of the Eight Pillar\\n",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Generals.",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "Nyarrrrgh...",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Please, not here. We are in the audience hall...\\n",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "I do sympathize, but we must keep our composure.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "Hmhmhm... A mere commoner, gifted with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "Kamunagi of Chains...? What sort of joke is\\n",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "this?",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "Now... I must say, that was quite unexpected.\\n",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "You seem destined to have a strange life indeed.",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "So all that stuff that just happened... that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "not normal?",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "I would have thought it impossible. Even saving\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "the princess should not mark you as worthy of\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "the Kamunagi of Chains.",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Impossible. So they're that big a deal...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Actually, you know what? Don't tell me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Don't wanna know.",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "They are the Kamunagi of Chains, and daughters\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "of High Priestess Lady Honoka--her successors.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "Would you listen to me for once!?",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "They come from a long line of kamunagi of\\n",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "incomparable power... called upon only in\\n",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "dire need.",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "There are some rare cases in which they are\\n",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "bestowed upon another, but only to those of\\n",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "great standing.",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "Not only that, but these two hold special\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "meaning as the Kamunagi of Chains...",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "Chains...? I don't really get it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "What does that mean?",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "I have not the slightest clue. I cannot hope to\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "fathom the depths of my liege's wisdom.",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "However, one thing remains certain.\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "In this, my liege has truly acknowledged your\\n",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "abilities.",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "You've got to be kidding...",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "I would not say such a thing in jest.",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "In the long history of Yamato, none have ever\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "received such honor as you did moments ago.",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "It is equal to receiving a gift of land from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "Mikado. Words do not do the honor justice.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "It would also appear that you have caught the\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "eyes of us figureheads of the nation... for\\n",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "better or for worse.",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "So there's going to be trouble up ahead,\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "is your point...",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "I did say you are fated for a strange life.",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "I can tell from Oshtor's smile that the subtext\\n",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "is \"just give up and accept it.\"",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "Urgh... how did it end up like this...?",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "Just one problem after another, but not much\\n",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "we can do about it. Next on the list is--",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "What the hell am I supposed to do with these two?",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "Returning them... is out of the question.\\n",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "I'd get eaten alive. This kamunagi-whatever\\n",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "crap...",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "The hell is that guy thinking, giving me these\\n",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "two? And on top of that, they're Honoka's\\n",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "daughters...",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "God, her DAUGHTERS... Even her just being there\\n",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "was a shock, but she has daughters this old too?",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "Welcome back, Haku. So, what about this reward?\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "A gift from the Mikado must be quite something,\\n",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "I'd think.",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "And... unfortunately... Kuon and the others were\\n",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "waiting for me at the gate.",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "Oh, Kuon. Well, the reward was, uh...",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "Not jewels or fine pottery... Too mundane!\\n",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "It has to be something special... Hee hee,\\n",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "what IS it?",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "Kuon dashes forward, a curious smile on her face,\\n",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "but then she stops with her brow furrowed.",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "And, ah... Who are they?",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Kuon points at the two girls leaning on me...\\n",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "and dressed in rather revealing clothing.",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "His gaze wavers.",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "Is something the matter, Master?",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "Mas... ter?",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "Well, uh. How do I put this...\\n",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "The Mikado kinda said I can have them.",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "Have them?",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "As a reward.",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "...Reward.",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "These two... are the reward?",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "We now belong to our Master.",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "We have just recently become our Master's\\n",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "flesh puppets. Uruuru and Saraana.\\n",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "A pleasure to meet you.",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "Bfwrfh!?",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "From awakening until sleep.",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "To bed, bathe, and even matters of the toilet.\\n",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "We shall take care of all your needs.",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "Our purpose.",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "Anything our Master orders, we will do. Anything.\\n",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "If he desires, we will @@ or ** or even %%\\n",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "his &&.",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "For that is the sole purpose of our existence.",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "N-No, that's not--",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "What the hell are these girls saying!?",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "...You disgust me.",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "Those eyes... She's looking at me like I'm a\\n",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "maggot--no, lower...",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "Hee hee. Well now, love, looks like you've got\\n",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "yourself a little harem here. Marvelous work.",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "That's not it at all! I didn't ask for this,\\n",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "OK? I can't just refuse a gift from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "Mikado!",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "I guess you're right. You couldn't have helped\\n",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "it.",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "Something about her smile is...\\n",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "kinda scaring me.",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "I-I believe in you, Sir Haku...",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "I-I believe that... that you are not that sort\\n",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "of person... I believe in you...",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "...Somehow, it's Rulutieh's reaction that\\n",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "stings the most...",
+   "pt": ""
+  }
+ ]
+}

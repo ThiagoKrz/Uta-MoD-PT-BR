@@ -1,0 +1,735 @@
+{
+ "file": "20_18_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Messenger",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "R-Reporting! Our forces in the south are--",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Messenger",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Ngh...!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "What... of our forces in the south?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Messenger",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "S-Sir... O-Our forces in the south... have\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "begun their retreat to regroup...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Oh...? Was I not recently told that our forces\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "had the upper hand just a short while ago?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Or did I perhaps mishear...?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Messenger",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "M-Moments after the report, an army led by a\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "masked commander appeared, and our soldiers\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "were--Gyaaaakh!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "The messenger cannot finish his report.\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Gundhurua knocks him down with a vicious blow\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "to the face.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "One must remember to relay reports correctly.\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "So then, how is the eastern front doing?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "E-Eastern forces are decimated...\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "We lost contact with the capital force, and the\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "reinforcements...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Th-Then that means the only soldiers we have\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "left are the ones stationed here!?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Gundhurua's men cannot hide their terror as\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "report after report of their army's defeats\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "come in.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Silence!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Advisers",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Gundhurua roars at his shaken men.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "B-But, my owlo, it is only a matter of time\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "before the Yamatan forces will reach this\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "place...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "I smell something foul coming from your mouth.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Gundhurua grasps his subordinate by his jaw,\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "and a sickening cracking noise echoes through\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "the room.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Agh... Argh...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "The pitiful retainer lying on the ground is\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "hastily dragged out by soldiers.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Hmph... This war is not over yet.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "If I may speak, my owlo...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "You may.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "We have confirmed that they have successfully\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "infiltrated Yamato's imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "So those dirty little flies have settled...?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "The Yamatans will soon know that not all of our\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "battles take place on the field.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Very well. I hope you can supply some\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "entertainment for me.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "There is nothing so offensive as a\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "disappointing performance.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Yes, my owlo.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Khahahahahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "A shadow flits across the rooftop.\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "It raises a hand in signal, and other shadows\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "rise all across the city.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "The veiled figures all look to the palace,\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "dim and dark in the night air, and vanish from\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "sight.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Eye contact, please. Yes, good, good... And\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "lips should not be touching. Remember,\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "anticipation is key.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Woshis sketches on his drawing board,\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "illustrating two nude men embracing as they\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "close in to kiss.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Before him are his Yatanawarabe, faces red with\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "embarrassment as they model by his instruction.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Good, good... Hmhmhm. Now I want you to push him\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "down, as though to say \"Give up, and you're\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "mine!\"",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "The Yatanawarabe look at him with what seems\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "like disapproval, and Woshis responds with an\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "excuse.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Work...? Oh, come now. Ever since the war began,\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "I have dealt with paperwork day after day after\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "day.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Truly, what good does all this paperwork do?\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "We cannot sustain soldiers on documents alone...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "At least let me do as I please after night\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "falls. I am not causing anyone any harm, am I?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Now, next...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "As Woshis places a new sheet on his drawing\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "board, a shadow glides silently behind him.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "A long, thin wire slides out from the shadow's\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "wrist, and he tries to slip it around Woshis'\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "neck--",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Just as he places it around the man's neck,\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "the assassin's body stiffens.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "His body zips upward, as if pulled by something,\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "and he is slammed to the ceiling... and then to\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "the ground.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Hurgh--",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "The assassin cannot understand what has just\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "happened to him.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "He is restrained by some invisible force.\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Unable to move, he stares up at Woshis, eyes\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "wide.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Beside Woshis, countless other shadows--\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "different from the assassins--gradually appear.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "An Uzurushan agent... I presume?",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Woshis sighs, as though faintly troubled by\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "something.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "I do pity your plight... Uzurusha's owlo prefers\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "glory in combat, yes? You must be otherwise\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "employed.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "If you wish to covertly sway the war, there\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "are more peaceful ways of doing so.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Woshis sighs again, deeper and more despondent.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "But this kind of tactic changes nothing...\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Unfortunate for the both of us, really.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "As Woshis mutters this, one of the shadows\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "quickly whispers into his ear.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "It seems the other intruders have been dealt\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "with. My liege is kept safe by Lady Honoka,\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "after all.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Now then...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Woshis slowly rises from his seat, and looks\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "into the face of the assassin pinned before him.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "I really am sorry, but I think we have quite\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "a lot to discuss.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Oh, you needn't worry. I have no intent to cause\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "you any pain.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Now... Let us commence.",
+   "pt": ""
+  }
+ ]
+}

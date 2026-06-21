@@ -1,0 +1,585 @@
+{
+ "file": "11_03_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Geez...! Too bright out here...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Well, guess the sun still rises no matter where\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I am. Still... What am I supposed to do now...?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "How are you feeling, I wonder?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "I glance back at the sudden question, and see\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Kuon making breakfast.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "I didn't really see any external signs of injuries,\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "but you can never be too careful...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "I guess I feel...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "It's true that I was in a coma when Kuon found me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "And then getting chased down by huge monsters...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "So I try stretching my shoulders, and crack my neck\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "with a couple twists of my head.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "...Well, seems like everything still works.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "You're sure?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Yeah, I'm fine. It's just muscle ache more than\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "anything else, really.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "My offhanded dismissal seems to get a giggle from\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Kuon. Maybe I tried too hard to sound macho.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I'm relieved to hear that. Then, let's leave\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "after breakfast, shall we?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Wait, leave?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Leave to where?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Staying here would be a bad idea, so we'll head\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "to a village just nearby.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "So it's close?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Yup, walking distance.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "I see... I mean, I just thought...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "You thought what?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "I kind of figured you lived here, Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Oh, so I suppose I look like some backwoods\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "hermit who lives up in the mountains? Is that it? ",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Kuon's eyes narrow, her gaze fixed on me...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Well, don't let me stop you. If you want us to\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "live in a tent, then by all means. How about\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "it, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "It sounds like a joke when she says it, but her\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "smile doesn't reach her eyes...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "W-Wait, hold on! That's not what I meant!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Ahaha... It's just a joke.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I just stopped by, since I'm on my journey...\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "but now that you're here, we'd better head to\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "a town.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "A journey, huh...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "...Well, maybe someone at the village might\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "know more about me.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Who knows? Maybe this is all it'll take to\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "clear this up.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "OK then... while I'm working on breakfast,\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "can you load him up with our baggage, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "...\"Him\"?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "I tilt my head, bemused.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Well, I don't see anyone around except us...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "GREHHHH!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "HOLY--",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Wh-What the heck is this ostrich-looking thing!?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I don't know if Ostrich Prime here thinks I'm its\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "dinner, but it keeps trying to take a bite out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "me...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Ostrich? I don't know what you mean. He's just\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "my steed.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Steed...? What, like a horse?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "How could this thing be a--well, no, just look\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "at Kuon... I guess if she says it's a horse, it is.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "...God, I can feel common sense draining away\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "with every minute I spend here... ",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "After breakfast, we pack up the tent, and with\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "the sun low in the sky, we set off. With an\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "ostrich.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "By the way, is this really... OK?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "What could that mean, I wonder?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Well, you said you're on some journey.\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "I hope I'm not messing up any of your plans here.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Kuon responds easily, like it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "I didn't come to this forest for anything important.\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "You're just a little detour, so don't worry.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Oh yeah?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Yes. It's not a focused journey, anyway.\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "I just go wherever the day takes me, you know?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Of course, there is something I'd like to\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "accomplish, but it's nothing too urgent.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Most of all, I just want to feel the air of new\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "lands. See and hear things I've never experienced.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Do things I can only do now...\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "so I won't have any regrets.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "She speaks while staring ahead, somewhere off\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "in the distance... ",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Still, whatever the reason may be... A young girl\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "like her out on some trip all by herself...?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "There's a lot of danger out here. I learned that\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "myself just yesterday...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "I could understand if it were just paved city\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "streets, but hiking over this huge mountain?\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "I dunno.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "You know...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "I'm about to bring up my concerns...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "...but Kuon suddenly comes to a halt. She extends\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "her arm to the side, signaling for me to stop.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "GRRRR...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "What the--",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Wild dogs...? No, wolves? I'm no biologist, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "it's safe to say they're something close...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "H-Hey!! What do we do!?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Do about... what?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Ah, I get it! I think you'll be fine. These\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "aren't much to worry about.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Y-You think?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Sure. Just wave a stick around, and they'll scatter.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Still, they're coming at us. Well, this is\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "annoying...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Let me just drive them off. It shouldn't take too\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "long.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Nah, let me give you a hand.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Heh heh heh... Up til now, I've had it pretty rough.\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Sorry, guys, but it's time for some stress relief.",
+   "pt": ""
+  }
+ ]
+}

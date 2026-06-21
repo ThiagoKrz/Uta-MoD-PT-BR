@@ -1,0 +1,735 @@
+{
+ "file": "13_02_520S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Now, that--that is a big pot.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "An enormous cookpot hangs over a stove in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "corner of the campground, sizzling happily away.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Not too far away, amam is being baked, a tall\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "pile of the doughy skins already stacked on a\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "table.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Ho, Master Haku. What seek thee hereabouts?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Maroro takes note of me and swaggers over, a bag\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "in his arms.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Ah, just watching the preparations. I'd never\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "considered how much work goes into feeding so\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "many people.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Verily. 'Tis mine own first sojourn amongst a\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "company of such great number, to be sure!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "And what are you doing?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "What, I? Ah, gadzooks! Duty compelleth steadfast\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Maroro to assist the sweetling Lady Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Helping out, huh?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Maroro frantically looks around for Rulutieh,\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "hurrying over as soon as he spots her.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Mistress Rulutieh, look thee not a moment longer\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "for thy table-salt! I have found the thing itself.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Proudly, he holds out the bag in his hands to\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Ah, thank you...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "A simple kitchen area has been set up beneath a\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "tent, chopped fruits and veggies arranged on a\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "table.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Rulutieh stands at the table and pulls a solid\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "chunk from Maroro's bag, crushing it into powder.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Ah, Sir Haku?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "You're cooking, Rulutieh?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "A-Ah, uhm...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Th-This is all I can really do to help everyone,\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "so...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Isn't it hard, preparing food for so many people\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "at once, though?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "No, n-not really...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "I... used to manage the kitchens at the castle,\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "so...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Huh. I wouldn't have thought a princess would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "doing that kind of manual labor.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "I'd figured you would be a little more... I dunno,\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "detached from all that?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "A-Ah, well... My family only rules the outlands,\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "so we're... not very powerful as nobles go...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "And M-Miss Kuon is helping me, of course!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Kuon too, huh?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "What, surprised that I'm helping out?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Bwuh!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Kuon's voice suddenly speaks from right behind me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "and I jump almost a full foot into the air.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "I turn to find her smiling, but it doesn't quite\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "extend to her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "You may recall I was traveling alone before I\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "picked you up. I had to do everything myself.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "N-No, I wasn't trying to imply that you can't...\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Ugh.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "You just watch and witness my skills for yourself,\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "nonbeliever.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Kuon deftly twirls a kitchen knife in her hand as\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "she makes this proclamation, pointing it at me.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "...Does she have bad memories of being told she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "a poor chef, or something?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Rulutieh, are you sure that much salt will be OK?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Ah, I thought it might be better if the flavor was\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "a little stronger...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Everyone's working so hard... I figured more salt\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "would help replace what they're sweating out.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Oh, that makes sense. Good point.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "I can tell I'm not really gonna be any help, so I\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "retreat to the edge of the tent to watch from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "side.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Ah, but to sup upon such victuals as those wrought\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "by the Lady Rulutieh's own hand! How I hunger!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "He's right. I've gotta admit, I'm looking forward\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "to seeing what handmade dishes come out of this.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "U-Uhm...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Rulutieh approaches me with a small plate,\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "offering it meekly.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "H...Here, p-please taste-test this, if y-you\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "wouldn't mind...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "What's this?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Simmered food sits lovingly arranged on the plate\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "in her hands, steaming enticingly.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "I-I hope it's to your liking...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Wow. It looks delicious.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "I take a simmered skewer from the plate, eagerly\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "sampling the food impaled on it.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "It's cooked thoroughly, seasoned with a perfect\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "amount of salt that doesn't overwhelm--a homey,\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "rustic flavor.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "This is amazing! You're an excellent cook,\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Oh, sorry--I'm supposed to call you \"princess,\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "right? That was probably rude of me...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "N-No, please... call me Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Here, try mine next.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "You made some too? Don't mind if I d--",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "My hand freezes halfway to the plate Kuon is\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "proffering.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Uh, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "What exactly is this?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Simmered skewers? Same thing Rulutieh is making.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "It's, uh, definitely... simmered, all right...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Isn't it a little, um, big? It's five times the\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "size of the one Rulutieh...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Now, have a taste.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Th-This is a meal, not a \"taste!\"",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "It's generous to even call this a skewer. The\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "wooden rod itself is bending under the strain of\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "the meat's weight.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "I carefully take the behemoth in my hands, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "bite into it with what reluctant vigor I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "muster--",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "H-Hot! Hot-hot-hot--!!",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "C'mon, don't nibble on it little by little like\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "that! Take the whole thing in one mouthful.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "H-Hot--! Come on, Kuon, b-be reasonable...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "It's not BAD, per se, but the flavor's all on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "outside. The meat hasn't absorbed a bit of it.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "I suppose if I take it all in one bite like she\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "wants me to, it'd be more spread out, but...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Hmhm. How is it?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Kuon has a very proud look on her face.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "It's probably exactly to her tastes, but I don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "know how to break this to her.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "It's... good, I guess?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I thought so. The full batch is almost ready, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "there'll be more where that came from.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "I'm using \"good\" liberally, of course. It's...\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "FAIRLY good? Good-adjacent.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Rulutieh gives a small chuckle from beside me.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "When I look over to her, she quickly averts her\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "eyes, bashful...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "She's awfully down-to-earth for a princess.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "She doesn't have that haughtiness I would have\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "expected, not to mention she's approachable.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Ah, anyway. At this rate, I'm gonna be full before\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "dinner is even ready...",
+   "pt": ""
+  }
+ ]
+}

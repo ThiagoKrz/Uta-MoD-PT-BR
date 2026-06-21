@@ -1,0 +1,3490 @@
+{
+ "file": "22_04_200S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Geez, it's getting cold...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "I finish my shift for night patrol and walk the\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "back alleys of the imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Even the busiest areas in town are completely\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "deserted in the middle of the night like this.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "God, I could use a snack...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Unfortunately I told the others I wouldn't be\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "needing dinner, since I'd be getting back\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "late.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "It's going to be lonely eating all by myself\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "after getting back...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "As I walk and think to myself, I see a store\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "that still has its lights on.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I check the contents of my wallet and make sure\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "I've got enough to treat myself...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Might as well drop in for a drink.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Welc--",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "...Oh, hey there!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "There aren't any customers aside from me, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "I grab a random table and sit down.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "I guess one drink for starters, and something\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "on the side to eat.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Gotcha. One random plate coming right up!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "A bottle and some salted fish are immediately\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "placed on my table.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "*Glug*...Pffaaaaaah!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "I enjoy the taste of a hard-earned drink after\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "work, wondering what else to order.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Warm alcohol's good on cold nights.\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Some simmered fish or shellfish, too.\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Might get expensive, but--",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "???",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "???",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "May we share this table with you?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "I almost spit out my drink as I see the same\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "face on both sides of me.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Twin girls... Wait, maybe boys? They both have\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "very adorable features, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Yeah, I don't really mi--",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "As I'm answering, I realize that all the other\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "tables are open.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Uh, are you sure you wouldn't prefer to--",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Before I can finish, the two have seated\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "themselves at the other side of my table.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "???",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Young master, please. Over here.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "And right between them sits a slim man with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "piercing glare, seated directly opposite of me.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "A little hard to say no at this point...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "This Young Master of theirs just sits there\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "quietly, looking surly.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "I'm guessing those two boys work for him then.\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Although I don't know if I'd call him \"young\"...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Fine, clean clothes... If he's traveling, I'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "guess he's an heir or some kind of merchant\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "prince.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "But... he's got this air of aggression to him.\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Maybe from a warrior house, and they're his\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "squires...? Yeah, something like that...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Anyhow, why the hell is he staring at me like\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "that? And he definitely doesn't look to be in\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "a good mood...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Um, our apologies.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "The young master is often like this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Please don't let it bother you.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "There's probably something wrong if he's always\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "like this...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "I keep my thoughts to myself.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Whatever. Not like I'll ever see them ever\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "again. I may as well humor them for now.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Welcome! Friend of yours?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Nah, we literally just met.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "We requested to share a table.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "We just arrived in the imperial capital, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "wished to talk with one of the locals here.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "I get the feeling one of you isn't in the mood\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "to chat.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Hokay then--what'll it be?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "We're not very familiar with the menu.\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "May we simply trust your judgement?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "If you don't mind, could you bring out your\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "recommendations? Oh, and money is no object.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Well, aren't THEY swanky.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "However, a true connoisseur enjoys the challenge\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "of finding the best drink and food on limited\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "funds--",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Would you like to join us?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Of course, we will cover the entirety of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "bill.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "I pretend to take a slow drink as I hastily\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "review my options.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "What to do... Free food is the best kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "food, and if they're rich, I might get some\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "real delicacies...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "But at the same time, I feel these guys might\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "spell trouble for me...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "As I think, one of the boys signals over to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "kitchen.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Soon after, the pub owner comes out with four\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "more bottles.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Er, I still have enough to--",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "A small token of our friendship.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Please, no need to hesitate.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Looks like they know how to sway a drinker...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Guess there's no getting out of this one.\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I decide to join their little feast.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "A toast, then.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "To our newfound friendship!",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Delicious. It tastes almost like a juice of\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "some kind...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Yes. You can't find something like this in our\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "country.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "...Hmph. Decent at best.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "The two boys seem impressed, but their master\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "seems to hold quite the opposite sentiment.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Young Master, I thought that this was your\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "current favorite.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "I think it'd be best to be more honest about\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "your feelings.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Don't know what you're talking about. Nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "can beat the drinks from our homeland.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "True, but this one is not quite as strong,\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "and can be drunk much more smoothly.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Not to mention there is much less danger of\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "becoming inebriated to the point of being\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "sick.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "It's just something to indulge in. There's no\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "better or worse, just different preferences.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "The man glares at me after I offer my\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "perspective.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Hmph. You've got quite the mouth on you.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Still, he stops complaining. Maybe he agrees\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "with me.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Seems like he's got some passion for this\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "\"homeland\" of his. I wonder where he's from?",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "I wonder if I should ask about it, but it might\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "be rude of me to pry at someone I just met.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "I'm sure they'd tell me if they wanted to...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "And here we are!",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Numerous fresh entrees and dishes are placed\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "across the table.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "At the center is a large plate with amam,\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "surrounded by multitudes of meat and other\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "fillings for it.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Well, this looks fancy...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "It makes you realize how much variety there\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "truly is when it's laid out before you.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "So you use this to wrap up all the other things,\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "and then eat that...",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "The twins look down at the table in awe.\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "It kind of reminds me of when I first saw\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "this stuff.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Guess everybody tends to react the same when\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "they encounter food from a foreign land...",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "If you'd like, we could wrap this for you.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Please let us know if there's anything that\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "you don't like.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "The two busily help with my food, in complete\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "sync. It's like they've been doing work like\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "this for years.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Reminds me of a certain other set of twins.\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "They're different, but similar, too. Kinda\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "feels weird...",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Is this some kind of jerky? So you wrap it like\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "this... and here. Please enjoy.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Here, young master. One for you, as well.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "The man silently takes it and begins to eat.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Since the young master here doesn't seem\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "inclined to chat, I decide to ask the twins\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "instead.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "What kind of stuff do you eat in your country?",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "In our homeland, most of our meals center\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "around mororo...",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Mororo?",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Where have I heard that before...?",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "How to explain... It's a type of root tuber\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "that swells up. It is a staple food where we\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "come from.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "We steam it, roast it, grind it and mix it\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "with other things...",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "So kind of like a potato?",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "It's quite interesting to see how other lands\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "have very different customs for food.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "In this country, because these amam wraps are\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "used, most dishes are roasted with little\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "moisture...",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "But in our case, because we eat with mororo,\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "stewed and simmered dishes are much more\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "common.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "The food here is very delicious, I must say.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Right? And it goes well with these drinks.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "All the food in our homeland is far better\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "than that of this country!",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "The fact that he seems to have cleaned his\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "plate isn't helping his case.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Young master, why can't you be a little more\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "honest and give praise where it is due?",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "You were wolfing down those wraps rather\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "intently.",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Now then, here are some of the rarest of\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "delicacies...",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "The next dish brought out seems to be a roasted\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "fish, cut directly open.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "As the plate touches down on the table, a very\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "distinct smell begins wafting up from it...",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "It's not something I serve often, but since\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "you're travelers from far-off lands, you\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "should give it a try.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "The young master wrinkles his nose at the smell.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "D-Does this store regularly serve their\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "customers rotten fish!?",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "This here's a dish called kusayan.\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Smells a bit strange, I'll grant you, but I\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "guarantee it tastes fine.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "He slowly lifts it up to his mouth, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "grimaces at the intense scent of fermentation.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "...You take it.",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "He throws the piece onto my plate, like scraps\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "for an animal.",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "You mustn't be rude.",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "The piece is quickly returned to the young\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "master's plate.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "He again brings the piece to his mouth, takes\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "a sniff, and scowls.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Yeah, that'd be the natural reaction. I was\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "the same way when I first tried it.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Pops, get me a warm one. In a large bottle.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Gotcha. Right away.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "Warm sake?",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "It's really nice with the kusayan.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "That does sound quite good...",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Would you mind if we join you? Pardon me, sir...\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "could we get three cups?",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "Sure thing.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "Three of us enjoying the kusayan, and one guy\\n",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "sulking and glaring at it.",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "Soon, the warm sake is brought out and poured\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "into each of our three cups.",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "Would you please teach us the correct way to\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "eat this?",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "If you don't mind.",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "Well, there really isn't much to teach...",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "As they watch me, I cut apart the kusayan piece,\\n",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "and pop a small one into my mouth.",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "*Munch, munch*... *gulp*",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "And then you take a quick drink of the hot\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "sake...",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "The sake envelops the powerful flavor of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "kusayan, giving it all a rich and layered\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "taste.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "...Ah, that's good.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "After hearing my comment, the young master\\n",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "stares at me as though I'm some kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "monster.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "...My, you're right. The smell blends into the\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "sake and makes it very flavorful.",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "Young master, you should try it too!\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "It's very good.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "Nnnngh...",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "Come, young master!",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "Now is the time to prove yourself!",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "With the two of them cheering as he glares at\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "the kusayan, he finally--",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Urgh, I can't eat this...",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Both twins",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "Young master!",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "This is starting to look more like some kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "contest then relaxing with a drink...",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "As we continue to drink, I get to know them\\n",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "a little more.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "Seems they're traveling incognito as merchants.\\n",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "They can't openly sightsee, so they ask me a\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "lot.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "The two boys are very polite, and give proper\\n",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "and measured responses to everything I say.",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "They're so easy to talk to, I end up talking\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "for a long time about everything that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "happened to me.",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "...So yeah. And here I am now.",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "That is quite the story...",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "To think that someone would find you as you lay\\n",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "unconscious. You were very lucky indeed...",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "Maybe it was fate more than luck. Anyway,\\n",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "thanks to that, I can sit here and enjoy\\n",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "a nice drink.",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "I see... So she is your savior and not your\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "lover, then.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "...I'm pretty sure I made that very clear,\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "yeah.",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "I see, I see. Well, I should've expected as\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "much...",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "He nods, looking to be in higher spirits, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "finishes off his cup in a single gulp.",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "Pfah...",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "His cheeks look flushed, and his eyes are\\n",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "getting a bit droopy.",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "I don't think he drank THAT much, has he?\\n",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "The \"young master\" hasn't even refilled his\\n",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "cup once.",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "I must say, though, the view of the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "capital is impressive, to say the least.",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Indeed, it deserves its title of \"the ancient\\n",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "city.\" I can feel the weight of its long\\n",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "history.",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "And the women here are all so beautiful.",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "Yes, I certainly envy them.",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "Yeah, guess you can say that...",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "Hm? Wait a minute. Not sure what that last part\\n",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "was supposed to mean...",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "Hmph...",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "The young master gives a proud grunt, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "speaks.",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "My daughter is far more beautiful.",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "You have a daughter?",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "That catches me off-guard, and I can't keep\\n",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "myself from exclaiming.",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "Do you wish to hear about her?",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "Nah, that's fine--",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "Very well then! I shall tell you.",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "My daughter is the most perfect daughter a\\n",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "father could ask for.",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "For one, her grace is unmatched, her looks are\\n",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "unparalleled, and her charm is without compare.",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "...I think that was three, not one.",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "Second, she was born with a dignified aura of\\n",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "a mystic quality bordering on the ethereal--",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "The guy completely ignores my retort, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "continues on in a frenzy of paternal pride.",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "...Even flowers hide in shame, and the moon\\n",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "retreats to hide its face behind the clouds.\\n",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "My daughter DEFINES stunning beauty.",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "And so the conversation becomes all about the\\n",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "guy's daughter. Or more accurately, he just\\n",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "won't stop talking.",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "Her sweet and pure beauty leaves one in awe...\\n",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "She is graceful and delicate; sophisticated,\\n",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "yet full of warmth...",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "She has a kind heart, and is very considerate\\n",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "of others, but has the courage to be bold when\\n",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "she must...",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "Having to listen to this stranger brag about\\n",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "a daughter I've never met is nothing short of\\n",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "torture.",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "He might... just MIGHT... be exaggerating a bit.",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "...He is only talking about one daughter, right?",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "Yes.",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "As far as I know...",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "Hey, pipe down and listen up when I'm talking\\n",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "about my daughter!",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "E-Er, well, look--",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Even when she was young, it was clear as day\\n",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "that her charm was unrivaled. Her smallest\\n",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "smile melted everyone's hearts.",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "There were times I thought \"Surely! Yes, surely\\n",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "this must be the work of some bewitching\\n",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "spell...!\"",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "I force a smile. I guess I'll just have to sit\\n",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "and take this.",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "Shouldn't have let them buy me drinks.\\n",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "My instincts were right, but I wasn't quick\\n",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "enough...",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "I listen to this doting father for about an\\n",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "hour, and the flood of praise finally winds\\n",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "down.",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "...And lastly, she cares for her father very\\n",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "much.",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "Both twins",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "...Yes, young master.",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "I think I catch a glimpse of the twins rolling\\n",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "their eyes at this.",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "As the one-man show finally grinds to a halt,\\n",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "I give a sigh and turn back to my drink.",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "Looks like this guy can't hold his liquor.\\n",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "He looks pretty wasted already.",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "You know, this nation's drinks aren't bad, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "they feel weak. I'm hardly affected at all.",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "Sounds exactly like the type of thing a\\n",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "lightweight says to try to show off. Is he\\n",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "gonna be OK?",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "If you want something stronger, why don't you\\n",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "drink some of that?",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "I gesture unthinkingly towards the drinks the\\n",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "twins have.",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "Er...",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "Ah, that might not...",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "What? I didn't know they had such drinks!\\n",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "Barkeep, bring me something stronger!",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "The young master may not be able to back up\\n",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "his talk. The two boys look at him, clearly\\n",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "uncertain.",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "I suppose they're used to being able to stop\\n",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "him from drinking more than he can handle...",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "Ah, well. It looks like just one small push\\n",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "would knock him out, anyways.",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "Pub owner",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "Here ya go.",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "Just as I expected, the owner brings out a\\n",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "bottle of ushka, one of the harder spirits.",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "The man's cup is filled with an amber-colored\\n",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "liquid.",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "Young Master, that liquor is quite strong.",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "It would probably be best if you drank it\\n",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "slowly, and savored the flavor...",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "Hmph! Who do you think I am?\\n",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "I am not a man to be laid low by mere alcohol.",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "*Gulp* *thunk*",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "And as if to punctuate his bold proclamation,\\n",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "he downs the contents in one gulp.",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "Ghaah! Hmph... you challenge me... But I am\\n",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "not CONQUERED... so easily? Not so easy...\\n",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "Oh, not sho eejy!",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "Uh, was that \"sho eejy\"...?",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "Motor functions: declining quickly.\\n",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "His eyes look unfocused, but I doubt he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "sleeping anytime soon.",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "Gimme another. Another! Phew... Gah!\\n",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "Come on now... 'nother!",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "Young master, perhaps that is enough...",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "That's why we told you not to do it...",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "Oh... This does NOT look good.",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "I'm gonna go use the restroom...",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "I quickly get out of my seat to try for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "swift exit, but--",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "Hollldit, pal. Where ya thinkyer goin'.\\n",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "I... haven't ffffinished talkin' yet!",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "Urgh... can't get away now.",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "Y'drink too! We don' need any of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "ffformalities.",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "You've already thrown formalities right out\\n",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "the window!",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "S'alllll on me... Now drink!\\n",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "Drink it all!",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "He splashes more alcohol into my cup.",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "en": "Ugh... This guy's a rowdy drunk.",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "en": "I look to his two attendants for help.",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "en": "...We are deeply sorry, but--",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 559,
+   "en": "...You no longer have a choice.",
+   "pt": ""
+  },
+  {
+   "id": 560,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 561,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 562,
+   "en": "M'daughter, she's... she's grown up sho...\\n",
+   "pt": ""
+  },
+  {
+   "id": 563,
+   "en": "beautiful, and sho kind...",
+   "pt": ""
+  },
+  {
+   "id": 564,
+   "en": "And so begins Act Two of the daughter\\n",
+   "pt": ""
+  },
+  {
+   "id": 565,
+   "en": "monologues.",
+   "pt": ""
+  },
+  {
+   "id": 566,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 567,
+   "en": "Her mother... not a shtrong body, see.\\n",
+   "pt": ""
+  },
+  {
+   "id": 568,
+   "en": "Died jus' after birth... S'why I gave my girl\\n",
+   "pt": ""
+  },
+  {
+   "id": 569,
+   "en": "a name means longevity...",
+   "pt": ""
+  },
+  {
+   "id": 570,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 571,
+   "en": "Dunno, but maybe thass why she was such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 572,
+   "en": "boist'rous lil' girl... S'pose she still\\n",
+   "pt": ""
+  },
+  {
+   "id": 573,
+   "en": "needs t'work on that...",
+   "pt": ""
+  },
+  {
+   "id": 574,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 575,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 576,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 577,
+   "en": "An' now she's been wanderin' off all on her\\n",
+   "pt": ""
+  },
+  {
+   "id": 578,
+   "en": "own... I tell her to come home, but she don'\\n",
+   "pt": ""
+  },
+  {
+   "id": 579,
+   "en": "listen...",
+   "pt": ""
+  },
+  {
+   "id": 580,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 581,
+   "en": "They shay a child, right, a child dun't\\n",
+   "pt": ""
+  },
+  {
+   "id": 582,
+   "en": "undershtand how much their parents care\\n",
+   "pt": ""
+  },
+  {
+   "id": 583,
+   "en": "aboutem...",
+   "pt": ""
+  },
+  {
+   "id": 584,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 585,
+   "en": "I jus' wanna be by her shide until--\\n",
+   "pt": ""
+  },
+  {
+   "id": 586,
+   "en": "Nuh. I'm bein' shelfish... I wan' her to lead\\n",
+   "pt": ""
+  },
+  {
+   "id": 587,
+   "en": "a long, healthy life...",
+   "pt": ""
+  },
+  {
+   "id": 588,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 589,
+   "en": "Bein' with her... is like seein' her mother\\n",
+   "pt": ""
+  },
+  {
+   "id": 590,
+   "en": "happy again...",
+   "pt": ""
+  },
+  {
+   "id": 591,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 592,
+   "en": "...Beautiful. Jus' like her mother... She looks\\n",
+   "pt": ""
+  },
+  {
+   "id": 593,
+   "en": "ssso much... like her mother...",
+   "pt": ""
+  },
+  {
+   "id": 594,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 595,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 596,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 597,
+   "en": "*Sob*...",
+   "pt": ""
+  },
+  {
+   "id": 598,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 599,
+   "en": "Waaaaaaahaahaahaagh! *sob* Waaah,\\n",
+   "pt": ""
+  },
+  {
+   "id": 600,
+   "en": "aaahaaaaauugh...",
+   "pt": ""
+  },
+  {
+   "id": 601,
+   "en": "The man's weathered face crinkles as tears\\n",
+   "pt": ""
+  },
+  {
+   "id": 602,
+   "en": "begin streaming down his cheeks.",
+   "pt": ""
+  },
+  {
+   "id": 603,
+   "en": "Great, he's a weepy drunk as well...",
+   "pt": ""
+  },
+  {
+   "id": 604,
+   "en": "Silence falls on the table, as though to\\n",
+   "pt": ""
+  },
+  {
+   "id": 605,
+   "en": "envelop the man's anguished wailing.",
+   "pt": ""
+  },
+  {
+   "id": 606,
+   "en": "From what I can make out between his sobs, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 607,
+   "en": "mother's passed on. His pain and sorrow feel\\n",
+   "pt": ""
+  },
+  {
+   "id": 608,
+   "en": "genuine.",
+   "pt": ""
+  },
+  {
+   "id": 609,
+   "en": "That's why I can't think of anything to say\\n",
+   "pt": ""
+  },
+  {
+   "id": 610,
+   "en": "to him.",
+   "pt": ""
+  },
+  {
+   "id": 611,
+   "en": "This is a lot heavier than the usual drunken\\n",
+   "pt": ""
+  },
+  {
+   "id": 612,
+   "en": "rambling...",
+   "pt": ""
+  },
+  {
+   "id": 613,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 614,
+   "en": "...*Sob*... I'm... I'm not ashkin' for much...\\n",
+   "pt": ""
+  },
+  {
+   "id": 615,
+   "en": "I don't wan' her to come back againsht her\\n",
+   "pt": ""
+  },
+  {
+   "id": 616,
+   "en": "will...",
+   "pt": ""
+  },
+  {
+   "id": 617,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 618,
+   "en": "I jusht... I jusht want her to grow up healthy\\n",
+   "pt": ""
+  },
+  {
+   "id": 619,
+   "en": "an' happy... Thassall... Thassall I really\\n",
+   "pt": ""
+  },
+  {
+   "id": 620,
+   "en": "want...",
+   "pt": ""
+  },
+  {
+   "id": 621,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 622,
+   "en": "Kghwun...",
+   "pt": ""
+  },
+  {
+   "id": 623,
+   "en": "...Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 624,
+   "en": "Sharp-eyed man",
+   "pt": ""
+  },
+  {
+   "id": 625,
+   "en": "Zzzzz... Zzzzzzzzz...",
+   "pt": ""
+  },
+  {
+   "id": 626,
+   "en": "Within moments, the man's head sags to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 627,
+   "en": "table, and he begins to snore loudly.",
+   "pt": ""
+  },
+  {
+   "id": 628,
+   "en": "Man... When this guy gets drunk, he goes through\\n",
+   "pt": ""
+  },
+  {
+   "id": 629,
+   "en": "the whole spectrum of emotions.",
+   "pt": ""
+  },
+  {
+   "id": 630,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 631,
+   "en": "Young Master, you shouldn't be sleeping here...",
+   "pt": ""
+  },
+  {
+   "id": 632,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 633,
+   "en": "Let's head back to the inn. Owner, we thank you\\n",
+   "pt": ""
+  },
+  {
+   "id": 634,
+   "en": "for the meal.",
+   "pt": ""
+  },
+  {
+   "id": 635,
+   "en": "Can I just... ask one thing?",
+   "pt": ""
+  },
+  {
+   "id": 636,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 637,
+   "en": "Yes. What is it?",
+   "pt": ""
+  },
+  {
+   "id": 638,
+   "en": "That last part...",
+   "pt": ""
+  },
+  {
+   "id": 639,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 640,
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 641,
+   "en": "...You know what, nevermind.",
+   "pt": ""
+  },
+  {
+   "id": 642,
+   "en": "I just can't bring myself to ask.",
+   "pt": ""
+  },
+  {
+   "id": 643,
+   "en": "After the twins hurriedly handle the bill,\\n",
+   "pt": ""
+  },
+  {
+   "id": 644,
+   "en": "they politely stand before me to say their\\n",
+   "pt": ""
+  },
+  {
+   "id": 645,
+   "en": "goodbyes.",
+   "pt": ""
+  },
+  {
+   "id": 646,
+   "en": "Left twin",
+   "pt": ""
+  },
+  {
+   "id": 647,
+   "en": "We thank you for joining us tonight.",
+   "pt": ""
+  },
+  {
+   "id": 648,
+   "en": "Right twin",
+   "pt": ""
+  },
+  {
+   "id": 649,
+   "en": "We apologize for having caused such a fuss.\\n",
+   "pt": ""
+  },
+  {
+   "id": 650,
+   "en": "I hope our paths cross again.",
+   "pt": ""
+  },
+  {
+   "id": 651,
+   "en": "They thank me, and drag away their drunk master\\n",
+   "pt": ""
+  },
+  {
+   "id": 652,
+   "en": "in a fashion that seems all too familiar to\\n",
+   "pt": ""
+  },
+  {
+   "id": 653,
+   "en": "them.",
+   "pt": ""
+  },
+  {
+   "id": 654,
+   "en": "And so the storm passes.",
+   "pt": ""
+  },
+  {
+   "id": 655,
+   "en": "Whew...",
+   "pt": ""
+  },
+  {
+   "id": 656,
+   "en": "I give a small sigh as the silence of the night\\n",
+   "pt": ""
+  },
+  {
+   "id": 657,
+   "en": "returns to the pub.",
+   "pt": ""
+  },
+  {
+   "id": 658,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 659,
+   "en": "...Wonder what that was all about?",
+   "pt": ""
+  },
+  {
+   "id": 660,
+   "en": "I don't feel like heading home immediately,\\n",
+   "pt": ""
+  },
+  {
+   "id": 661,
+   "en": "though.",
+   "pt": ""
+  },
+  {
+   "id": 662,
+   "en": "I right one of the tipped-over cups, and pour\\n",
+   "pt": ""
+  },
+  {
+   "id": 663,
+   "en": "myself a drink from one of the bottles not yet\\n",
+   "pt": ""
+  },
+  {
+   "id": 664,
+   "en": "empty.",
+   "pt": ""
+  },
+  {
+   "id": 665,
+   "en": "...I'm home.",
+   "pt": ""
+  },
+  {
+   "id": 666,
+   "en": "I think I feel someone here, so I make my\\n",
+   "pt": ""
+  },
+  {
+   "id": 667,
+   "en": "presence known. Just as I thought...\\n",
+   "pt": ""
+  },
+  {
+   "id": 668,
+   "en": "Kuon's waiting.",
+   "pt": ""
+  },
+  {
+   "id": 669,
+   "en": "A job well done, I suppose.",
+   "pt": ""
+  },
+  {
+   "id": 670,
+   "en": "Still awake?",
+   "pt": ""
+  },
+  {
+   "id": 671,
+   "en": "I thought you might be hungry, so I made a\\n",
+   "pt": ""
+  },
+  {
+   "id": 672,
+   "en": "little snack. Do you want some?",
+   "pt": ""
+  },
+  {
+   "id": 673,
+   "en": "I see a bowl of stew, still steaming\\n",
+   "pt": ""
+  },
+  {
+   "id": 674,
+   "en": "invitingly.",
+   "pt": ""
+  },
+  {
+   "id": 675,
+   "en": "She must have just heated it up when she\\n",
+   "pt": ""
+  },
+  {
+   "id": 676,
+   "en": "noticed I'd come back.",
+   "pt": ""
+  },
+  {
+   "id": 677,
+   "en": "Yeah, I think I'll have some.",
+   "pt": ""
+  },
+  {
+   "id": 678,
+   "en": "Thanks to that drunk, I ended up too distracted\\n",
+   "pt": ""
+  },
+  {
+   "id": 679,
+   "en": "to have a proper meal.",
+   "pt": ""
+  },
+  {
+   "id": 680,
+   "en": "Here.",
+   "pt": ""
+  },
+  {
+   "id": 681,
+   "en": "Thanks...",
+   "pt": ""
+  },
+  {
+   "id": 682,
+   "en": "I pick up the bowl. It's warm...\\n",
+   "pt": ""
+  },
+  {
+   "id": 683,
+   "en": "comfortingly so.",
+   "pt": ""
+  },
+  {
+   "id": 684,
+   "en": "*Slurp*...",
+   "pt": ""
+  },
+  {
+   "id": 685,
+   "en": "A light fish broth, with plenty of vegetables.",
+   "pt": ""
+  },
+  {
+   "id": 686,
+   "en": "How does it taste?",
+   "pt": ""
+  },
+  {
+   "id": 687,
+   "en": "It's good...",
+   "pt": ""
+  },
+  {
+   "id": 688,
+   "en": "Kuon looks over at me, a gentle expression\\n",
+   "pt": ""
+  },
+  {
+   "id": 689,
+   "en": "on her face.",
+   "pt": ""
+  },
+  {
+   "id": 690,
+   "en": "I suddenly find myself staring into her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 691,
+   "en": "Something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 692,
+   "en": "...No. It's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 693,
+   "en": "...OK?",
+   "pt": ""
+  },
+  {
+   "id": 694,
+   "en": "I want to ask her something, but I stop myself.",
+   "pt": ""
+  },
+  {
+   "id": 695,
+   "en": "And so we pass the time in the comfortable,\\n",
+   "pt": ""
+  },
+  {
+   "id": 696,
+   "en": "companionable peace that I've grown so used to.",
+   "pt": ""
+  }
+ ]
+}

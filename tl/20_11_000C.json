@@ -1,0 +1,645 @@
+{
+ "file": "20_11_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Hah. Look at those worms holing up in their\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "little nest.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Taking the high ground, though... Devious rats.\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "They are tenacious; I'll grant them that.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "You are one to talk. Sitting here just\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "intimidating them, instead of assaulting them\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "head-on...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "That said, should we be wasting time here so?\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Would not our owlo be angered by our delays?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Hm. Our owlo would not be angered by such\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "trifles. We would be fools to rush matters\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "for our own glory.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "All we must do is wait for reinforcements\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "to arrive, then crush them with sheer numbers.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "True. This close to their capital, and with their\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "full numbers unknown, they may yet surprise us.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Yamato's numbers are limited. By the look of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "field, they could position at most twenty\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "thousand...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "And our reinforcements will be forty thousand\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "soldiers...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "We shall twice outnumber them. Unless they would\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "defy all military sense, victory is guaranteed.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "*Stomp, stomp, stomp*",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Ah!? The land shakes!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "This sound... They're here!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Ah! The elite soldiers of Lord Gundhurua have\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "arrived. The time has finally come!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "What majesty... So this is the owlo's personal\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "army...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Haha... Hahahahahaha! With this grand a force,\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "that pathetic Yamatan fort is sure to fall.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Indeed! We shall trample all who oppose us--\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "all the way to their capital!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Your resistance has proved admirable indeed!\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Surrender now, and our owlo may yet show you\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "mercy and accept your service!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "I have no intention to serve another lord.\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "My sole duty is to protect the people of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "land.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "...A pity that your duty shall go unfulfilled.\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "But I shall grant your life beauty in an\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "honorable death!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Crush them, like the worms they are!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Raaaaaaaaaaaaaah!!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "I have never seen beauty in death.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Then we will crush you where you stand!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Thou shalt trespass no farther.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Nghah!?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Everything beyond this point is now under my\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "control. If you wish to live, you will turn\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "back.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Wh-What!? Why can't we move forward...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "What's going on!?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "What is wrong? Why do you falter!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "A single woman is all that stands before us!\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "March! Crush her!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "I will grant you no mercy.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Gah... W-Wait...! S-Stop pushing forward!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Wh-What trickery is this? Is this magecraft...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Rrgh--Soldiers! Cease the attack at once!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Soldiers. One step forward.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "What... What is this...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Can this be possible...?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Impossible... We need to regroup. Now!",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Soldiers. Two steps forward.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Wh... What is... going on...!?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "No... This can't be...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "For the salvation of those at my back...\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "For the destruction of those I confront...\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "No longer am I woman, but demon.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Soldiers... forward.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "How is this even possible!? Soldiers, fall back!\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Fall back!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Wait--we cannot fall back! The heavy infantry\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "behind us block the way!",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Rrgh... What do you think you're doing!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Those who dare retreat will be slain!\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Heavy infantry, forward!",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Impossible... Impossible...! This is absurd!\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "I will not stand for this!",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "You have gravely misjudged your opponent.\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "You have dared touch that which you should not\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "have awakened.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "If you have forgotten the terror of opposing\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Yamato, then allow me to carve it into your very\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "soul.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "This is... impossible!",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "I have been given imperial orders...\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "to exterminate you all.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Ha... Haha... Ahahahahahaha...\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "GYAAAAAARRGH!",
+   "pt": ""
+  }
+ ]
+}

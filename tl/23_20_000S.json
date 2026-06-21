@@ -1,0 +1,440 @@
+{
+ "file": "23_20_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Well, I daresay I wasn't expecting this...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Cripes. I didn't think they'd take off in such\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "a hurry.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "The ships...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Every last Yamatan ship moored in the bay is\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "gone...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "...and the encampment on the shore has been\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "broken down and abandoned.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Hahaha. It's actually a little impressive, how\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "empty this place became in such short a time.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "There were so many people here before...\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "It's a bit absurd, isn't it?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Now that I think about it, all the soldiers\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "here were under Raiko's command, right?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "If their general's gone back, I can hardly\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "blame 'em for following him.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Oh, dear, I don't even see Papa's ship...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Hard to believe he'd leave Atuy behind.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "It's quite the grave circumstance. He likely\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "couldn't refuse, with pressure from the other\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Pillars.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "That can't be...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "We'll have to devise a way to return to Yamato\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "on our own, then. There's a land bridge, right?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Yes, I've heard there's an overland route as\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "well...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Hm. That path's dependent on the tides, so we'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "have to wait... about a month until it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "usable.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "I... see.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "In any case, we should comb the beach. They\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "might have left some kind of message for us.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Yeah, you're right.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "No need for all that trotting around.\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Sorry to keep you lot waiting.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Papa?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "So you hid your ship here...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Nothing left in the bay to look after.\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "A damned shame, but abandoning it was the only\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "call we could make.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Why didn't you go back with the others, Papa?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "What, and leave you lot out to dry?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Still, couldn't have my men out there in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "open. Exposed, undefended--aye, we'd be easy\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "prey.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "So that's what happened.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "And with this, we can return to Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "How about Lady Munechika? She's not with you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "then?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "...She told us she'd stay behind to hold off\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "the enemy.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "That she wouldn't leave her post until the rest\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "of us had gotten to safety...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "...Feh. That does sound like her.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Suppose the only thing to do is wait for her to\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "catch up, then...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "You lot go on ahead to Yamato without me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I'll send some of the boys along with you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "keep the ship running.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Thank you. You're very kind.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Papa, what do you plan to do from here?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Eh, well.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Shyahoro swore fealty to the Mikado, not to\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "So without the Mikado, I'm not beholden to any\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "stuffy old court, now, am I?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Of course, I've no intent to go declare war on\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Yamato or do anything stupid like that.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Aye, I suppose I'll just continue on protecting\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "these waters. That's what I've always done,\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "and I'm not about to stop now.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "The ocean's my home, after all.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Still the same Papa I know and love.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Hahaha! You can drop by anytime you feel like\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "giving your dear old dad a hug!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "...I think I'll pass on that.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "O-Oh. Right, then...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "...I see now.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "I think I understand why Soyankekur commands\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "the respect he does.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Wasn't expecting to return to Yamato for\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "a reason like this, though...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "...wouldn't you agree, Bro?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "...Haku?",
+   "pt": ""
+  }
+ ]
+}

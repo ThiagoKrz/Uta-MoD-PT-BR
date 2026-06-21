@@ -1,0 +1,1375 @@
+{
+ "file": "31_01_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Hey, look!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Yes... they've returned.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Thank goodness they've made it back safe!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "We shall open the gates immediately!\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Please step back!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Citizen",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Oh, what a regal air he has about him...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Citizen",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "He has grown to become such a fine man...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Open the gates! OPEN THE GATES!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Welcome back! You took a bit longer than I\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "expected. Everything went well, then, I suppose?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Well, well, looks like I win, Jachdwalt.\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "They arrived before sundown after all.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Ah, dammit. And here I thought it'd take 'em\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "a little longer to catch up. Fine, I'll pay up.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "You lose, Dad!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Now, I don't want you running off again, Nekone.\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "I know how you must have felt, but that was\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "dangerous.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Who knows what could've happened? You took so\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "long to come back, I was getting worried about\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "you.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "...Yes... I apologize.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "...Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Miss Nekone... is something the matter?\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "You don't look very well...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Whassamatter, little lady? You have a tummy\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "ache?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "No... It is nothing. I am well.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "So what about our pursuer?\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "What happened to him?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "...Our pursuer, General Vurai... has been\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "eliminated by my dear brother.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "The danger that we faced has abated for the\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "time being.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "*Whistle* Damn. Impressive.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "You actually defeated him... But of course,\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Oshtor IS Yamato's famed Imperial Guard of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Right.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Wait, do they mean Vurai of the Eight Pillar\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Generals...?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Then those rumors of rebellion were true...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Indeed. From what I have heard, Lord Oshtor\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "rescued Her Highness from a conspiracy for her\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "death.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Her Highness...? Wait, Her Highness is all the\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "way in this neck of the woods!?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "You didn't know? Her Highness trusts Lord Oshtor\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "more than any other. Of course she would come to\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "him!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Holy crap! That's amazing!\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "That's our Lord Oshtor!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Um... but Sir Haku is...?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "In any case, where's Haku? I don't see him\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "around.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Y-Yes... Where is Sir Haku?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Hmmm, you're right. Where has he scampered off\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "to now?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "How dare he not wake me up for something that\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "much fun. I've got to give him a piece of my\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "mind!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "I think I can guess. I suppose... he complained\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "that he was too tired and fell behind while\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "slacking off?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "...Um, Miss Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "I guess I can't blame him, though. The sun's\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "setting... I'll head out and get him now.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "...This is for you.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "This is... Haku's fan?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "...He asked that I return this to you.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "What... exactly... do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "What do you mean by this?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "What's... What's happened to Haku?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Answer me!",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "...He is dead.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "...Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "It was his wish that I return this to you.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "What... are you saying...?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Haku is... dead?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "That's impossible.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Haku is a coward. He's extremely cautious, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "sly to boot.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I know he'd do anything--ANYTHING to stay alive.\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "That's just the sort of person he is.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "And you're... you're telling me he's dead?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "That can't be true. I... I don't believe you.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Nekone, please tell him to stop with this sick\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "joke--",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "...Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Dear... sister...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Th-That... That can't be...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Sir... Haku...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Wha--Hey, Rulutieh! Pull yourself together--",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "...How, I wonder?",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "You were with him... How did you let this\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "happen...?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Answer me...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Answer me, Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "I demand your answer, Oshtor!!",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "...I am sorry.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Kuon!?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Dear sister!!",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "The metal fan swings straight down at his skull\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "with enough force to split a tree in half.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Everyone instinctively looks away just before\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "the grisly impact, but--",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "The metal fan has stopped, a hair's breadth\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "from contact with him.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "The fan trembles in Kuon's grip as it remains\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "in the air, just above its mark.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "...\"I'm sorry I broke our promise in the end.\"",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "\"All the days I spent with you guys... I had a\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "great time.\"",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "\"...Thank you.\"",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Lord Haku bade me deliver this message.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Kuon's arm falls limply to her side, the metal\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "fan slipping from her hand and clattering to\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "the ground.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Dear sister...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "What... does it matter...?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "I only... saved him in the first place...\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "on a whim...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Kuon, where are you going!?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "I have to go home...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Go home...? Where exactly is home?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "I could only stay here... until Haku could learn\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "to live on his own... That was the promise...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "So... I can't be here anymore...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Are you sure about this?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "I had so much fun with all of you. Kuon, are\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "you sure you want to just leave it all behind?",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "...Thank you, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "I had a lot of fun too...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "It really was... so much fun...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Bosslady, you're going away?",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "...Goodbye.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Bosslady?",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Don't go...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "I'm right here... I'm right in front of you...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "...Maybe I could just tell Kuon the truth,\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "and no one else--\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "No... I can't.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "No one can know of Oshtor's death.\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Not even Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "...Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Don't chase her... You can't.\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "You've already made your choice.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "...There's no turning back now.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "I turn my back to Kuon, fighting the urge to go\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "after her.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "I had already made my choice the moment I held\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "the Akuruka in my hand.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "The only path remaining before me is a path of\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "carnage.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "I must not falter. Even if it means I will lose\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "everything dear to me.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "For my name is...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "I look down from the podium at the citizens of\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Ennakamuy, who have all gathered on short\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "notice.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "All look up to me silently, their expressions\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "creased with worry and unease.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "I falter at the sight of hundreds--thousands of\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "eyes looking to me for answers. However, I\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "cannot step down now.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Let us begin, then...",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Beloved people of Ennakamuy!\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "I thank you for gathering today!",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "I know you are wracked by worry and uncertainty,\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "not knowing what has occurred in Yamato of late.",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Citizens of Ennakamuy, I bring grim truth.\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Yamato stands on the brink of an unprecedented\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "crisis.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Our great father, the Mikado--",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "The god incarnate, has passed!",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Citizen",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Passed... Does he mean...?",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Citizen",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "*Gasp*... No... That can't be...!",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Citizen",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Wh-What...?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Citizen",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "The Mikado...? But he can't have...?",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Citizen",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "So that means... He's dead!?",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Yet his life ended not by the will of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "heavens, but by malicious plot and dark\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "conspiracy!",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "And there remains more...",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "After the Mikado's death, countless seeds of evil\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "began to sprout, as a garden of dark spirits.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "And they dared even to bare their fangs at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Mikado's trueborn successor, Her Imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Highness!",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "By fortune's grace, I was able to rescue Her\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Highness. She now lays sick in bed, but she\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "still lives.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "However, they that sought to harm her will\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "surely reach out again, wretched hands grasping\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "at her life!",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Such vile acts, such ATROCITY against our\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "beloved Highness! And will we stand by and\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "allow this!?",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "NO!!",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "How could we hand Her Highness over to traitors,\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "who have forgotten all they owe to the great\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Mikado!?",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "A land unjust--a land tainted by shame, lies,\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "and deceit--is not the land we owe our\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "children's children!",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Of course, I understand your fears of war.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Yet I must ask you, regardless.",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Please, I ask that you stand with me--No...\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "with Her Highness.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Her Highness's smile was warm and kind as the\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Timanonna, the sun's flower, but now it is gone.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "The smile that we so love has been taken from\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "us.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "And... that I might return that smile to Her\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Highness's face, I ask the aid of all of you.",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "You are all my last hope!",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "And I know for certain that with your help--\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "if Ennakamuy unites as one, we need fear\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "nothing!",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "I know that with your strength, Her Highness\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "will smile again!",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "If all of us act as one, Ennakamuy will never\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "know defeat!",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "And I swear this to you! I shall protect both\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Her Imperial Highness and my homeland of\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Ennakamuy!",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "I swear upon the Akuruka bestowed to me by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Mikado! Upon the name of Oshtor, Imperial Guard\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "of the Right!!",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "People of Ennakamuy! My brethren! Now is our\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "time to rise! Join me under Her Highness's\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "banner!!",
+   "pt": ""
+  }
+ ]
+}

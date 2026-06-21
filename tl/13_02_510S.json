@@ -1,0 +1,785 @@
+{
+ "file": "13_02_510S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Hey, kid. You got a moment?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "As I wrap up the tasks Kuon assigned me, Ukon\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "flags me down.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "I'm free, but if you need my help, I'm gonna have\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "to decline. I've been busting my butt all day.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Bwahahaha! Missy's really got you under her thumb,\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "huh?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Guh...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "He's right, of course. I can't exactly argue.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Well, in any case...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "You're not used to this rough-and-tumble mercenary\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "stuff, right? You been taking care of your weapon?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Care?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Bah, I figured as much. Guess it can't be helped.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Ukon draws his sword, muttering under his breath.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "You haven't maintained your weapon at all since\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "we've been in combat, huh? Let me show you what\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "I mean.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "If you don't care for the blade when you have the\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "time, you can wind up paying for it in a crisis.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Ukon sits and pulls a cloth and what look like\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "whetstones from his bag, laying them across his\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "knees.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Now that he mentions it...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "I withdraw Kuon's fan from my sash and look over\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "it closely.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "It has a heft to it, heavy in my fingers and thick\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "when its blades are folded up like this.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "When I actually used it, I could tell right away\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "it was forged solely for inflicting pain.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "I handled it pretty roughly, honestly--without\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "much care for the state of the weapon itself.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "I guess it's bad that I've just kinda... left it\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "alone since then?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Ukon smiles wryly, setting a whetstone to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "steel of his katana.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "When you take up the blade, you entrust your life\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "to it. Treat it like you would a lover or spouse.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Be that as it may, how do I care for... whatever\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "this fan thing is?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "If I were maintaining a sword, I could just follow\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "someone else's example, but this is... different.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Here, lemme see it.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "You know how to maintain it?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "In my line of work, you learn to care for any\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "kind of blade. This fan's a rare thing, sure, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "the basics still apply.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "As Ukon takes the fan, he holds it up to the light\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "and squints at it from various angles.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Oh, look at YOU...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Ukon suddenly smiles in what looks like\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "admiration.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Now, THIS--I knew it was a special piece, but this\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "is somethin' else.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "It's... what, exactly?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "There's a lot to take in. Any good weapon has a\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "story behind it, and this guy's definitely been\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "places.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Wh--You're not gonna say it's cursed or something,\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "are you?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Ha, I don't mean it like that. Wouldn't surprise\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "me, though.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Oh, it wouldn't surprise you. Great. That's good.\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Cool.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Well, first, there's whatever it's forged from...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "As Ukon taps the metal with his fingernail, it\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "emits a high-pitched, resonant ringing.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "It's not steel, that's for sure. Something much\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "harder, though I can't say exactly what.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "You've been handling it roughly, but it hasn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "chipped or even bent at all.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "And then there's the question of this... I guess\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "you could say mechanism.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Mechanism? What sort of mechanism?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "You didn't notice it? Watch, when you spread the\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "fan all the way out--",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "There. And if you try to spread the blades\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "further... Well, it's pretty nasty. Watch.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "*CLICK*",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "*SHING*",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Whoa!",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "At a flick of Ukon's wrist, blades abruptly spring\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "from the fan's surface.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Hidden blades pop out. It's a clever little\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "contrivance, I gotta admit.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "It had this hidden function all along, huh...\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "And this is considered \"nasty?\"",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "I mean, it took me by surprise, but I'd think\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "hidden blades are a pretty standard tactic.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Well, look here. See the little grooves along\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "each blade segment?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Ah, these?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "They're difficult to see at first, but each fold\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "of the fan has a thin, deep groove through it.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "What about them?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Ukon produces a waterskin, upending it and\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "allowing a few drops to dribble into a dip in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "fan...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "As the droplets disappear into the grooves,\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "moisture spreads across the whole weapon in bare\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "moments.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "As water condenses in droplets on the tips of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "hidden blades, I can't help but groan as I grasp\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "the implications.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Anyone who suffers even a little nick or a scratch\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "from something like that...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Yeah, OK. \"Nasty\" is definitely the word.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "The broad surfaces may be polished and clean, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "see these little patterns? Blood in the grooves.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "A weapon like this... You gotta wonder how many\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "lives it's claimed, to accumulate such deep\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "stains.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Who knows? Could be cursed after all, like you\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "said!",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Urk. I know you meant it as a joke, but that's not\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "funny, man.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Yeah, you're right. Sorry.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Hey, what's he...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Ukon unfastens the pivot holding the individual\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "pieces of the fan together, painstakingly\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "disassembling it.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Hm. No warping or chipping. If that's the case,\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "doesn't look like it'll need repairs or anything.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Why would Kuon be carrying such a dangerous\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "tool...?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Seems our Missy thinks highly of you, to trust you\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "with something like this.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Kuon... thinks highly of me?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "What makes you say that?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "I can tell just by looking she's put her heart\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "into maintaining this. It's got sentimental value.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "I doubt she'd entrust someone she didn't at least\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "respect with something so special to her.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "All right. That should do the trick.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Ukon wipes down each component of the fan, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "puts it back together in short order.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Here. All done. You oughta have her show you how\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "she maintains it, so you can start doing it\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "yourself.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Ah, good point...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "With that, Ukon turns to go.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "I ought to thank him, but it slips my mind as I\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "stand transfixed, staring dumbly at the weapon.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Ukon's words echo in my mind...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Sentimental value, huh.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Why would Kuon give me something so important to\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "her?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "I spread and close the fan repeatedly, fidgeting\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "with it for no real reason.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "What sentiment has she poured into you, huh?\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "What's your story?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "The fan remains silent, only glimmering in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "light in lieu of giving an answer.",
+   "pt": ""
+  }
+ ]
+}

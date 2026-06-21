@@ -1,0 +1,3040 @@
+{
+ "file": "22_05_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "*Yawn*...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "I try to stifle a yawn as I scratch my side.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Huh... I was just planning on lying down for\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "a bit after eating, but I guess I just fell\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "asleep.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Guess I've been pretty busy with keeping an\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "eye on those Tuskur ambassadors for Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "This morning seems more peaceful than most...\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Well, judging by the sun's height, it's almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "noon.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "If I remember right, the Tuskur folks have some\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "meeting with court officials, and then an\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "inspection?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Sounded like Uruuru and Saraana had some\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "related business, so I have some alone time\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "for a change.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Thanks to that, for once, I have nothing to do\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "but take it easy.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Yamato seems pretty anxious about this whole\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "thing, but the Tuskur guests are totally\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "unruffled.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "My mind drifts to the Tuskur ambassadors...\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "to the two gorgeous women as I leave my room.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Felt like they came more for sightseeing than\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "diplomacy.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "They say neighboring countries are your most\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "likely enemies, but if they have ulterior\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "motives, I can't tell.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Of course, worrying about that kind of stuff\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "is up to the bigwigs. Not my job.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "More importantly, I should figure out how to\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "spend my day off.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Guess I'll take a bath first, maybe have a\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "drink with lunch...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Or maybe it'd be better to meet up with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "owner of this place.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "I start making my way towards the bath while\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "I think.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Excuse me!!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Scuse.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Just as I walk past the front door, a very\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "energetic voice echoes through the hall.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "I turn around to find those two beautiful-yet-\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "disappointing... I mean, the two Tuskur\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "ambassadors.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Good morning, Haku! We meet again.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Hey you. We've come to hang out.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "...What the hell are you two doing here?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Well, we came to have some fun, silly!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Mhm.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "...Aren't you supposed to be in some important\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "meeting with our people?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Well, it seemed kinda boring, so we decided\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "to come here instead!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Their nonchalance leaves me speechless.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "You ditched the meeting because of that...?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "It should be fine, right? I mean, we came in\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "the first place so we could all get along.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Don't you think skipping that meeting would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "counterproductive for what you came here to do?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "How the hell are they ambassadors!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Is this a joke? How does Tuskur function with\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "people like this in power?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "It's fine! We left doubles in our place.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Cammie's ability to leave body doubles is\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "unmatched in Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Mhm! That's right!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "It's an amazing doll. It responds to questions\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "and can even do lots of little tasks.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Even Munto would say \"If we have this, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "there's no need to keep you here, princess.\"",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "He even praised me! He said, \"You must have\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "gone through quite the effort to manage this.\"",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "I'm pretty damn sure that would come from\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "exasperation, not pride.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "And besides, I'd rather see the people of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "nation with my own eyes than sit around in\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "meetings.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "...So am I going to have to show you around\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "the capital?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "No wonder you're Ku's favorite!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "So they'd rather see the people than get stuck\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "in talks with the officials...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "I should probably report this to Oshtor, just\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "in case.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "So could you go find Ku for us?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Oh well. I guess I'm not the one that has to\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "be their tour guide.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Sure. Hold on a bit.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Oh... um. Could you wait just a moment?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Do you think it's OK? Ku didn't look happy\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "to see us. She looked pretty grumpy last time...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Oh, so you noticed.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "She's been so cold to us recently.\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Do you think she doesn't like us...?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Do you think she's annoyed with us for trying\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "to follow her around when she doesn't like us?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "I wouldn't say she doesn't like you... More like\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "she doesn't know how to act in front of you.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "At a certain age, it's awkward for anyone to\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "talk to an older sibling who knows you so\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "well.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "And if she really didn't like you, she wouldn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "have been doing the happy tail wag thing, would\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "she?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Y-Yeah. You're right. I'm sure she still likes us!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Hmhm.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Although she was almost in tears by the end of\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "last time. I'd say she's pretty close to\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "hating you.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Huh!? Aru, this guy's so mean!!",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Kuon, you here?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "You've got guests. Are you really not here?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "No answer.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "*Thud*",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "But it sounds like someone's inside.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "...I'm coming in.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "When I enter the room, I see a mound of blankets\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "on her bed.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Kuon, you've got guests.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I speak to the clump of linens. There's no\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "reply at first, but I hear a tired voice from\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "inside.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "...Tell them that I am running some errands,\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "and am not currently here.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "So you want me to tell them you said that?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "I crouch down near the lump, and peer into\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "the blanket nest.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Kuon looks like a turtle in its shell, but she\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "finally gives up and peeks out of the blankets.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "It's my sisters, isn't it?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Yep. The dynamic duo.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Why would they come NOW? I thought they were\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "supposed to be at a meeting.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "I'm sure you would understand the reason much\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "better than I would, right?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Kuon slowly disentangles herself from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "bedding.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Those two never consider my feelings...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "You angry at them or something?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "I-I suppose I wouldn't say I'm angry at them.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "I just... don't know how to act in front of\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "them...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "You were on the verge of tears last time you\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "were all together.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "She seems a little grumpy, but at the same time,\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "there's a hint of bashfulness as well.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "If you really don't want to see them, I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "come up with some kind of excuse for them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "What'll it be?",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "I-I'm not saying... I... don't want to see them...\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "It's just...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "It's just...?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Kuon blushes as she continues.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "I just don't know what to do about them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "They're... overprotective.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Overprotective, huh.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Yes. My sisters are just far too overprotective\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "of me.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Kuon shuffles closer, as though she's been\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "waiting for a chance to let all this out.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "They have opinions on everything I do, they ask\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "if I need to use the restroom before bed--at\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "THIS age...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "They tell me I have to study, or that I shouldn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "explore ruins because it's \"dangerous.\"",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Of course, I'm not ungrateful to my sisters.\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "They've treated me like family ever since I was\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "young.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "But I'm not a child anymore.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "So does that mean you want them to leave?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "For a moment, Kuon seems to be at a loss for\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "words.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "But as soon as she notices my gaze, she quickly\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "turns away.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Y-Yes. Have them leave. Tell them I'm away\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "right now.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "You sure? They came all this way to see you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "you know?",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Yes, it's fine! Go on and tell them my message.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Well, as long as you're OK with that, I'll go\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "tell them.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Where'd those two go...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Did they leave?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Is that... true?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "It's hard to believe Kuon was such a cutie back\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "then.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "I wasn't expecting that. I saw Kuon as a prodigy\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "who'd master anything. But she has a side like\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "this...?",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Yep, Ku's a real hard worker.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "She'd cry when her lessons didn't go well, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "each time it made her try harder. It was so cute!",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "I never knew my dear sister had such a side to\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "her...",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Oh, I'm not shattering your image of her, am I?",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Not at all. Quite the opposite--I respect her\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "even more now.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Hee hee! Looks like you understand Ku's many\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "charms.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Fellow comrade.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Oh, can I have some more?",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Same.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Oh, of course...",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "I hear voices from our headquarters. I look\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "inside to find everyone taking care of our\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "guests.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "I would never have pictured Kuon begging to\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "sleep in her siblings' bed from being afraid\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "of the dark.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "It is true that in one's younger years, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "slightest ambiguities become beacons of terror.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Now that I recall, you were always apprehensive\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "about the central pillar within our house.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Th-That was perfectly justified!\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "I keep telling you, that pattern shaped like a\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "face could TALK!",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "I-It would speak to me, and say things in this\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "evil voice, like \"I'll eat you up\"...!\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "I swear it's true!!",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Dear sister, I do look up to and trust you\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "implicitly, but a talking pillar is a bit\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "far-fetched, no?",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "I'm telling you, it's true!\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "That thing SPOKE to me!",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "I see. Well, I suppose there are phenomena in\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "this world yet unexplained.",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "You don't even believe me, do you, Ougi!?",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Ougi sits there with an extremely satisfied grin.\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "I think the story behind this one is clear.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Oh I know. I'll share my favorite story!\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "It's about Ku having a big adventure.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "We've yet to share even a third of how cute\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Ku is.",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "A... big adventure?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Mhm! I call it \"Ku's mushroom hunt.\"",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Mushroom hunt?",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "It happened a while ago, back when Ku was still\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "really small.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "So small. So cute.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "At the time, Ku was a troubled little maiden.",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Troubled?",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Maiden?",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Yep... There was something deeply troubling Ku\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "in those days.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Oh? Something that distressed Kuon as a child...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "By all means, say on.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Hee hee, I know. There's only one thing that can\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "trouble a maiden's heart... A little thing\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "called love.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Nope.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Hmm, that's not a bad guess, but it was\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "something different.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Something that troubled Kuon, huh?",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "I don't usually go poking my nose in other\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "folks' business, but I'd be lying if I said\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "I wasn't curious.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "I feel a little guilty, but I can't help\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "listening in a little more closely.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Camyu's gaze grows a bit distant, as though in\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "fond recollection.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "At the time, Ku still had a habit of wetting\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "her bed.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "So that's why Ku decided to search for the\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "legendary mushroom that would cure it.",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "Specifically, the samanyafusube.\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Supposed to help with that.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "I look around to see everyone unsure of how\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "to react to this revelation.",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "I think I see why Kuon has a hard time dealing\\n",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "with these two. I'm actually a little sorry\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "for her.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "The worst part is that they don't even mean\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "any harm by it. I can imagine that makes it\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "unbearable.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "Dear sister would... wet her bed...?",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "There's shock in her voice, but is that a hint\\n",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "of relief...? Maybe it's just me.",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "There is likely some variance in frequency, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "surely all children experience similar mishaps,\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "no?",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Don't you agree, dear sister?",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "Huh!? O-Of course! Everybody makes mistakes when\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "they are young.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Th-That's right... There's nothing wrong about\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "it...",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "True, but as her rite of adolescence ceremony\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "was coming up, it was a bit of a problem.",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "That's why Ku was so deeply troubled by it.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "I suddenly feel a presence behind me.",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "I look around to find Kuon shaking with\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "embarrassment, tears welling in her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "I thought I told you to make them leave...",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "Gah!? Well, they kinda let themselves in--\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "what was I supposed to do?",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "Urrrgh...",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "The door is opened with a slam, drawing\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "everyone's attention.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "H-Hello, sisters... I had no idea you were\\n",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "both here. Good to see you again.",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "She tries to act like nothing's wrong, but her\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "face is stiff, and she's still on the verge\\n",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "of tears.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "Oh, welcome back, Ku.",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "We were waiting, Ku.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "We were all just talking about you.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Sharing your cuteness.",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "Come over here, Ku. Here, here!\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "Sit right here.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Camyu happily tugs at the sleeve of her story's\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "beloved protagonist.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Kuon looks around to see everyone looking at\\n",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "her with awkward smiles.",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "Sorry. I was too late.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "And so we end up guiding the two of them around\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "the imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "I look back to see what Camyu and Aruruu are\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "doing.",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "The two look around the city in awe, munching\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "on the candy we bought along the way.",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "I casually keep pace with Kuon and whisper to\\n",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "her...",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "You sure you're OK with this?",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "With what?",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "With these two walking around in broad daylight.\\n",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Wouldn't it be bad if someone saw them?",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "I think it's fine. I'm pretty sure they're\\n",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "hiding their presence with some perception-\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "distorting illusion.",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "She is one of the most powerful thaumaturges\\n",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "of Tuskur... even if she doesn't look it...",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "Well, this was all pretty sudden.\\n",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "You have plans on where to take them?",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "At that, Kuon only smiles confidently,\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "continuing forward.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "I've already prepared a selective itinerary\\n",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "for just such an occasion.",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "I'll take the two of them to all those places.\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "I want to see them filled with shock and awe.",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "Shock and awe, huh.",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "So she's planned ahead for them visiting. Guess\\n",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "she really likes them, no matter what she says...",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "I mutter, making sure Kuon (who seems oddly\\n",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "determined) can't hear. She'd probably strangle\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "me.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "I imagine Kuon staying up all night plotting out\\n",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "a tour... I don't know what to think anymore.",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "So Ku, you said you'd give us a tour.\\n",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "Where are we going to go?",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "I suppose we can first go to the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "theater. It's the public's most famous spot for\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "entertainment.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "Oh my... The lines are so long.\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "I don't know if we can get in...",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "Um... Miss Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "The... The program there has just changed, so I\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "believe the seats will be very full for a while...",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "All reserved seating is sold out... and you have\\n",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "to line up in early morning for general\\n",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "admission...",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "If we join the line now, I'm afraid we could\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "only get tickets for standing room in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "back...",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "I-I had no idea...",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "Ku, we've already been here.",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "Mhm. We were invited as national guests and got\\n",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "to use the fancy suite room... Sorry.",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "I... suppose there's no point being here, then.\\n",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "Well, it's a bit far, but how about the Imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Garden?",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "They've collected all the plants in Yamato there.\\n",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "You can see the nation's botanical variety.",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "They have a greenhouse in the back, and you can\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "even see the rare plants of the south there too.",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "Huh... I had no idea there was a place like\\n",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "that.",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "Um, actually, Ku... That was one of the first\\n",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "places they guided us around when we got here.",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "All they did was walk around and brag about it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "Boring.",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "Yeah. I would've preferred to hear explanations\\n",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "about the plants themselves.",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Nrrrgh...",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "What about the library?",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "In the Imperial Cloister, there's a huge library\\n",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "with public access. You can see how advanced\\n",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "Yamato is.",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "Oh... That might not work out. The Imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "Cloister's barrier is strong, so my illusion\\n",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "might fail.",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "I... see.",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "Then, ah... that statue?",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "Kuon points at a statue of a middle-aged man,\\n",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "standing in the center of the thoroughfare.",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "The statue of the Mikado.",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "I'd say he's an important figure where Yamato's\\n",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "concerned, but it's not that exciting to look\\n",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "at...",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "He must have been quite a dashing fellow when\\n",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "he was young. Still, a bit grandiose for my\\n",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "tastes.",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "M-Miss Atuy...",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "Rulutieh gives Atuy an admonishing look, though\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "she seems baffled as to Atuy's unique taste in\\n",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "men.",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "The Mikado... Oh, you mean that old grandpa that\\n",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "we met at the evening banquet last time.",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "He looked like a really kind person!",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "Mhm. Gave us lots of presents.\\n",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "Very generous.",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "The Mikado as a young man, huh...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "He looks exactly like that old guy.",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "...Now that I think about it, I still need to\\n",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "report back to him about what we found in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "ruins.",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "But... at the same time, he was kinda scary\\n",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "too.",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "Like a beast. He may be old, but he still hides\\n",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "sharp fangs.",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "Urrgh...",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "I'm sure Camyu and Aruruu don't mean any harm,\\n",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "but Kuon looks like she's on the verge of tears\\n",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "again.",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "Camyu and Aruruu seem to notice this, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "quickly cover their mouths with their hands.",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "Oh... I-I know, Ku. We've seen the obvious\\n",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "tourist spots, so how about something\\n",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "out-of-the-way?",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "Out... of the way?",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "Mhm! Do you know someplace that would be fun\\n",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "to go?",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "I-It's not as if I don't, but... I can't think\\n",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "of anywhere on the spot like this.",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Cammie, Ku's not really good at this kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "stuff.",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "She doesn't have friends, so she doesn't really\\n",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "know how or where to hang out.",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "I-I do too have friends!",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "D-Don't worry about it too much.\\n",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "Um, I didn't have friends when I was young\\n",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "either... you know?",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "And besides, it should be a gentleman's job\\n",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "to escort a lady!",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "So that's why I'll ask you, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Huh? Ask me...? What, I'm supposed to take you\\n",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "to some kind of hangout spot?",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "Mhm. Somewhere we can all have fun.\\n",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "Can you think of anything?",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "Well, I guess I have some idea...",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "Is it fun?",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "Probably... I think.",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "Really? I want to see it. Take us there!",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "Haku... you'd better not take them someplace\\n",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "weird...",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "Well, yeah, but...",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "...Why do I get the feeling you're taking out\\n",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "your anger on me?",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "I-Isn't this...",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "Ooh, I can just FEEL the thrills in the air.",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "Everyone feels a bit... scary...",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "Well, the people here are putting their lives\\n",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "on the line, after all.",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "Is this... a dog race track?",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "A race track?",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "Allow me! Here, orkes will race each other, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "spectators wager on the results. It's related\\n",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "to coursing, and was once called \"inukurabe\"!",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "So basically, it's gambling.",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "Atuy, Nosuri, and Ougi seem fine with this fact,\\n",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "but Rulutieh and Nekone are a bit out of their\\n",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "depth.",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "Kuon gives an exasperated sigh as she rubs her\\n",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "palm wearily against her forehead.",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "I suppose I'd like to know what exactly you were\\n",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "thinking, bringing us here.",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "Well, I mean, they asked to see a hangout spot\\n",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "that national guests usually wouldn't be brought\\n",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "to, so...",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "Yes, we did say that.",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "Kuon suddenly freezes as she says this, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "levels her glare at me.",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "You seem rather familiar with this place.\\n",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "Have you been--",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "Ah, crap...",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "Haku...",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "Kuon's tail stretches out and wraps around my\\n",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "head.",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "W-Wait, this place is run by the state!\\n",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "It's a glimpse at national policy! It's\\n",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "completely legitimate!",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "And hey, I'm pretty much donating to the country\\n",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "itself! I'm a model patriot here!",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "Which I assume means you've been losing.\\n",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "There you go, squandering all your money again...",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "B-But my money is eventually used for the city's\\n",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "bridges and roads, so I'm making it safer for\\n",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "childr--",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "Stop making excuses.",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "Owowowowowowow!",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "Kuon's tail tightens around me like a vice.",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "Hold on a moment, Kuon. Haku speaks pure truth!",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "Indeed, gambling can be considered a type of\\n",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "charity! Therefore, enjoying it is hardly--",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "Dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "Wait a minute. Where did the guests from Tuskur\\n",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "go?",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "Nekone exclaims, as though she's just remembered.",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "Huh...? But they were right here...",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "Then we hear a voice calling to us from far off.",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "Haku!",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "We look over to see Camyu and Aruruu running\\n",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "towards us, hands full of small paper slips.",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "Look! I won. The odds were fifteen to one\\n",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "against!",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "...Wh-What!?",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "I won too. Odds thirty to one against.",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "Impossible...",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "Oh wow! How lovely!",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "Are you two veterans in these sorts of games...?",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "Aruruu shakes her head in response.",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "First time. But I can tell which one wants to\\n",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "win, and which one's fast.",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "Sister... I don't think the Yaana Mauna should\\n",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "be partaking in these kinds of activities.",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "A Yaana Mauna? So they really do exist...",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "A Yaana... what, now?",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "A person that can understand the thoughts of\\n",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "animals. Some say they can even converse with\\n",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "them.",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "en": "So kind of like Rulutieh?",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "en": "Oh, uh... No... I can't really tell what\\n",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "en": "Cocopo's thinking...",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "en": "Really...?",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "en": "I can tell what they're saying.",
+   "pt": ""
+  },
+  {
+   "id": 559,
+   "en": "Speaking with animals...? I've met too many weird\\n",
+   "pt": ""
+  },
+  {
+   "id": 560,
+   "en": "people already. This doesn't even faze me\\n",
+   "pt": ""
+  },
+  {
+   "id": 561,
+   "en": "anymore.",
+   "pt": ""
+  },
+  {
+   "id": 562,
+   "en": "She's the same.",
+   "pt": ""
+  },
+  {
+   "id": 563,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 564,
+   "en": "I can tell. You're just like me.",
+   "pt": ""
+  },
+  {
+   "id": 565,
+   "en": "Me...?",
+   "pt": ""
+  },
+  {
+   "id": 566,
+   "en": "Understanding animals, huh?",
+   "pt": ""
+  },
+  {
+   "id": 567,
+   "en": "If I can exploit an ability like that, I might\\n",
+   "pt": ""
+  },
+  {
+   "id": 568,
+   "en": "not win all the time, but I'd definitely win\\n",
+   "pt": ""
+  },
+  {
+   "id": 569,
+   "en": "MORE...",
+   "pt": ""
+  },
+  {
+   "id": 570,
+   "en": "Hmm, I could use an ability like that... But what\\n",
+   "pt": ""
+  },
+  {
+   "id": 571,
+   "en": "of my pride as a sportswoman and gambler?",
+   "pt": ""
+  },
+  {
+   "id": 572,
+   "en": "...By the way, who do you think's going to win\\n",
+   "pt": ""
+  },
+  {
+   "id": 573,
+   "en": "next?",
+   "pt": ""
+  },
+  {
+   "id": 574,
+   "en": "W-Wait, Haku! That's not fair!",
+   "pt": ""
+  },
+  {
+   "id": 575,
+   "en": "The one with black spots. He's telling me to bet\\n",
+   "pt": ""
+  },
+  {
+   "id": 576,
+   "en": "on him.",
+   "pt": ""
+  },
+  {
+   "id": 577,
+   "en": "He seems really excited.",
+   "pt": ""
+  },
+  {
+   "id": 578,
+   "en": "...Haku.",
+   "pt": ""
+  },
+  {
+   "id": 579,
+   "en": "Kuon's smile is giving me chills down my back.",
+   "pt": ""
+  },
+  {
+   "id": 580,
+   "en": "H-Hold it! I just want to see if what she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 581,
+   "en": "saying is true.",
+   "pt": ""
+  },
+  {
+   "id": 582,
+   "en": "I mean, you gotta admit this is at least\\n",
+   "pt": ""
+  },
+  {
+   "id": 583,
+   "en": "interesting. I just want to try it out once.",
+   "pt": ""
+  },
+  {
+   "id": 584,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 585,
+   "en": "Guess that's not gonna fly...",
+   "pt": ""
+  },
+  {
+   "id": 586,
+   "en": "Ahem! I think Haku's right. It would not do to\\n",
+   "pt": ""
+  },
+  {
+   "id": 587,
+   "en": "abuse such an ability, but why not see?",
+   "pt": ""
+  },
+  {
+   "id": 588,
+   "en": "*Sigh*... Fine. I guess you can.",
+   "pt": ""
+  },
+  {
+   "id": 589,
+   "en": "Huh? Really?",
+   "pt": ""
+  },
+  {
+   "id": 590,
+   "en": "But I'm only going to allow it this once.\\n",
+   "pt": ""
+  },
+  {
+   "id": 591,
+   "en": "Got it?",
+   "pt": ""
+  },
+  {
+   "id": 592,
+   "en": "All right! That's all I need.",
+   "pt": ""
+  },
+  {
+   "id": 593,
+   "en": "I'm gonna put everything I've got on that one\\n",
+   "pt": ""
+  },
+  {
+   "id": 594,
+   "en": "with black spots.",
+   "pt": ""
+  },
+  {
+   "id": 595,
+   "en": "Hmm... my instinct as a gambler tells me to bet\\n",
+   "pt": ""
+  },
+  {
+   "id": 596,
+   "en": "on the one with the black spots.",
+   "pt": ""
+  },
+  {
+   "id": 597,
+   "en": "It has nothing to do with whatever she said.\\n",
+   "pt": ""
+  },
+  {
+   "id": 598,
+   "en": "It's just... my own personal hunch, you see!",
+   "pt": ""
+  },
+  {
+   "id": 599,
+   "en": "Sister, do you really think the one with black\\n",
+   "pt": ""
+  },
+  {
+   "id": 600,
+   "en": "spots will win?",
+   "pt": ""
+  },
+  {
+   "id": 601,
+   "en": "I don't lie. That one with black spots will win.",
+   "pt": ""
+  },
+  {
+   "id": 602,
+   "en": "But Aru, that one's not in the next race,\\n",
+   "pt": ""
+  },
+  {
+   "id": 603,
+   "en": "is he?",
+   "pt": ""
+  },
+  {
+   "id": 604,
+   "en": "Mm.",
+   "pt": ""
+  },
+  {
+   "id": 605,
+   "en": "Oh... OK. Yeah, I had a feeling something\\n",
+   "pt": ""
+  },
+  {
+   "id": 606,
+   "en": "like this would happen.",
+   "pt": ""
+  }
+ ]
+}

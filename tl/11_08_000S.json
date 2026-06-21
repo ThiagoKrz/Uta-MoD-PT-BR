@@ -1,0 +1,935 @@
+{
+ "file": "11_08_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "We finished moving them to the mill, ma'am.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Welcome back, you two. Thanks for taking care of\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "that.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "You were gone longer than I thought you'd be,\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "though. Did something happen?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Nngh...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "I slowed us down, obviously...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "We took a little detour, is all. I thought I'd show\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Haku around the village.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Is that so? We're a small town at best, so there's\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "not much to show, I'm afraid.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Oh, but I like it here! It reminds me of a place\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "from my childhood. It's a nice feeling.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Ahaha, what a sweet thing to say! Now, let me tally\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "up your bill...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "450 sen for the shyakuni I asked for, 338 for the\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "sainaina grass... yacchip mushrooms, 313 sen...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "...and the kinujiku berries are 243 sen.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "The innkeeper lines up a handful of stick-like\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "objects as she speaks...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "A calculator, I guess? It's an awfully primitive\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "one, though...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "And 3 sen each for those grain bags, times eight\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "is... 24 sen.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "3 sen...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Seems like a pitiful amount next to the rest.\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "I guess it really is just pocket money for kids.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Lodgings for the night are 720 sen, and... what\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "will you be doing for food?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Please include that, as well.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "For two people, food is 80 sen, which brings\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "your total bill to 800.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Then, ah... subtracting 800 from the total for the\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "herbs I bought from you...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "568 sen.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "...It's 557 sen, I think.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "No, it's 568.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "450 + 338 + 313 + 243 + 24 - 800 is 568.\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "There's no mistaking it.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Ahaha! Sorry, Haku, but you're off by a bit. I may\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "not look it, but I'm pretty good with numbers.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "I can do mental calculations like this easily--even\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "with my eyes closed!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "...I don't think it matters whether your eyes are\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "open or not.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "The answer is 557 sen. You'll see.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "...carry the one, and... I owe you 568 sen.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "The innkeeper looks up from the calculating sticks.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "...\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "...\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Here--please take this.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "The innkeeper fills a pouch with various different\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "sized coins, holding it out toward Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Kuon's face gradually reddens.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "I-I, uhm--d-didn't mean--what I MEANT to say was...\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "I-It was just a tiny error!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Why are you getting so worked up? Everyone makes\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "careless mistakes.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "L-Like I said, I didn't make a mistake! I was just\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "careless, is all!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Th-That's right, everyone makes mistakes. It can't\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "be helped...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "But that was... unexpected, Haku. I didn't know you\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "could do calculations on the fly like that.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Unexpected? That was a simple one. No big deal.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "If that's your idea of \"simple\"... Are you good at\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "arithmetic, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "I don't know about \"good.\" I mean, it's just math,\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "right? Anyone could have solved that.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "While Kuon may be smiling at me, her eyebrows are\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "twitching slightly...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "I mean, uh... never mind.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Could you follow me for a second?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Kuon grabs my hand and pulls me along before I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "give an answer.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Hey, wait--",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Just come with me. If you can do that much in your\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "head, I want to see how you do with REAL problems.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "As soon as we enter the room, Kuon reaches for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "trunk and starts digging through her belongings.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "I was sure I put it away somewhere here...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "With her head thrust into her luggage, all I can see\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "is her butt in the air and her tail wagging.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "There it is. Hmhm, let's see how he deals with\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "this...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Kuon produces a large notebook from her bags,\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "thrusting it toward me with a smug smile.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "What's that?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Puzzled, I glance between the plain looking notebook\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "and Kuon's expectant face...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Kuon just smiles, wiggling the notebook.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Does she want me to read it?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "I go ahead and take it from her, opening it to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "first page...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "A complex array of numbers and symbols greets me\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "there, all symmetrically lined up.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Mathematical formulae, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "They all look to be fairly simple arithmetic, in\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "cute, stylized handwriting.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Each unfinished equation has a space beneath to\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "write in an answer...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "And the opposite page, strangely adorable animals\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "give hints on how to solve each problem.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Flipping through the rest of the notebook, I find\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "more of the same--equations and cute drawings.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "I see... So it's an arithmetic workbook.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "They're all fairly simple problems, but the book\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "itself is a handmade, painstakingly handwritten piece.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "What do you think? I've been learning high\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "level mathematics from this book.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I glance up from the page to find Kuon puffing out\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "her chest proudly.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "See if you can work through THESE problems, eh?\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "The tough stuff.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "I don't really get why, but if she wants me to try\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "solving these... Let's see.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "43.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "1338... 6084... 55...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "W-Wait, Haku, are y--",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Hm? What, you don't want me to solve these?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "I... I did, but--were those... answers? Are you doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "all this just in your head?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Well, they're all pretty simple.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "It can't be... Problems of that difficulty, they're\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "supposed to be...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "\"Of that difficulty\"? That's a bit much. This is\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "pretty easy material.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Anyone would be able to solve these. Or is my\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "perception just different from hers?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "So, what now? Want me to keep going?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Huh? Ah, hold on--",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Kuon rifles through her bags once more and retrieves\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "a long, stick-like object...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "...A pencil?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "First... 43, 1338, 6084, 55...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "*Scribble, scribble*...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Hey, how about the next one?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Kuon prompts me, taking the notebook. Seems like\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "she's in a good mood for some reason...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "The next one? Uh, 5126.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "5126...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "*Scribble, scribble*...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "871.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "871...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "And then, uh... 19,006.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "19,006, huh?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "*Scribble, scribble*...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "...Hold on a sec.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Kuon twitches.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Isn't this workbook yours? Like, so you can study\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "from it?",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Uhm... Uh. Wh-What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Kuon glances away, turning her head slowly, like a\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "rusty gear.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "I thought as much.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "What's the point of making others solve the problems\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "for you if you're supposed to be learning?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "I-It's not a problem! I could easily solve these if\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "I put my mind to it.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Kuon removes her hand from the book, revealing a few\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "red-circled problems, and more than a few X's.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Th-That's enough for today.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Kuon hurriedly stuffs the notebook away...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Changing the subject. Subtle, much?",
+   "pt": ""
+  }
+ ]
+}

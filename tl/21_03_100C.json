@@ -1,0 +1,575 @@
+{
+ "file": "21_03_100C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "It looks like something is lining the walls...\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "It's too dark for me to see, though.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Ah, allow me but a moment more, and I shall\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "duly light another torch.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "...Lights on.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "I say!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "It lit up...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Wait, what did I just...?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Did you just do something, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Well, I...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "The room seemed to light up at your command,\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Haku.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "That's just... pure coincidence.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "I was just muttering something to myself,\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "and the lights turned on...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Really?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Well... yeah.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Nekone, what exactly is this...?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "This... must be some sort of necropolis.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "A necropolis...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Yes, we have discovered others like this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "We believe civilizations of old buried their\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "dead this way.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Which would make this place a cemetery,\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "put simply.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Ngh...!?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "No... It's not just my imagination...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "I remember this place...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "...It's not.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "This place... it's no cemetery.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "But, dear sister, all our findings agree.\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Every single one found contained ancient\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "remains...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "I know... I used to believe that too.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "I... know this place...?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Wha--!? Everyone, get back!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "...exactly the same as before...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Miss Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Hm!? This... Everyone, take a look.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "What is the matter, dear sister?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "There's... someone inside.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "My goodness. It almost looks as if this person's\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "still alive.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Yes, but... Is this person frozen?\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "I didn't expect to find something like this.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "This is beyond belief. There is not even the\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "slightest sign of natural decay.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Could this person really be...?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "It's exactly the same...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Then... that means this person is...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Haku, what's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "...Haku?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Wait! Haku--",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Eek!?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Rulutieh, get back!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Oh, that's awfully cold...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "...Oh dear. Risen from the dead, is he?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Impossible. I was certain he was dead...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Ah... Ah...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "♪♪♪, ♪♪♪♪♪♪!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Ahhh... Ghhh...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Hhhhh...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Hhhhhh...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Hey...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Uh... Ah... Aghhh...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "You're...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Ah... Ah... AaaaAUUuUUgghHH...!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Eeeeeek!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "What in the--!? What IS that thing!?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Wha... What's... What's...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "What just... Wh... What...?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "A Tatari...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "How...?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "How did a Tatari...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "But then... what about Haku...?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Oh, come on! You gotta be shittin' me!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "What's going on!? What exactly is going on here!?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "I must admit, Haku... I certainly did not expect\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "such... developments...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Hee... hee hee hee hee hee...♪",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Haku. What do we do...?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Ah...! Everyone, group up. They'll swallow you up\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "if you get separated!",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "There's way too many... We need to get out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "here! Trying to kill them is a waste of time!",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Kuon, back us up! We're gonna bust through!",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Nekone, Rulutieh! Stay close! I'll use one of\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "my flash bombs to stun them! Move on my timing!",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Three, two, one...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Now! Run!",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Dammit! They've blocked our way...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "They didn't look like they'd be this fast...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "And transforming from a person to THAT?\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "These things are full of nasty surprises...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Kuon, will your bomb work again!?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "It won't do any good. With the exit blocked\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "like that, we'd be caught in the blast too.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Hee hee... So, love, what now?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Guess... we have no choice but to fight.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "We're out of options. We'll have to fight our way\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "out. They can't die, so don't waste all your\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "energy.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "We need to find a way out and make a break for\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "it, quick!",
+   "pt": ""
+  }
+ ]
+}

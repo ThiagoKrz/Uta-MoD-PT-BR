@@ -1,0 +1,1095 @@
+{
+ "file": "23_08_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "All right! Drop anchor!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Crew",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "YES SIR!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "After days of rocking back and forth on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "water, the ship coasts up to the shore of\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Mmmm! This wind, this scent... We're finally\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "This is Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "By all appearances, the botanical variance and\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "geological formation seem quite similar to\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Yamato's.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Well, it may be a foreign land across the sea,\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "but it's still just a place where folks live,\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "yeah?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Crew",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Honored passengers! We'll be handling all your\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "luggage. Please, go on ashore.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Oh... Very good, then.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Welp, might as well leave the heavy lifting\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "to these guys. Let's head down, shall we?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Oh, land! Sweet, blessed, glorious LAND!\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "I give thanks that I have set foot upon you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "into your stable embrace once more!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Oh, it feels so good! Two feet on sturdy ground!\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "This scent! This feel! People BELONG on land!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Nosuri appears so glad to reach shore that she\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "falls to the ground, rubbing her face against it\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "happily.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Seems a bit much, but it makes sense. She spent\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "most of the voyage green with seasickness.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I get what you mean, yeah? Didn't think I'd be\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "so glad to stand on somethin' that ain't movin'.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Is that how it is? I tend to feel more\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "comfortable aboard the ship than on land.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Well, you did spend a lot of your childhood on\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "a ship, didn't you?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Give me land over the ocean any day.\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Definitely land...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "So, this is the base of operations for the Tuskur\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "invasion...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I never thought I'd see a port in a place like\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "this...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "We look around to see other Yamatan ships\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "besides ours moored in the area.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "On the shore, there are small supply sheds and\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "barracks areas, and troops stationed for\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "defense.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "...How's the unloading?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "It seems to be going smoothly so far.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "I follow Kiwru's gaze to see our supplies being\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "unloaded from the ship.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "The crew flows in a stream between land and\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "ship, loading supplies onto small boats and\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "then carts.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Wooden crates onto the cart, please.\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Ah, that one is heavier than it appears.\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Do take care.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Guess we can grab that one, then.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Cocopo, could you help us carry this?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "♪♪♪♪♪♪~",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "As usual, Ougi's in his element. Guess I should\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "expect this by now.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Looks like we can head out pretty soon,\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "at this rate.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Awww, are we leaving already?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Yeah. We're delivering emergency supplies.\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "We should say goodbye to Lord Soyankekur\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "while we can...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "AAAAAAAAAAAATUUUUUUUYYYYYYY!!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Hm? Speak of the devil...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Sorry to keep you waiting, Atuy!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Whoa!? The hell!?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "What do you mean by kept me waiting, Papa?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Hahaha, can't you tell, my sweet little\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Atuy? I'm obviously coming along with you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "my darling sea blossom.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "After all, we're heading into enemy territory\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "now. And I can't very well let my Atuy just\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "stroll into danger alone, can I, pet?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Papa, I appreciate the thought, but I'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "fine. You need to stay put.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "What, are you worried about my ships? Oh, such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "thoughtful and considerate daughter, my Atuy is!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Don't you worry, my sweetheart, I'm leaving\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "behind enough soldiers to keep them safe as\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "houses.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "And besides, this port has troops under Raiko's\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "direct command. They don't need me hanging\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "about, do they, pumpkin?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "That's not what the problem is.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Ahahaha! You worried I've forgotten how to\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "swing a blade, now?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Hmhmhm... Your dear old daddy's not one of\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "the Eight Pillar Generals for nothing.\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I've never skipped a day of training.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Soyankekur puffs out his chest in pride, flexing\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "his muscles beneath the fancy clothes.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "In a chain reaction, all the men behind him\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "start flexing, and things start feeling...\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "sweaty.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "In other words, this is getting really weird.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Ugh... Please stop that...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Soyankekur, our primary mission is supply\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "delivery. If we travel in a large group, we'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "attract enemies.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Hm, all the same--",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "We'll be fine! I'm your daughter, aren't I?\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Those Tuskur soldiers are no match for me.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Oh, my Atuy... I suppose every fledgling's\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "bound to leave the nest one day...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Fine, fine. If that's how it is, I'll stay\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "here, my girl. But don't you go doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "anything reckless, aye?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "We know. Thanks, Papa.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Haku. I expect you'll keep my daughter\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "absolutely safe.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "His hand descends on my shoulder with a thump.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "R-Right...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "I'm sure you understand, but if anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "happens to her... well, we know who'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "answering for it, aye? Hope we're clear, lad.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "His grip on my shoulder tightens.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Gah!? Owowowow!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "He's smiling... but I can see murder in his\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "eyes...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Haku, may we have a moment?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "As Soyankekur leaves (albeit reluctantly),\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Nekone and Ougi walk over with a map in hand.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "We would like to survey our route to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "fortress beforehand.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Now, our current position is... here, at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "coastline.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "And the fortress currently housing Munechika and\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "the others is... here.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "It appears there's a rather large road that\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "leads from the shore to the fortress.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "It seems to be a direct path.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "It's pretty long. And it's out in the open...\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "This could be a problem.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Yes. It would be foolish to directly follow\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "this path.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "We'd be serving ourselves up to the enemy\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "forces on a platter.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "It appears previous attempts have been met with\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "grievous casualties.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "However... besides this road, the entire area\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "is far too mountainous to traverse.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Yes. My dear sister and I are used to such\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "areas, but our expertise means little for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "fully-loaded supply convoy.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Guess we just gotta prepare for the worst and\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "hit the road...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "...Haku.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Is anyone here thirsty? I got some fresh water\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "from that stream. It should be nice and cool.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Oh, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Thank you, dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Ah, you needn't have gone to such trouble.\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Much appreciated, I'm sure.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "The cool water feels good going down, after\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "being out in that salty sea wind for so long.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Whew, that hit the spot.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Ahhh, it has been a while since I have had\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "fresh water.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Indeed. Water is something of a valuable\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "resource when out at sea.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "What's the matter with her? Kuon's just been\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "quietly staring this way...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Haku, can I take a look at that map?",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Kuon reaches for the map, studying it intently.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "...I thought so. Since it's not recorded here,\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "the Yamatan forces must not have found it yet.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "This isn't the only path to this fortress.\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "There's another one that's more hidden.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Wait, really?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "It'll be a detour, and it's not well-maintained.\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "We may be found by beasts, but not Tuskur forces.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Dear sister...?",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "You think we'd be able to drive carts through it?",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "If we divide the cargo up into smaller groups...\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "then maybe?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Got it... OK, let's try that route then.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Ougi, you mind telling the guys setting up the\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "cargo?",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "If the roads won't be as well-maintained, we'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "have to adjust the equipment for the steeds.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Of course--allow me.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "What was that sigh for?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Why aren't you at all suspicious of me?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "...About what?",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "And when you just accepted that water from me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "I'm Kuon of TUSKUR! You do understand this,\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "don't you?",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "...I don't get it.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "You're clearly the one that knows the most about\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "this country.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "That's why I asked your opinion on this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "What's weird about that?",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Dear sister...",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "I-It's nothing. I think...\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "I think I'll go help Rulutieh!",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "I-I'll help too, dear sister--",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Probably better for Nekone and Rulutieh to\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "handle this rather than have me butt in.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "I should hurry and get ready to head out.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "So this is Tuskur, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "They call it the land where god sleeps.\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "The question is... what kind of god...?",
+   "pt": ""
+  }
+ ]
+}

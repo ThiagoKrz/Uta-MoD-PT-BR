@@ -1,0 +1,3460 @@
+{
+ "file": "23_07_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "We leave the imperial capital, and head straight\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "to the port city nearby.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "From there we'll take a ship, and head to Tuskur\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "by ocean, just as Munechika and the others did.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "As we get closer to our destination, a scent\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "hits our noses that's... hard to describe.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "It's the smell of the ocean.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "The trees by the roadside have taken strange\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "shapes, different from the ones back home.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "It makes me realize how far we've gone from\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "the imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "And as I remember the capital... I remember\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Shinonon, and the others we're leaving behind.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I'm also worried about Kuon, whose face clouds\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "more the farther we get from the capital.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "But all that aside...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "I-It's so hot...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Yeah. I heard it gets warmer in these parts,\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "but this is way beyond warm... It's hot as hell.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "What is this heat? It's like I'm trapped in a\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "sauna...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "We wipe the sweat from our brows, looking to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "sky with anguish on our faces.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "You think so? But it's such a lovely day out\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "today.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "So compared to Atuy's homeland, this heat's\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "practically nothing...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "But why the hell is it so hot? We haven't even\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "gone that far south.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "This heat clearly isn't from simple change in\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "latitude, but what else would affect it to this\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "degree?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Are the sea currents affecting weather patterns\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "this much? Or... is it because of...?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Haku, what's got you so deep in thought like\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "that? Come on, everyone's waiting.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Kuon calls out. Maybe it's my imagination, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "her chipper tone might be masking her own\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "feelings.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Not a word about Tuskur since we left. Kuon's\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "trying to avoid the subject so we don't feel\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "guilty...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Hey, Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "What's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "I want to make sure she's not pushing herself\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "too hard... but I don't want to pry.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "...Never mind. Be there in a sec.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "In the end, I can't bring myself to say\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "anything.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Merchant",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Step right up, step right up! We got cheap\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "shama, itow, and mamashu today! Super cheap!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "We arrive in some kind of bazaar with merchants\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "and shops of all sorts, full of activity and life.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "All of us forget the heat for a moment, gazing\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "around in awe at the unfamiliar sights.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Merchant",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Hey there, pretty lady! We got some real sweet\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "rintan fruits in right now! Why not try one?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "The shouts of the merchants fill the air.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Oh, wow. Look at this hustle and bustle!\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "I almost feel like I'm back home.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Your hometown's like this place?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "This port is governed by Atuy's father, Lord\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Soyankekur. Little wonder that it resembles\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Shyahoro.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "I see. So you're used to sights like this then,\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Atuy?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "It's as lively as the market in the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "capital, but everyone seems a bit more\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "aggressive.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "The items on offer here are... much different...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Rulutieh looks around with clear interest at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "products lining the shops, muttering to herself.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "A strange fish that I've never seen before...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Colorful apparel and accessories...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "What grabs my attention, though, are those huge\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "fruits. You'd need both arms to carry one...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "They're bright orange, and they give off an\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "alluring sweet scent that fills the area.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Wonder what that is. Are they going to pack\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "that stuff in the ship?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Ah, you've got your eye on those, have you, love?\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Well spotted!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "This fruit's actually a vital tool for any\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "seafarer.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "The rintan fruit? I have read of this...\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "It is used to hydrate at sea when drinking\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "water is scarce.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Ooh, clever clogs Neko! The fruit has a lot of\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "sweet juice, and it stays fresh for days and\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "days!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "That's why we often load a ship up with those,\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "instead of plain old water.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Um... Why don't you just load up a lot of water\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "then? Wouldn't that work just as well...?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "It doesn't take that long before water spoils,\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "pet. So we rely on these fruits a lot more.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Huh...? Water spoils...? What do you mean?\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Does the water taste bad?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "...Oh, right. I suppose Kujyuri's cold enough\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "that you don't have to worry about that.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "We can't have our water out in the sunlight\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "for too long, or it gets undrinkable.\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Spoils like milk.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "I... I had no idea that was possible.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Well, it makes sense. I bet water never spoils\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "where you're from, and the capital has running\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "water.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Atuy's right. There is absolutely no shame in\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "not knowing how to handle water situations on\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "a ship!",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Yep... That's about it.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Oh, this must be the fruit we ate while\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "traveling at sea. I was wondering how they kept\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "it so fresh.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "But the flavor was a little... well...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Hee hee, I think the one you had might have been\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "a touch overripe, Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Overripe?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Hey mister. Could me and my friends have\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "a piece of rintan each?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Merchant",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Right you are!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "We all get our slices of rintan and take a\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "bite out of them.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Hm... It has a unique flavor. Kinda sweet,\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "kinda sour... but it's pretty good.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Yes. I see why they use it for hydration\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "purposes--it is extraordinarily juicy.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Ah, brings back memories. I used to eat tons of\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "these back when I was cruisin' around on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "sea.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "It's very sweet and sour, but quite delicious.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Hm? I don't know why... It's a similar taste,\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "but a little different from what I remember.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "It felt much thicker. Much sweeter than this...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Mm. I suppose it's not bad.\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Ougi, grab me another one.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Understood. This one seems to be at peak\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "ripeness; doubtless the ideal time for\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "consumption.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Hmm... ngh!? *Cough, hack* What IS this...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "It tastes like liquor!",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Hee hee! Guess you got an overripe one too,\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Nosuri.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "The riper the rintan fruit gets, the more its\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "contents ferment into alcohol.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Kuon and Nosuri had the ripe ones, so that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "what happened to the insides.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Mister, which one's the ripest one you've got?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Merchant",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Oh, you're lookin' for a drink? Hold on a sec.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "The merchant brings out another fruit from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "back of his store.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Merchant",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "This one here's pretty ripe. Ain't all the way,\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "but should be a bit easier to drink.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "He opens up a hole on the fruit with a small\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "knife, and pours its contents out into a bowl.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "A murky-looking liquid gradually fills the\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "bowl...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Pretty neat, eh? As it gets ripe, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "inside-bits start melting in the shell.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "And the longer you let it sit, the better it\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "gets. The really old ones cost a fortune!",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Huh... sounds pretty cool. I'll take a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "sip, if you don't mind.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Oh, Haku, make sure you save some for me.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Hold it! If we're tasting liquor, you can leave\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "it to me.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "We all gather around, chatting happily about the\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "drink. It's like we never left the capital.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "You're all pretty carefree for folks sailin' off\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "to war.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "It makes me wonder if we're doing the right\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "thing... I mean...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Worried about the bosslady, eh?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Outwardly, she yet remains unreadable... but\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "who knows how she truly feels about all this.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "...Yes, it does worry me.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "As for my dear sister, you need not worry.\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "It has been a long time indeed since I have seen\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "her so carefree.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Doesn't seem to me as though your sister ever\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "worries about anything, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "We look over to find a number of men staring at\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "us from afar.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "The deputies of the Imperial Guard of the Right,\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "correct? We have come as your guides.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Yes, that's us... and you are?",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "They don't immediately answer her. They\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "carefully look us up and down, like they're\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "appraising us.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Who the hell are these guys?",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "They're dressed in fancy formal attire,\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "like the nobles in the capital.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "But they're definitely not giving off the vibe\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "of nobles.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "More like their demeanors are completely at odds\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "with what they're wearing...",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "All of the men are fairly tall, about the same\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "height as Jachdwalt.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Maybe not to General-Vurai-levels, but they're\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "all pretty ripped.",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Thanks to that, their formalwear is stretched\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "to its limits. Most of it looks ready to burst.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "It almost feels like they're being forced into\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "those clothes... The disconnect is almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "creepy.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Seriously, who the hell are these guys...?",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Oh, love, those people are--",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Just as Atuy seems about to explain, it happens.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "I hear a rumbling in the earth, and I see\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "something closing in on us with incredible\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "speed.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "...uuuuuuUUUYYYYYY!",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Atuy gives a sigh of resignation, her shoulders\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "drooping as she notices.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "AAAAAAAATUUUUUUUUUYYYYYYYY!!",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "From beyond the road I see a giant scruffy man\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "charging toward us, a massive dust cloud in his\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "wake.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Oh, how I've MISSED you!!",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "The man uses his momentum to bound high into the\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "air, then descends on Atuy like an unkempt hawk.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Ah!",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Wh-Wh-What is all this!?",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Oh, Atuy, Atuy, my Atuy!\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "How have you been!?",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "The man clutches Atuy in a ferocious hug,\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "rubbing his cheek happily against hers.",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "This is clearly an emergency, but it's such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "weird one that we're all frozen in place,\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "bewildered.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Y-Yes. It's, ah, been a while, hasn't it...\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Papa.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "P-Papa...?",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Atuy's father... Soyankekur the Mariner?\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "He seems pretty different from when I saw\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "him before...",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Oh, Atuy. You left home without so much as\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "a goodbye! I was worried sick about you, aye!",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "*Nuzzle, nuzzle, nuzzle*",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Egh... Uh, Papa?",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Ah, this feeling in my arms.\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "It brings back so many memories...",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "*Nuzzle, nuzzle, nuzzle*",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Papa, would you stop--Your stubble gets all\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "scratchy when you do that--",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "I rushed over fast as I could when I heard you'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "arrived!",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Owie owie owie! It's getting worse...\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Papa, that huuurts!",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "You must have been so lonely, out on your\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "own! But now you're back, you can stay by\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "my side forever and ever and ever and ever--",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "*Nuzzle, nuzzle, nuzzle*\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "*Nuzzle, nuzzle, nuzzle*\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "*Nuzzle, nuzzle, nuzzle*",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "I SAID IT HUUURTS!",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Atuy seems to have had enough, and thwacks\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "the man's head with the butt of her spear.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "...The man doesn't even flinch.\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "He just keeps beaming at Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "You're... the same as always, Papa.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Well now! Allow me to introduce myself.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "I'm Soyankekur. As you might have figured\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "out, I'm the proud father of dear little\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Atuy here.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Soyankekur the Mariner. After that, I'd think\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "it was a joke, but... he does have the aura\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "of a general.",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "He's not enormous or anything, but he's lean,\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "with a lot of muscle. Kinda like Oshtor and\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "And as proof...",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "She's smiling, but her tail is swaying at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "same time. She's being cautious... and wary.",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Now, you must be Haku. I've heard a lot about\\n",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "you from all Atuy's letters.",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "The way I hear it, Atuy relied on you quite a\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "bit while she was staying in the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "capital.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Well, I suppose I'd better extend my gratitude\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "in Atuy's stead, aye? Pleasure to finally\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "make your acquaintance, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Uh, likewise...",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "I hesitantly take the offered hand as he grins\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "broadly, showing off his pearly-white teeth.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "He doesn't seem like a bad person, just...\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "how do I put it... A tad overbearing?",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "Now I think I understand why Atuy hasn't talked\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "about her family before.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Now then, boy... Let's move on to a more\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "important topic.",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "Soyankekur continues the conversation,\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "my hand still trapped in his.",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "What, exactly, is the relationship between\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "you and my Atuy?",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "THAT'S the more important topic!?",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "Oh, me and him? I suppose he's a very special\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "person to me, aren't you, love?",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "You know, we don't keep secrets from each other.\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "Someone I can speak freely with. Like that!",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "I guess you could say that. It's more like I\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "listen to you vent whenever you get rejected...",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "Soyankekur's smile abruptly twists, his face\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "hardening at his daughter's words.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "A...Atuy?",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "Ooh, and sometimes we meet up for drinks, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "go at it until morning. Just nonstop!",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "...A-ha. Go at it, eh...?",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "His grip instantly intensifies.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "...Haku.",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "Seems like you've been taking more care\\n",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "of my daughter than I thought...\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Heh... heh heh heh...",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "Um, I think there's been a misunderstanding--",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "Yeek!",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "H-Holy crap, how is his hand that strong...!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "It's like I'm being crushed in a vise...!",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "N-No, really! By \"go at it\" she just means\\n",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "we'd DRINK until the morning, it's not like\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "we're--",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "Now that I think about it, you and Atuy do go\\n",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "out on your own a lot, late at night...",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "Look, the ambiguous commentary ISN'T HELPING!",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "Another servant.",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "She is a new member that also serves our\\n",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "Master.",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "...You disgust me.",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "...I see. Let's have a little chat, you and I,\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "and we can talk about everything you've been\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "doing... in excruciating detail.",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Look, I'm telling you, you've got it all wrong!",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "I look to Atuy for some help.",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Hmmm?",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "...She seems totally unaware of where this\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "conversation's gone, waving back with a cheery\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "smile.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "Wha--Are you--Can't you take a hint...!?",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "Let's you and I take a little walk, aye, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "...Later that day.",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "With enough explanation and desperation, he\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "finally believes that we were only drinking.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "Atuy... But WE'VE never stayed up all night\\n",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "enjoying fine drink and fine banter...",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "...Although I'm not sure if he's totally\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "convinced yet.",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "We arrive at the harbor, with Soyankekur as\\n",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "our guide.",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "So? How do you like her? You're looking at my\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "pride and joy... my castle.",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "He brings us to a massive ship, far beyond the\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "scale of any of the other boats docked there.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "It's no metaphor. This ship is practically a\\n",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "castle in its own right.",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "That thing's huge...",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "Heh heh. A real beauty, isn't she? Aye, she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "my castle, and the finest prize my liege\\n",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "could offer me... The Pororounha!",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "She and I will see you lot all safely to Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "Huh? Wait, you're coming with us, Papa?",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "Naturally! Why wouldn't I handle this\\n",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "personally?",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "It was a favor asked of me by Lord Oshtor\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "himself.",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "Come on, it's clear you're only doing this\\n",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "cause Atuy's here...",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "I guess it makes sense, though. Atuy's the\\n",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "princess of Shyahoro. It figures she'd have\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "escorts.",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "A large number of sailors rush to and fro,\\n",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "loading up the ship with crate after crate of\\n",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "supplies.",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "We'll be departing soon...",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "Ah, what orderly and swift movements! It's\\n",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "almost refreshing to see such efficient command.",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "I suppose you aren't Soyankekur the Mariner for\\n",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "nothing. My father praised you as a worthy rival.",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Not even Kuon can hide her awe at the expertise\\n",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "of the well-trained sailors. Her gloom seems to\\n",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "have faded.",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "Should be ready before the sun reaches its\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "zenith, I expect. Just a bit longer until\\n",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "we set out.",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "We're counting on you to get us there in one\\n",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "piece.",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "Oh, no worries, chum. You've absolutely nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "to worry about anymore.",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "After all, it'll all be SMOOTH SAILING\\n",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "from here! Get it!? AHAHAHAHAHA!",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "At his dad-joke quality pun, the men around\\n",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "us all laugh heartily along with him.",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "...Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "...Anyway, looks like we're about ready to\\n",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "leave port.",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "Tuskur, huh...",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "Munechika... and Maro...\\n",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "Hope they're all right.",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "All right, boys, anchors aweigh!\\n",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "Cast off!",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "Crew",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "SIR!",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "A raucous response from the crew erupts as the\\n",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "ship is unmoored.",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "All the sails raise and unfurl, and the ship\\n",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "begins to drift out to sea.",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "Our destination: Shyahoro!",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "I climb up a short stairway from the cabin to\\n",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "reach the top of the deck.",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "Mysterious. By my calculations, a ship of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "size could never sail as smoothly as this.",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "Not to mention the ship moves without a rowing\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "crew, or even the spells of a mage.",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "You're right. I've traveled quite a bit now,\\n",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "but I've never seen a ship both this big and\\n",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "fast.",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "It's just a thought, but perhaps the ship runs\\n",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "on eldcraft.",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "That is... a possibility. I cannot imagine\\n",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "any other clear explanation.",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Hey, Nekone. How much of those stories about\\n",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "eldcraft do you think are true?",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "The writings of the ancients talked about such\\n",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "unimaginable forms of transport...",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "Steedless carriages, silver serpents that carry\\n",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "people in their bellies, metallic birds, even\\n",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "ships that sail the stars...",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "They sound so absurd, said aloud.\\n",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "I was often teased as a child for believing in\\n",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "such stories.",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "But the more I study it, the more I think these\\n",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "can't just be fantastic tales.",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "...I agree!",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "The two begin to talk animatedly, comparing\\n",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "their notes on ancient legends.",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "Kuon seems to have forgotten her worries\\n",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "for the time being...",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "In actuality, the imperial capital itself\\n",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "holds the key. I wonder how they would react\\n",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "if they knew...",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Unfortunately for them, I can't bring them\\n",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "any closer to the truth.",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "Oh, it's not that bad.",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "I get to the starboard side to find Atuy and\\n",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "Nosuri in conversation.",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "Atuy seems depressed. She leans on the railing\\n",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "with both arms, resting her chin on her hands\\n",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "and sighing.",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "What's up? Why the long face?",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "Oh, hey there, love...",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "Well, I'm just a touch exhausted right now...",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "I'm pretty sure I know what's got her so\\n",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "worn down.",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "Er, well... I think your dad's a great guy.",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "Do you really mean that?",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "I think so as well. He seems like a wonderful\\n",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "father figure.",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "I see... Well... it's not like I hate him\\n",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "or anything.",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "I mean, when it comes down to it, I do like\\n",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "Papa.",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "He's strong, and reliable, and I do admire him...",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "But... that's exactly why I wish he'd act a bit\\n",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "more proper.",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "I guess she feels conflicted about how he melts\\n",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "into a puddle around her.",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "Now that I think about it, all the crew here\\n",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "wear such fashionable clothes, including your\\n",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "father.",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "I was expecting something more... ragged.\\n",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "Practical, you know?",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "Hee hee, you think so? That was actually all\\n",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "my idea.",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "A while back, they'd all wear these dreadful\\n",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "musky-looking clothes.",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "They'd walk around town in their undies, never\\n",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "wash, use such vulgar language--I couldn't have\\n",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "it!",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "Hm. I suppose that isn't acceptable behavior.\\n",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "A good man must present themselves well!",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "You think so? Aren't all sailors kinda like that?\\n",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "That's closer to my mental image of one...",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "No, no, no, no, no! I won't accept that.\\n",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "Everything's different now. We don't go\\n",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "raiding and pillaging!",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "The Mikado needs us to preserve order and\\n",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "oversee trade. We can't have men trotting\\n",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "around in undies.",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "I'd rather run away from home than have some\\n",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "poor dear think that was the official uniform\\n",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "of Shyahoro...",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "Uh, didn't you already run away from home...?",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "I guess I can understand where you're coming\\n",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "from.",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "So since I decided all this was unacceptable,\\n",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "I came up with a plan.",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "All I had to do was make everyone look\\n",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "fashionable!",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "From that point on, I made sure the sailors\\n",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "tidied up, wore nice clothing, and talked\\n",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "properly.",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "It was no easy thing! I tried to make them so\\n",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "fashionable--I picked out the most popular\\n",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "suits I could find...",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "But you have to start somewhere, don't you?",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "Atuy pulls out what looks like a block of\\n",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "prints as she says this.",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "All of them feature colorful drawings of thin\\n",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "and handsome men wearing flashy clothing.",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "\"The hottest new menswear that's all the rage\\n",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "in the imperial capital!\"",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "\"All the girls' eyes are on me thanks to this\\n",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "one weird trick!\"",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "\"Mononofu's Warehouse. You're gonna love the\\n",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "way you look--we guarantee it.\"",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "Hm, those look pretty good.",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "You think so? That's what I thought too...",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "...at the time, anyway. I don't know where I\\n",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "went wrong.",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "In reality, it looked so different from what I\\n",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "had imagined...",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "Really? I don't think it looks THAT bad.",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "Well, it's kind of understandable...",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "The drawings are all of slim and tall handsome\\n",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "men with long legs.",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "But the sailors are all barrel-chested,\\n",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "musclebound lugs with legs like tree trunks.",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "Clothes or not, they'll never look anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "like the guys in these drawings.",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "*Sigh*... I suppose it's best to leave these\\n",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "to the boys who can pull it off.",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "I head over to the port side to find Rulutieh\\n",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "watching the shore, standing near the railing.",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "I see a number of seagulls circling Rulutieh,\\n",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "as though they're having a conversation with\\n",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "her.",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "I guess animals really do tend to flock to her.",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "en": "Oh, Sir Haku...",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "en": "What were you looking at?",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "en": "I saw a... very big fish over there...",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "en": "I follow Rulutieh's pointed finger to a large\\n",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "en": "school of fish, swimming alongside the ship.",
+   "pt": ""
+  },
+  {
+   "id": 559,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 560,
+   "en": "Their silver scales glitter serenely as the\\n",
+   "pt": ""
+  },
+  {
+   "id": 561,
+   "en": "light plays off of them.",
+   "pt": ""
+  },
+  {
+   "id": 562,
+   "en": "I can't help but stare in awe at the sight.",
+   "pt": ""
+  },
+  {
+   "id": 563,
+   "en": "It's so... beautiful...",
+   "pt": ""
+  },
+  {
+   "id": 564,
+   "en": "Yeah, when you see them like this...\\n",
+   "pt": ""
+  },
+  {
+   "id": 565,
+   "en": "It really is.",
+   "pt": ""
+  },
+  {
+   "id": 566,
+   "en": "I've only ever seen dried fish... I never knew\\n",
+   "pt": ""
+  },
+  {
+   "id": 567,
+   "en": "how large and beautiful they could be.",
+   "pt": ""
+  },
+  {
+   "id": 568,
+   "en": "I dunno if I've ever seen dried fish that could\\n",
+   "pt": ""
+  },
+  {
+   "id": 569,
+   "en": "be beautiful--Ah, better not spoil the moment.",
+   "pt": ""
+  },
+  {
+   "id": 570,
+   "en": "Oh... Sir Haku, look at that!",
+   "pt": ""
+  },
+  {
+   "id": 571,
+   "en": "Again I look, and this time I see a large\\n",
+   "pt": ""
+  },
+  {
+   "id": 572,
+   "en": "creature jump up from the waters--\\n",
+   "pt": ""
+  },
+  {
+   "id": 573,
+   "en": "big enough to ride, even.",
+   "pt": ""
+  },
+  {
+   "id": 574,
+   "en": "Eee! Eeeee!\\n",
+   "pt": ""
+  },
+  {
+   "id": 575,
+   "en": "*click, click, click, click*",
+   "pt": ""
+  },
+  {
+   "id": 576,
+   "en": "They almost seem to be chirping happily,\\n",
+   "pt": ""
+  },
+  {
+   "id": 577,
+   "en": "waving their fins as if in greeting.",
+   "pt": ""
+  },
+  {
+   "id": 578,
+   "en": "Oh, they're adorable...",
+   "pt": ""
+  },
+  {
+   "id": 579,
+   "en": "They spin around each other, as if giving us a\\n",
+   "pt": ""
+  },
+  {
+   "id": 580,
+   "en": "show, occasionally spouting little bursts of\\n",
+   "pt": ""
+  },
+  {
+   "id": 581,
+   "en": "water.",
+   "pt": ""
+  },
+  {
+   "id": 582,
+   "en": "They sure seem friendly.",
+   "pt": ""
+  },
+  {
+   "id": 583,
+   "en": "Hee... Maybe they're saying hello to us.",
+   "pt": ""
+  },
+  {
+   "id": 584,
+   "en": "That's exactly right. They're glad to see you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 585,
+   "en": "Rulie!",
+   "pt": ""
+  },
+  {
+   "id": 586,
+   "en": "Looks like Atuy's come to join us.",
+   "pt": ""
+  },
+  {
+   "id": 587,
+   "en": "Tantans are awfully clever. They came to say\\n",
+   "pt": ""
+  },
+  {
+   "id": 588,
+   "en": "hello, since they've never seen you before.",
+   "pt": ""
+  },
+  {
+   "id": 589,
+   "en": "Hee hee... that's so sweet of them...",
+   "pt": ""
+  },
+  {
+   "id": 590,
+   "en": "Rulutieh seems unable to take her eyes off\\n",
+   "pt": ""
+  },
+  {
+   "id": 591,
+   "en": "the friendly tantans.",
+   "pt": ""
+  },
+  {
+   "id": 592,
+   "en": "Plus, they taste delicious!",
+   "pt": ""
+  },
+  {
+   "id": 593,
+   "en": "...Um?",
+   "pt": ""
+  },
+  {
+   "id": 594,
+   "en": "Rulutieh's smile turns glassy.",
+   "pt": ""
+  },
+  {
+   "id": 595,
+   "en": "Ooh, they're great in a fry-up. Smoking them's\\n",
+   "pt": ""
+  },
+  {
+   "id": 596,
+   "en": "good too. Just a bite, and you'll be in utter\\n",
+   "pt": ""
+  },
+  {
+   "id": 597,
+   "en": "bliss.",
+   "pt": ""
+  },
+  {
+   "id": 598,
+   "en": "Uh... huh?",
+   "pt": ""
+  },
+  {
+   "id": 599,
+   "en": "Um... You're... going to eat them?",
+   "pt": ""
+  },
+  {
+   "id": 600,
+   "en": "Yup.",
+   "pt": ""
+  },
+  {
+   "id": 601,
+   "en": "These ones.",
+   "pt": ""
+  },
+  {
+   "id": 602,
+   "en": "Yup.",
+   "pt": ""
+  },
+  {
+   "id": 603,
+   "en": "It's... erm... \"mutual coexistence\"?\\n",
+   "pt": ""
+  },
+  {
+   "id": 604,
+   "en": "They tend to help us on fishing trips, and we\\n",
+   "pt": ""
+  },
+  {
+   "id": 605,
+   "en": "share our catches.",
+   "pt": ""
+  },
+  {
+   "id": 606,
+   "en": "B-But then, why--",
+   "pt": ""
+  },
+  {
+   "id": 607,
+   "en": "Sometimes their numbers get a bit out of control.\\n",
+   "pt": ""
+  },
+  {
+   "id": 608,
+   "en": "That's when we have to draw the line, see.",
+   "pt": ""
+  },
+  {
+   "id": 609,
+   "en": "Otherwise they'd eat all the fish right up,\\n",
+   "pt": ""
+  },
+  {
+   "id": 610,
+   "en": "and there'd be nothing left for us people.",
+   "pt": ""
+  },
+  {
+   "id": 611,
+   "en": "Eeeee, eeee!\\n",
+   "pt": ""
+  },
+  {
+   "id": 612,
+   "en": "*click, click, click* ",
+   "pt": ""
+  },
+  {
+   "id": 613,
+   "en": "Hee hee, you guys are so cute... I promise I'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 614,
+   "en": "eat you myself to show my respect.",
+   "pt": ""
+  },
+  {
+   "id": 615,
+   "en": "When the time comes, I'll make some for you\\n",
+   "pt": ""
+  },
+  {
+   "id": 616,
+   "en": "too, Rulie!",
+   "pt": ""
+  },
+  {
+   "id": 617,
+   "en": "Atuy leaves us with this cheery thought,\\n",
+   "pt": ""
+  },
+  {
+   "id": 618,
+   "en": "waving goodbye with a smile.",
+   "pt": ""
+  },
+  {
+   "id": 619,
+   "en": "...OK...",
+   "pt": ""
+  },
+  {
+   "id": 620,
+   "en": "Rulutieh's expression is pale and distant\\n",
+   "pt": ""
+  },
+  {
+   "id": 621,
+   "en": "as she contemplates the cruelties of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 622,
+   "en": "world.",
+   "pt": ""
+  },
+  {
+   "id": 623,
+   "en": "...I guess she can't reject it outright\\n",
+   "pt": ""
+  },
+  {
+   "id": 624,
+   "en": "because she understands about coexisting\\n",
+   "pt": ""
+  },
+  {
+   "id": 625,
+   "en": "with nature...",
+   "pt": ""
+  },
+  {
+   "id": 626,
+   "en": "...I don't know if there's anything I can say\\n",
+   "pt": ""
+  },
+  {
+   "id": 627,
+   "en": "to make her feel better.",
+   "pt": ""
+  },
+  {
+   "id": 628,
+   "en": "None of us even get off the boat when we arrive\\n",
+   "pt": ""
+  },
+  {
+   "id": 629,
+   "en": "at Shyahoro.",
+   "pt": ""
+  },
+  {
+   "id": 630,
+   "en": "The crew quickly gets the ship resupplied,\\n",
+   "pt": ""
+  },
+  {
+   "id": 631,
+   "en": "and soon we're back on the path to Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 632,
+   "en": "I head for the stern of the boat, hearing a\\n",
+   "pt": ""
+  },
+  {
+   "id": 633,
+   "en": "quiet singing from that direction.",
+   "pt": ""
+  },
+  {
+   "id": 634,
+   "en": "That's a really pretty voice...",
+   "pt": ""
+  },
+  {
+   "id": 635,
+   "en": "Who could it be? I'm pretty sure I only remember\\n",
+   "pt": ""
+  },
+  {
+   "id": 636,
+   "en": "seeing burly guys on this ship.",
+   "pt": ""
+  },
+  {
+   "id": 637,
+   "en": "I look over to find Uruuru and Saraana sitting\\n",
+   "pt": ""
+  },
+  {
+   "id": 638,
+   "en": "at the ship's edge, legs dangling over the side.",
+   "pt": ""
+  },
+  {
+   "id": 639,
+   "en": "Oh. Uruuru and Saraana...",
+   "pt": ""
+  },
+  {
+   "id": 640,
+   "en": "I lean back against the cabin and listen to\\n",
+   "pt": ""
+  },
+  {
+   "id": 641,
+   "en": "their song for a while.",
+   "pt": ""
+  },
+  {
+   "id": 642,
+   "en": "A gentle song, with the waves as accompaniment.\\n",
+   "pt": ""
+  },
+  {
+   "id": 643,
+   "en": "It's quiet and soft, and somehow nostalgic.",
+   "pt": ""
+  },
+  {
+   "id": 644,
+   "en": "I initially only listen out of curiosity, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 645,
+   "en": "after a while, I'm completely entranced.",
+   "pt": ""
+  },
+  {
+   "id": 646,
+   "en": "When you look at the both of them like this...",
+   "pt": ""
+  },
+  {
+   "id": 647,
+   "en": "They have an ethereal beauty to them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 648,
+   "en": "Like a pair of perfectly crafted dolls.",
+   "pt": ""
+  },
+  {
+   "id": 649,
+   "en": "As I think to myself, the two of them seem to\\n",
+   "pt": ""
+  },
+  {
+   "id": 650,
+   "en": "notice me standing there.",
+   "pt": ""
+  },
+  {
+   "id": 651,
+   "en": "Master.",
+   "pt": ""
+  },
+  {
+   "id": 652,
+   "en": "Is there something you require?",
+   "pt": ""
+  },
+  {
+   "id": 653,
+   "en": "Oh, sorry. Didn't mean to disturb you. Go ahead,\\n",
+   "pt": ""
+  },
+  {
+   "id": 654,
+   "en": "just pretend I'm not here or something...",
+   "pt": ""
+  },
+  {
+   "id": 655,
+   "en": "More important to be with you.",
+   "pt": ""
+  },
+  {
+   "id": 656,
+   "en": "It is much more important for us to be at your\\n",
+   "pt": ""
+  },
+  {
+   "id": 657,
+   "en": "side, Master.",
+   "pt": ""
+  },
+  {
+   "id": 658,
+   "en": "That so...",
+   "pt": ""
+  },
+  {
+   "id": 659,
+   "en": "Master, please come here.",
+   "pt": ""
+  },
+  {
+   "id": 660,
+   "en": "...I have no idea how, but they suddenly produce\\n",
+   "pt": ""
+  },
+  {
+   "id": 661,
+   "en": "a cushion for me to sit on.",
+   "pt": ""
+  },
+  {
+   "id": 662,
+   "en": "Oh, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 663,
+   "en": "We shall ready a bed immediately.",
+   "pt": ""
+  },
+  {
+   "id": 664,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 665,
+   "en": "Blue waters. Blue sky. Passion.\\n",
+   "pt": ""
+  },
+  {
+   "id": 666,
+   "en": "Recipe for romance.",
+   "pt": ""
+  },
+  {
+   "id": 667,
+   "en": "We will be bonded together in the vast ocean\\n",
+   "pt": ""
+  },
+  {
+   "id": 668,
+   "en": "under the blue sky. This is our destiny...\\n",
+   "pt": ""
+  },
+  {
+   "id": 669,
+   "en": "our fate.",
+   "pt": ""
+  },
+  {
+   "id": 670,
+   "en": "You guys get more and more aggressive about this\\n",
+   "pt": ""
+  },
+  {
+   "id": 671,
+   "en": "every time, don't you!?",
+   "pt": ""
+  },
+  {
+   "id": 672,
+   "en": "And they're just the same old twins as always.\\n",
+   "pt": ""
+  },
+  {
+   "id": 673,
+   "en": "Geez...",
+   "pt": ""
+  },
+  {
+   "id": 674,
+   "en": "...Hey, about that song.",
+   "pt": ""
+  },
+  {
+   "id": 675,
+   "en": "A lullaby.",
+   "pt": ""
+  },
+  {
+   "id": 676,
+   "en": "It is a lullaby that our mother sang to us\\n",
+   "pt": ""
+  },
+  {
+   "id": 677,
+   "en": "when we were young.",
+   "pt": ""
+  },
+  {
+   "id": 678,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 679,
+   "en": "Hey, Uruuru, Saraana. Would... you mind singing\\n",
+   "pt": ""
+  },
+  {
+   "id": 680,
+   "en": "me that song again?",
+   "pt": ""
+  },
+  {
+   "id": 681,
+   "en": "...As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 682,
+   "en": "It feels like a song I know... from long, long\\n",
+   "pt": ""
+  },
+  {
+   "id": 683,
+   "en": "ago.",
+   "pt": ""
+  },
+  {
+   "id": 684,
+   "en": "I relax, letting the song take over my thoughts\\n",
+   "pt": ""
+  },
+  {
+   "id": 685,
+   "en": "as I rest at the ship's edge...",
+   "pt": ""
+  },
+  {
+   "id": 686,
+   "en": "All the emotions that have been flooding my\\n",
+   "pt": ""
+  },
+  {
+   "id": 687,
+   "en": "mind slowly calm, and fade away.",
+   "pt": ""
+  },
+  {
+   "id": 688,
+   "en": "My mind is filled with peace, and--if only\\n",
+   "pt": ""
+  },
+  {
+   "id": 689,
+   "en": "for a little while--I let myself forget the\\n",
+   "pt": ""
+  },
+  {
+   "id": 690,
+   "en": "hardships ahead of us.",
+   "pt": ""
+  }
+ ]
+}

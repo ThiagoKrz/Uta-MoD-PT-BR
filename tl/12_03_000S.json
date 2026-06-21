@@ -1,0 +1,2120 @@
+{
+ "file": "12_03_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Hm. It really isn't moving... It must be broken\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "after all, then.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Having given up trying to get the mill moving, Kuon\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "mutters to herself, peering at the gears.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Ah, so this thing's gotta be the buhrstone mill for\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "grinding... And this must be the mortar.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "I think I get it. The waterwheel rotates the rod,\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "which turns the gears, which move the mill.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Seems like it's busted at the moment, though.\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "How am I supposed to move this thing?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "That's just how the pieces fall, I guess. Haku, I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "going to have you turn the amam-grinding stone.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Turn? Wait, you mean...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I'll show you. First, take amam from the bag and\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "pour it into the mill...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Kuon opens one of the sacks lying piled in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "corner, pouring its contents out into the mortar.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "And then... you turn the mill.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "She grabs ahold of a handle jutting from the round\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "millstone and gives a small, almost casual push...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "*GRRRRNGGKK*",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "The mill spins with unreasonable force for that tiny\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "push, grinding and crushing the amam into powder.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Ah, maybe I put my back into that one a little much.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "A little much!? Wait, is something b--is that SMOKE?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Lo and behold, the friction of all that force\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "created smoke, gently rising from the mill.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Give it a try, in any case.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Like hell I'll be able to do that! Where do you even\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "get the strength for something like this?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "But if I recall... You're supposed to walk in a\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "circle with the handle to get the mill going, right?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "I may not be able to do it like her, but getting it\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "spinning should be an easy enough task.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "I'd prefer not to work, but I should show my\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "gratitude. I take the handle and begin to push.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Alley-oop.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "*Grrrrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Not exactly light, but... I think I can handle this.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "I mean--how useless would I be if I couldn't? She\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "can't be expecting me to screw this up, right?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Excellent. You shouldn't have any problems, I think.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "I have some errands to tend to, so you'll be all\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "right if I leave you alone here, right, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Yeah. I just need to grind this stuff into powder,\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "right?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Uh huh. I'll leave you to it, then.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Welp. Might as well get this over with.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "*Grrrrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Push, push, puuuuuuuuush...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "*Grrrrrrrrrrrrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Spin, spin, keep on spinning...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "*Grrrrrrrrrrrrrrrrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Don't get me wrong; I'm glad it's not strenuous,\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "but man, I'm bored. This is monotonous work.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "*Grrrrrrrrrrrrrrrrrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Not to mention this thing is barely putting out any\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "powder at all. It took no time at all for Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "This is gonna take forever, at this rate. I should\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "pick up the pace.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "*Grrrrrrrrrrrrrrrrk...!*",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Phew, first bag down...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Well... Time to take a break.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Hup--whew...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Geez. All that for ONE bag! All that work, and I've\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "only finished the first little bit!? Come on!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Gah. There's no way I'm getting all this done.\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "I was way too optimistic. What am I gonna do?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "My legs have turned to jelly, my feet are\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "blistering, the boredom is killing me...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Why the hell do I need to turn this thing all day\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "like I'm livestock or something, anyway?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "I wouldn't even have to do this if they'd fixed\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "their damn mill in the first place.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Laying on the ground, I glance toward the system of\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "gears connected to the mill.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "They said something like... the repairman hasn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "come yet, but it's not like mills are complicated.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "If someone had the mind to do it, I'm sure they\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "could--eh?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "That's it! All I've gotta do is fix this thing.\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Why didn't I think of that? It's so obvious!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "I pick myself up and set about examining the\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "structure of the mill.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Carefully, I scrutinize each part in sequence,\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "finally coming to a gear that feels... off.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "...Yeah, this is the one. The gear for the grinding\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "stone cracked and got stuck. No wonder it won't move.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Now, what to do? If the gear itself is broken, is\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "there anything I can... hm?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "This is... Ah, now that I look closely, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "mechanism for the mortar is exactly the same.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "If that's the case, can I just pull a gear that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "not in use from another part of the machine...?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "*Crrk*...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "If I drop that right in here, it should spin...\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Probably.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "*THUNK*",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I slide off the broken gear and replace it with\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "another one of the same size.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "...I know this was my idea, but wow. I wasn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "expecting it to fit so perfectly.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "The gear from the other mechanism is just the right\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "size. Did no one else really think of this?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Whatever. No way to know until I test it out.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Moving over to the window, I find the rope holding\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "the waterwheel in place and untie it.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "*Grrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "*Grrk*...\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "*CLANK*\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "*Groan*...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "With a loud sound, the axle in the center slowly\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "begins to rotate...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "The gears follow suit, and finally, the mill starts\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "to move as well.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "*Gr-Grrrrrrrrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Oh... Hey, all right, we've got movement.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "The amam inside the mill falls out in a steady\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "stream of fine powder.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Yes! Success! Now all I have to do is sit and reap\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "the rewards.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "I sit back down on the floor and kick my feet up\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "for a nice, long, well-deserved break.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "*Grrrrrrrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "The mill continually spins before me, quickly\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "overtaking my efforts from before. It's amam\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "powder city.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "I figure if it keeps this pace up, I should be done\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "by nightfall.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Really, I should have done this from the st--",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Footsteps from outside interrupt my thoughts.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Acting on reflex and instinct, I quickly stand and\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "move to the mill.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Haku, everything going all right in here?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Just as I reach the mill, Kuon pokes her head in,\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "holding a tray in her hands.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Ungh!? O-Oh, yeah. Doing great.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "For some reason, I find myself with my hands around\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "the handle, \"pushing\" the freely rotating mill.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Why am I acting like a kid trying to hide shirking\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "his homework from his parents?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Ahaha, looks like it's going well, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Well, this is--",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "...Wait. Hold up.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "I catch myself just as I'm about to explain to Kuon\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "how I swapped in an auxiliary gear, pausing.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "If the mill is repaired, there's no point to me\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "spinning this stupid thing.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Which means I wouldn't have to be here, and Kuon\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "would just find another job for me to do, right?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Thinking back, I recall the conversation Kuon had\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "with the innkeeper...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "There's help needed, hm... cutting stones at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "quarry, and hauling fresh lumber. How's that sound?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "No, no, no. No more. I've had my fill. I reject,\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "I renounce, I REFUSE this \"work\"...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Guess there's no choice. Kinda sucks lying to her,\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "but I'm gonna pretend I'm working for now.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Kuon doesn't seem to catch on, for she steps inside\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "and sits on a bench with her tray, tail curling.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "You're probably tired from all that work. I brought\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "some tea. C'mon, come take a break with me.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Wh--?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Two cups sit perched on the tray, warm steam rising\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "from their depths.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "...Not good.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "If I let go now, this thing is gonna keep moving on\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "its own, and it'll be a dead giveaway.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Is something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Uh, no, just... I'll be done with this bag in a bit,\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "so I'll stop for a break then.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Your tea's going to get cold, th--\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "...No, you shouldn't push yourself so hard. You've\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "only just recovered...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "You really should take a small break for your\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "health, you know. I can switch with you for a bit.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Huh? Uh... um. No thanks. This is my job, after all.\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Mhm. Yep.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "...She'll definitely figure me out if we switch off.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "You're sure you're not pushing yourself over your\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "limit?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "O-Of course not.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Well, if you say so. I suppose it was rude of me to\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "interrupt while you're working so hard.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Kuon smiles, taking a delicate sip of her own tea.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Hmhm. I have to say, I'm a little relieved.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "A-About what?",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "I was a little worried you were going to starve to\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "death, the way you were carrying on.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "You were so weak. I wasn't sure if you were going\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "to survive.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "...What? Was I really in that dire a situation?",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "I didn't think it was THAT bad.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "You were struggling to carry loads even children\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "could handle. You could barely walk with them, even.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "In a weakened state like that, I was worried you'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "be no good for manual labor.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Your hands look very clean, too. I expect you've\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "never held a hoe, let alone done any hunting.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Does she really think I'm that hopeless? Are my\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "circumstances really THAT bad?",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "But judging by how you're doing with that mill,\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "I guess your body was just recovering.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Seeing you back at full strength is really\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "relieving.",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "W-Well now what do I do? I can't just ruin\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "everything she just said and tell her the truth,\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "now...",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "*Grrrrrrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Crap, I'm getting really tired. I actually DO want\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "to take a break, but I can't while Kuon's here.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "I feel like I'm being ungrateful by deceiving her,\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "but I'm really at my limit here.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "H-Hey, Kuon. I think I can handle this by myself, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "if you have other stuff to do, don't wait up.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Hm. I... I suppose you're right, but I don't feel\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "good leaving you all alone, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "You don't trust me much, do you?",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Ngh. Did she figure out that I'm trying not to work?\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Please, just take the out and go. Please.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "It's not that. I'm just worried that if I take my\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "eyes off you, you might just fall down and die.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Come on, even I'm... h-hah... hah.\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "I'm not that weak...",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "...I think?",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "As the one who took you in, it's my duty\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "to see to your health.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "If I'm not capable of doing that, then it was wrong\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "of me to bring you along back there.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Hah... h-hahh... It's... nice to hear you say that,\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "but I'm not too comfortable with so much worrying.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "I'm sure you're busy. Don't let me keep you.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Really? Well, if you insist, I'll be on my way.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Kuon sets down her cup and gracefully stands.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Just remember, don't overdo it, OK? Take breaks\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "every once in a while.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "All right, understood.",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "I get it, so would you please go so I actually CAN\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "take a break?",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Good!",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Bhhaahhh...",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Once I'm sure Kuon is out of earshot, I crumple to\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "the ground beneath the mill.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Phew. Somehow, I managed to play it off. I feel\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "guilty, but I'll worry about that later.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "I guess I'll grab some tea before--",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Oh, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Nghyaaah!?",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "I jump back on the mill in the nick of time.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "It's probably a little cold now, but the tea...\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Is... Is something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "N-Nope. Nothing. Nothing at all.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Really? Well, it's important to stay hydrated. Drink\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "the tea when you can.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Yeah, understood.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "OK, keep up the good work.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "This time, I keep my ears open for any unusual\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "sounds.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Kuon's footsteps slowly grow more and more distant\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "until--finally--I can't hear them any more.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Geez... thought my heart was gonna leap right out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "my chest.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "I wipe the sweat from my brow and regard the mill.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "What do I do now, though? I have no way of telling\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "when Kuon will be back, or when this will be done.",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "There's gotta be a way to wrap this up faster. Maybe\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "if I get the mill to turn more quickly...?",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Once again, I examine each part of the mechanism in\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "sequence, trying to puzzle out my dilemma.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "If I want to increase the grinding speed, I could\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "change up the gear ratio. It'd work, in theory.",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "There's a bunch of gears that aren't moving right\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "now, anyway. If I just swap those in...",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Brain, buddy, you are on point today.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "It took some trial and error, but sure enough, I got\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "the gears rearranged successfully.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "As the last gear slots into place, another loud\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "THUNK heralds the mill groaning to life once more.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "*Grrrk*... *Rrr*... *Grrrrrrrk*...",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "Woah... Nice, it's going at quite a clip.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "The axle--and the gears, and the mill--turn the stone\\n",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "much faster than before.",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "More amam turns to powder with each rhythmic\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "rotation of the mill.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "All right, this should... double? No, triple my\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "output.",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "All I've gotta do is keep throwing amam into this\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "thing.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Oh, right. The tea. Kuon went through the trouble,\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "so I should drink some. Probably cold now...",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "Footsteps!?",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "Footfalls sound closer and closer, so I quickly jump\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "back on the mill handle.",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "*FWUP*",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Nngh!?",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "As I get my grip on the handle, I can feel the\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "sped-up mill pulling me along. I have to run to\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "keep up.",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "Argh, too fast!",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "I try to slow myself down, but I can't with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "momentum. Trying to stop just ends in getting\\n",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "dragged.",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "I almost forgot. About dinner tonight, would y--",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "Kuon cuts herself off as the sight of me running at\\n",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "full tilt around the mill greets her.",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "What exactly is going on, here?",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "A-As you can see, I'm just--ACK--spin--nnning\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "the MILL, geez--",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "It looks more like the mill is spinning you.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "Ah--hahh, hah--W-well! I think I've gotten pretty--\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "hah--used to it. This speed is nnNO PROBLEM!?",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "I nearly trip over my own feet in my struggle to\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "keep my balance.",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "S-Something.. hah... the matter...?",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "Kuon looks at me with suspicious eyes.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "H-Hah. Hahh... Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "C-Can't... breathe... I think this is my limit,\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "here...",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "Is there anything you'd like to tell me?",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "N-No, I--I'm not--h-hiding anything from y--",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "L-L-Look, I'll be great! I'll be just fine here, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "you... hah... go and take care of... your... hah...",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "Oh, no need for that. I've already finished all my\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "errands.",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "I think I'll stay here and watch you work for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "little while.",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "Kuon resumes her position on the bench, reclaiming\\n",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "her tea and sipping elegantly.",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Hm. A bit lukewarm, now, I think...",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Kuon lets her long, sinuous tail swish back and\\n",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "forth as she watches me struggle.",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "Hah, hah, hah--",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "*Wheeze, wheeze--*",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "You sound a little out of breath, Haku. Are you all\\n",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "right?",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "Nngh, wh-what... could you... possibly mean?\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "I-I'm not... out of breath...",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "Then why is your face so red, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "I-It's pretty hot out today! Yep!",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "And why are your arms and legs shaking like a\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "newborn animal's?",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "I'm just trembling with excitement here! Work!\\n",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "What a rush!",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "Ah, I see.",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "*Swish*...",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "Suddenly, Kuon's tail whips out and snakes around my\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "legs, taking them out from under me.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "Nwaaaah!?",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "*Thud!*",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "Wh-What th--GAH!",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "The handle quickly comes full circle without me...",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "*THWACK*",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "Bfaah!?",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "Taken in the back, the might of the waterwheel\\n",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "cares little for my body weight, pushing me along.",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "Round and round and round--",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "NWAAAAAAAAH--!?",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "Haku, take a seat.",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "W-Well, you see...",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "I said take a seat.",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "Kuon forces me to sit on my knees.",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "So you managed to fix the water mill, but kept quiet\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "about it?",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "Whatever your methods, as long as you were grinding\\n",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "grains here, I wouldn't have given you more work.",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "Wait, what?",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "Then I went through all that for nothing?",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "But when you do something like this, it makes me\\n",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "feel like you don't trust me, not to mention sad.",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "Nngh... S-Sorry...",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Anyway. I'll let the innkeeper know the mill is at\\n",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "least somewhat usable now.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "I'm sure she'll be thrilled by the news, since she\\n",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "seemed pretty down about it being broken.",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "Wh--But if you tell them that, then I won't be able\\n",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "to slack off!",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "And there aren't any problems with that, are there,\\n",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "Urk!? W-Well, you know... Maybe we could keep it a\\n",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "secret for a while longer? Just, y'know, an idea...",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "Ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "*BADUMP*",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "Kuon smiles cheerfully.",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "It's a very kind, gentle, earnest smile, but a chill\\n",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "courses down my spine nonetheless.",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "*Swish*...",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "Hurk!?",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "And in the next instant, Kuon's whiplike tail wraps\\n",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "around my head tightly.",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "Sorry, I couldn't catch what you said there. What\\n",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "was that?",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "*KRRRKKK... KRK-KRK*...",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "W-Wait! Guh...",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "An immense force presses inward on my skull, closing\\n",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "with the strength of a vise.",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "Oh, right. I didn't finish what I was saying.",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "You did do something of use to the people living\\n",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "here, so you get a little reward~♪.",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "And for your reward...\\n",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "Your punishment will only be a small one.",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "*KRRKKK*...",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "GYAAAAAAAAAAAAARGH!!!",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "But... You know, between the arithmetic and this...\\n",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "I'm starting to think you aren't a manual worker.",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "I think I had the wrong idea about you, after all...",
+   "pt": ""
+  }
+ ]
+}

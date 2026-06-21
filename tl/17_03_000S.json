@@ -1,0 +1,1005 @@
+{
+ "file": "17_03_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Wow, this place is huge...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Having received a sudden summons from Oshtor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "we arrive at his impressive manor.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Didn't he say he doesn't have very much money?\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "This is definitely a rich person's house...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "I think aloud as we walk along the long hallway.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "You need to work a little more on your\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "appraising skills, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Yeah! Just because you live in a big place\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "doesn't mean you have a whole lot of money.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Atuy seems to be adjusting to our group rather\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "quickly, despite only just joining us.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Atuy is correct. This manor has been granted\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "for our use, and is not my dear brother's\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "personal property.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "I figured as much. A lot of the decorations\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "in here are plain, so I had a feeling...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "I guess you're right. I thought so too, but I\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "didn't want to be rude, so...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I have no idea what she's talking about.\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "These decorations look exactly the same to me.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Oh--excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "I bump into someone as we turn the corner.\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "That's what I get for not looking where I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "going.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Ah, forgive me, I should be the one apologizing.\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "I was lost in thought.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "If you'll excuse me, then.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "The man smiles and continues on his way.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "That man just now...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "I think we've seen him before.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Really? Where?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "...I can't quite remember...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Maybe you saw him in the manor once before?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Hrm. I'm not sure...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Dear sister, everyone--if you would please\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "follow me?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Y-Yes, coming.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I thank you for coming. Please, seat yourselves.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "That noble bearing, that calm, collected aura...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "It's still hard to believe this is the same guy\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "as Ukon.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Oshtor waits for us to be seated before he\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "speaks further.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "I have a job I'd like to speak to you about.\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "As you know, a spate of burglaries has plagued\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "the city...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "A contact of mine is concerned for the safety\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "of his stores, and is hiring additional\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "security.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Guarding a storehouse, huh...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "It's better than cleaning stables and picking up\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "trash, but it still seems like a random job.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Ordinarily, I have a policy against accepting\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "personal requests, but my contact was\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "insistent...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "...and this task in particular presents us\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "with a uniquely promising opportunity.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "What do you mean by that?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Our client for this job is none other than\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Dekopompo, of the Eight Pillar Generals.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "THAT Dekopompo?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Weren't the Eight Pillar Generals the Yamatan\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "military's top brass, or something like that?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Correct. Their positions are granted to them\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "by the Mikado himself.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "All of them come from influential houses,\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "and they outrank my dear brother as an\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Imperial Guard.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Goodness. I had no idea my papa was so\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "important.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Ah, Atuy? Your father, Soyankekur the Mariner--\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "he has full command of Yamato's navy. He is of\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "the most paramount importance to our prosperity.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "How are you not aware of that?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Well... yeah, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "I've never really kept track of what my papa\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "does. Besides, there's a lot of those generals,\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "right?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Eight Pillar Generals. Eight. That is not\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "\"a lot,\" Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "But isn't Rulie's papa one of those folks,\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "too?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Well--yes, he is, but that does not mean--",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Hey, Rulie, doesn't that mean you're a big\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "important princess?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Well, er--I'm the youngest of m-my siblings,\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "so...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Does Atuy not get that \"important princess\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "applies to her too? I expected her to be rich,\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "but...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Oshtor. You said you're taking this guy's job\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "because he's a bigwig? That doesn't sound like\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "you...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Ha, well--let's just leave it at that.\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Will you accept?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Sure, I guess. Not like we have to do anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "particularly special.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Excellent. You have my gratitude.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "So we just have to camp out in front of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "storehouse, eh...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Nekone leads us to Dekopompo's estates.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Ah, I get what Kuon meant, now...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Looking around at the grounds, I can't help\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "but exclaim.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "This must be what she meant by appraisal skills.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Oshtor's manor was impressive, sure,\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "but this is a cut above.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Each room is several times larger than Oshtor's\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "office.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "The entirety of the manor is decked out in\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "hanging scrolls, large vases, ceremonial\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "weapons...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Every artifact must cost a small fortune.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Compared to this place, Oshtor's manor seems\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "modest in comparison.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Just how corrupt do you have to be, to live in\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "a place this extravagant?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Don't say things like that while we're here,\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Haku.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "If he's the master of such a splendid manor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "I'm sure he's a deserving gentleman.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Is this what they perceive as tasteful and\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "elegant, then? I guess I can see it...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Urgh, this place hurts my eyes.\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Such awful taste...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Ah, everyone, I think he's coming.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Oh.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "A rotund, pompous-looking man enters the room\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "soon after, flanked by fawning women.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "He waddles over and seats himself in front of\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "us...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "I am Dekopompo, lord of these grand estates.\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "I presume you to be the help Oshtor promised\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "me?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Eww...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Please, don't look so apprehensive! It's natural\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "to be awestruck by a man of so high a station\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "as mine.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "I'm sure Oshtor informed you of your task.\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "You're to protect a storehouse from any\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "intruders.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Rumors abound of this 'noble thief' in the city\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "of late. A fly, buzzing about and disrupting my\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "trade.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Such a nuisance is easily dispatched by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "soldiers in my direct employ, to be sure, but...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "I have a GREAT many storehouses to guard, you\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "see. RELUCTANTLY, I asked Oshtor for additional\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "staff.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Which is where you come in. I advise that you\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "try not to screw this up.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "With that, Dekopompo gets up and turns to leave\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "before any of us can respond.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Ah, by the way... You there. Girl.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Me?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Indeed. I couldn't help but overhear what you\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "said about the manor befitting a gentleman.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "So he heard everything. Great.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "You have an EXQUISITE eye, to be sure.\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Discriminating indeed.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "The paintings and ornaments you see around you\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "are rarities! Items from my personal collection\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "all.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "It pleases me that even commoners like you can\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "appreciate the acumen of my artistic taste!\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Nyeh-HAH!",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "His piece apparently said, Dekopompo leaves the\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "room with his entourage in tow.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "\"Commoners like us,\" huh.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "It's fairly clear most of us aren't commoners.\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I mean, HOW many princesses do we have, again?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Kind of a pompous dick, isn't he?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "He's... quite the character.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Never have I met a man whose appearance matched\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "his personality so perfectly.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "It bears mentioning he's foremost among those\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "who harbor enmity for my dear brother.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Nekone...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "I was expecting something terrible since it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "one of Ukon's jobs, but at least this one is\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "simple.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Kiwru, wanna get a drink after we're done\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "here?",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Um... H-Haku?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Why're you shaking like that, Nekone? I think\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "I saw the bathroom on our way in, if you have\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "to--",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Bwah!",
+   "pt": ""
+  }
+ ]
+}

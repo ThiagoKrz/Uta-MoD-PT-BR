@@ -1,0 +1,1110 @@
+{
+ "file": "16_01_550S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "*WHUMP*",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Agh--",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Finally freed from my desk work, I lean back\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "to stretch, only to bash my arm against the\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "table's corner.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Ow, ow... Tch. Grazed it.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "I roll up my sleeve to find blood oozing from\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "the scratch, grimacing.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "I should tell Kuon... Eh, no, I shouldn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "bother her. This'll heal up on its own.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "If it were a more serious wound, maybe, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "I'd feel bad bothering her over a tiny scratch.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "*Grind, grind, grind, grind*",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Grinding noises echo from behind Kuon's door\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "as I pass by...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "What's that sound?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Hm hm-hm...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "And she's... humming to herself?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "I decide to peek into her room, and a strange\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "fragrance wafts across my nose--and I\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "understand.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Ah, I see. She's working...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "What are you doing, hovering out there?\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "C'mon, why don't you come in?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Oh, just being curious. I didn't want to\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "interrupt, sorry.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "I see. I'll be done soon, so just hang around\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "for a bit.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "She indicates a cushion, and I take a seat,\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "watching her work.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Kuon grinds something dark green and paste-like\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "into a mortar, continuing to hum pleasantly.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "...So I, uh, assume you're making medicine\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "there? I mean, I doubt you're grinding up\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "condiments.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "This? This'll be a new salve, I think. I wanted\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "to put some rare herbs I found to proper use.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "That's impressive. You're always prepared,\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "huh...?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Looking around her room, there's a lot more\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "equipment in here than when we first moved\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "in...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "...all of it inscrutable to the untrained eye,\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "its uses unclear at best.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "They're probably tools for her apothecary work,\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "but to me they're not much more than\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "curiosities.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Confused? Anything in here look curious to you?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Yeah, the equipment looks curious, but...\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "What sort of effect does this weird-looking\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "fruit have?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "I mean, I understand that it's probably an\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "ingredient or reagent of some kind, but...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "I gingerly pick up a poisonous-looking,\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "reddish-black fruit replete with yellow spots.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "That's an ikoraship. Ingested, it has an\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "antipyretic effect--lowers body temperature,\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I should say.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Ingest? If I saw this laying in the forest,\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "I'd stay away. It looks poisonous.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Even if I knew its effects, I don't think I'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "want to eat it.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "That's why I grind it up in a mortar. It's\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "easier to take as a pill or a powder.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "And that way, I can add analgesics like tenma\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "or piwayo, which makes it a really effective\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "cold medicine.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "It's got a fatal flaw, though--it's so bitter,\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "even a stunning beauty would make a sour face\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "after tasting it.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "That's... sort of understandable, but sort of\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "not? That doesn't make me want to put it in my\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "mouth.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "The best medicines are always the ones with\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "the most bitter taste.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "I'll be really careful not to catch a cold\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "around you, then.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Ahaha. That's probably for the best. No better\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "medicine than not getting sick in the first\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "place.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "You really are knowledgeable, though. Do you\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "know the names and effects of everything in\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "here?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Mhm. My mother was my instructor when I was\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "just an apprentice apothecary.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "She was normally very gentle and kind, but she\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "became strict when she taught me.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "She'd hit me if I made a mistake, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "oftentimes, we'd study through the night and\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "into the morning.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Sounds like a pretty stern woman to have for\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "a teacher.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Mm, well--she had to be. There are a lot of\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "dangerous substances involved in apothecary\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "work.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Even a small error when measuring dosage can\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "cause serious trouble, so you have to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "meticulous.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Serious trouble?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Medicines in high concentrations might as well\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "be toxins. They can disable or even kill a\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "person.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Kill a person... Yeah, I can see why she was\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "so strict with your education, then.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Yep. There's no such thing as being too strict\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "when you've got people's lives in your hands.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I understand that much, but didn't your mother\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "being so overbearing... I dunno, get to you at\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "all?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Did you ever just rebel and go \"I don't want\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "to be an apothecary?\"",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Hm. I mean, it's not as though I never had\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "thoughts like that, but...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Kuon puts down her tools and looks up at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "ceiling, as though reflecting on her memories.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "She had a proper reason for being so tough\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "about medicine, and otherwise, she was a warm\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "person.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "I remember whenever I got sick, she'd stay by\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "my bedside and take care of me...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "And when I finally started making medicine\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "properly myself, she was ecstatic.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "...Though I can't say I'm a huge fan of how she\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "made me take bitter medicine \"for my health.\"",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Even so, it must be a good memory--Kuon is\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "smiling with nostalgia.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "But just for a moment. A shadow of loneliness\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "seems to creep into her smile.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "...Ah. It's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Shaking her head, she returns to grinding with\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "her mortar and pestle.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Unfamiliar liquids and powders go into the\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "deep-green mix from earlier...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Mm, that should just about do it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Here, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "The salve-like contents of the mortar go into\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "a shell container, which she hands to me.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "The salve you just made...\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "You're giving it to me?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "You always seem to be getting cuts and scrapes,\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "so you should hold onto a fresh supply, I think.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "I'll make more again when you run out, so don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "be stingy with it.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "I see. I'll use it well, then.\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "That said... This stuff won't make me all itchy\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "like last time, will it? I'd rather not revisit\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "that...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Well, I should get going. I've got some work to\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "take care of.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Hold on a moment.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Kuon grabs my sleeve as I turn to go.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Show me your arm, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "She rolls up my sleeve, exposing my arm--\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "or rather, the scrape I'd acquired earlier.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Wh-What? I'm surprised you noticed that.\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "It's just a scrape...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "It's not worth bothering an apothecary over.\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "I'll just let it heal up naturally, so...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Nope. That won't fly with me. Have a seat, you.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Despite my objections, Kuon pushes me back to\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "her workstation and makes me sit.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Better to be safe than sorry. Even small wounds\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "can become problems if they fester or get\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "infected.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Apothecary wisdom?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "That's right. I'll put an antiseptic on it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "so hold still.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "No matter what I say, I don't think I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "worming my way out of this one...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Hey, uh... If you can avoid it, I'd really\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "prefer a salve that doesn't itch so much.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Ah, this one won't itch, I think.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "Kuon gives me a wide, toothy smile.\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "I think I've seen that one before.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Really? So I'll be all right even if it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "totally slathered on?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Well, that I can't guarantee.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Disregarding my confusion, Kuon scrapes the\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "last of the mortar's contents out and pastes\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "them on.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Ack...! Ow, ow, it stings--!!",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "What sort of medicine is this? It doesn't just\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "sting--it hurts!",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Sharp prickling sensations assault the irritated\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "parts of the wound...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "It stings, then? I figured it might.\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "It's effective, but its drawback is it\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "irritates a little.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "What do you mean, \"drawback?\" Ow, ow...\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Wh-Why don't you improve the formula or\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "something?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "I told you before, the best medicine is always\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "bitter. If it has faults, you know it will\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "work.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "I-I hear what you're saying, but... Gah.\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "I'd prefer something that helps more than \\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "it hurts!",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "All right, bear with me and let me bandage it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "You shouldn't rush this--your body's important,\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "y'know.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "I guess that's true, but...",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Point taken. I trail off and let Kuon go about\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "her treatment.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "...Ow ow ow.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "A prickling pain shoots up my arm as she wraps\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "a bandage around the wound.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "A-Are you almost done?",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "My body tenses up at the strange, exotic pain,\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "altogether different from the pain of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "scrape...",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "That should do it. Next time you get hurt,\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "don't write it off like it's no big deal.\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Come see me.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "U-Understood.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "I can't help but nod as she projects a\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "professional, doctor-like aura.",
+   "pt": ""
+  }
+ ]
+}

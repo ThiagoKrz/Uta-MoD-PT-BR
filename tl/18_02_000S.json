@@ -1,0 +1,1580 @@
+{
+ "file": "18_02_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "I thought I'd relax in our headquarters for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "while, but Anju and Munechika are already here...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Is it just me, or have they been turning up\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "here a lot lately?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Anju sits sullenly, not even reading, just\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "snacking and generally being in a foul mood.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Must be emotional binging or something. At least\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "appreciate the flavor, geez. Rulutieh made\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "those.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Manners, Your Highness.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Of course, Munechika SAYS that, but in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "same breath moves to claim some snacks for\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "herself.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I know she's the Guardian of the Imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Capital and all, but this feels like a misuse\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "of her powers.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Leave me be, lest I unchain my anger.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Hm. Hmmm hmmm hm. All right, princess, I know\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "love troubles when I see them. Care to divulge?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Eh!? How did you know?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I live for love, don't you know?\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "I can smell it wherever it lurks.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Truly? What an incredible ability...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Yeah, sure. Get back to me when you've actually\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "had success with love in the first place.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "S-So, you've already discerned what plagues\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "my mind?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Hmmm hmm. It can only be one thing, really.\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Oshtor, right?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Y-You knew about that too!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "...Anyone who hangs around you for long enough\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "knows about that.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Come on, now, princess. Why don't you tell the\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "love sage about your problems? I'll fix them\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "right up.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "T-Truly?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Of course! Where love's concerned, you can just\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "leave everything to me.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Atuy puffs out her chest, brimming with\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "confidence.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "You'll... listen to my troubles, then?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Anju looks up at Munechika as she says this...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "...delicious...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "...but she acts like she hasn't heard a word,\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "absorbed in her sweets.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "I'm sure she heard her fine, but she probably\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "just doesn't know what kind of advice to give.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "I suppose it's her way of showing kindness.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Well. As you've guessed, the matter concerns\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "my vassal, Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "...Hey, Haku? Doesn't Oshtor serve the Mikado\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "directly?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Huh? I mean, yeah, he IS the Imperial Guard\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "of the Right...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "H-He will EVENTUALLY be under my command.\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "My statement was technically accurate.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Oshtor is among my favorite retainers, and the\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "man destined to stand by my side one day.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Hee. That's the attitude I like to see, princess.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Ah, but wait a moment. Nekone, was it? Do you\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "not harbor feelings for Oshtor, as well?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "O-Of course I don't.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "I'm afraid I cannot brook a rival in this\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "pursuit. You may pine for him, but he WILL\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "be mine alone.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "You'll simply have to give up.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Yikes. I can sense a dark, foreboding aura\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "rolling off of Nekone...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "But... no matter how I express myself to him,\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Oshtor never seems to take note of me.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Pretty sure he's pretending not to notice.\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Take a hint.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "He may be Imperial Guard of the Right, but he\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "probably can't get too chummy with his liege's\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "kid.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "I suppose she's too young to really pick up\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "on all that, still, but...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Well, as long as love is on your side, no\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "obstacle's too great! Oshtor's just a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "uptight.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "If only he was more relaxed about these things,\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "he'd be the perfect man...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "It's... highly improbable, but... D-Do you\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "suppose Oshtor p-possibly prefers... men?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "WHAT!?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Uh, Rulutieh? Wh-Why are you looking at me\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "with that excited face?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "My dear br--I-I mean, Oshtor has no such tastes!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "O-Of course. Friendship between men is\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "beautiful, but I suppose there's a time and\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "a place...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Pretty sure the time and place have nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "to do with it.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Mm... Now that I think about it, I remember\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "reading a book about a situation just like\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "yours.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "It was about a girl who fell deep in love with\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "a stoic, emotionless man...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "She wanted to know his true feelings, so she\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "began to dream up all kinds of ways to \"test\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "him.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "G-Go on...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Every plan she concocted went awry, so she\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "decided to fake her own kidnapping as a last\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "gambit.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "And THEN she gets kidnapped for real.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "A-And what happens next?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Well, the man ends up risking everything to\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "rescue her!",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "As it turned out, he only came off as\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "emotionless because he didn't know how to\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "express his feelings.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "That's it!!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Such a method should allow me to confirm\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Oshtor's true feelings toward me.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Riding to my rescue after my capture...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "That's when Oshtor will finally confess to me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "\"Your Highness... no, Anju. Allow me to speak\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "true.\"",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "And that's how we'll become lovers.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Eh heh heh. The perfect plan...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Oh, that's what you meant.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "And of course it's the perfect plan! It's\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "coming from yours truly, the love sage, after\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "all.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Indeed. Your assistance is greatly appreciated.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Pffft. \"Love sage,\" my ass.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "...Did you say something?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Erm, n-no, I didn't say anything.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Then it is settled. Haku. I order you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "kidnap me!",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "...What the hell are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Are you deaf? Hearken:",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "You shall play the role of a sinister evildoer,\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "kidnap me, and stage a fateful duel with Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Then, you shall brandish your blade at me, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "declare this:",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "\"The princess is my hostage! If you truly care\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "for her, then come and win her back, if you\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "dare.\"",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Do you WANT to get me killed?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "What are you talking about? I desire no such\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "thing.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "If you want me to face off against Oshtor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "there's kinda only one realistic outcome to\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "that.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Bah. I fail to understand your concern.\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Don't worry yourself with such trivial details.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Look, if you really want to brew up some kind\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "of crisis, why don't you have Munechika do it?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "It'd be much more convincing for one of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Eight Pillars to stage a coup and take you\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "prisoner.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Yes... Yes! Haku, that's GENIUS.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Well, I don't mean to br--Wait, wait, that was\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "a JOKE. Can't you tell the difference?",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "A stroke of true genius indeed. Munechika--",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "I do not approve.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "What? Why?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Your Highness, do you not understand the weight\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "of the crown?",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Were anything to happen to you, it would be a\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "serious blow to the future of the empire.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Besides that, you'd involve Lord Oshtor of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Twin Shields in your schemes? I cannot allow\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "this.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "B-But... if it's only...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Are words alone not enough to dissuade you\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "from this path?",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Munechika lifts her hand menacingly.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "I-I merely jest! A joke! P-Please lower your\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "hand--",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "Ahem.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Actually, I have an alternative that might\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "interest you.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "I'd go so far as to say it's a pretty flawless\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "plan, in fact.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "I appreciate the thought, but I shall decline--\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "not for lack of trusting you, but...",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "You have few friends, yes? Let alone love\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "experience? I cannot accept a plan from such\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "a person.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "...Dear sister? Is something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "And now she's depressed...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "I know Anju didn't mean any harm, but that kinda\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "makes it even worse.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Wh-What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "I have PLENTY of friends! Just look around--\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Rulutieh, Nekone, Atuy...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Perplexing. I only mention it because I recall\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Haku declaring as much in a pitying tone.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Wh--!? What are y--",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Ahaha... I see. So that's it.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Hmm. I suppose it cannot be helped. I will\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "suspend my efforts on this endeavor for the\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "moment.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Anju reluctantly lies down on the rug, flipping\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "a book open with a harrumph.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "And I think I'll head out t--",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Hakuuu? A moment, please...",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "...Yes, ma'am.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Urgh. I was sure my head was gonna split...\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "She's been getting more vicious, lately.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "So why exactly did you need to talk to me in\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "secret...?",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "It regards our earlier discussion, naturally.\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Surely there must be SOMETHING you can do.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Nnhh. I should've guessed you haven't given up\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "on that.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Of course not. What manner of girl gives up on\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "the one she loves at the first inconvenience?",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Look, I understand how you feel, but faking\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "your own kidnapping is not the answer.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "It is the only method by which I can determine\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Oshtor's true feelings toward me.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "You said you understand how I feel, but you\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "don't understand the intensity of this love.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "You wouldn't speak of such things if you\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "understood these feelings of... longing.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "This isn't good. She might go and do something\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "drastic at this rate.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "It'll be difficult to stop her if she does start\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "down that path... I have to do something, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "what?",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "I beg of you, Haku. The fate of my love depends\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "upon you.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Oh, come ON. How is all the responsibility\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "on me all of a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Fear not, for I have heard your pleas!",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Suddenly, a floorboard flies open and a person\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "crawls into the room!",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Wh--!?",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Young maiden, distraught by affairs of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "heart--I shall help you in your plight!",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Y-You--what the hell are YOU doing here?",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Ahahaha! When least expected, the good woman\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "appears!",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Nosuri trails dirt all over, and I'm pretty sure\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "those are twigs and leaves in her hair.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "My desire to continue getting involved in this\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "mess is plummeting by the second.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "You'll aid me? You speak true?",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "You seek someone to pretend to kidnap you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "then to waylay the man who will come to your\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "rescue, yes?",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "And then to be defeated in spectacular fashion\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "and make an escape?",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "A good woman never hesitates when it comes\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "to helping a lovesick maiden!",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Am I wrong, Ougi?",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "You are correct indeed, my sister.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Ah--So you really will help!",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "You...",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Ah, fancy meeting you here.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Don't pretend like it's a coincidence! You were\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "listening the whole damn time, weren't you?",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "I admit it was a fascinating conversation to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "party to.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "If you're planning on helping her, you need to\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "stop right now, understand?",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Whatever for? You would have us deny the help\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "we're positioned to render to this young lady?",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Look, don't ask for reasons. Just trust me when\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "I say don't do it.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "I can't exactly just tell them the princess's\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "true identi--\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "...Wait.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "...if this guy works with Oshtor, then...",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "You already know, don't you?",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "What could you possibly mean?",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Don't play dumb with me. I'm talking about the\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "girl.",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "I'm certain I know nothing about Her Highness\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "taking refuge here.",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "Asshole. You DO know! You could get beheaded\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "if you go through with this, you realize.",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "I believe we'll be able to manage. This IS my\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "beloved sister, after all. I'm quite proud of\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "her.",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "You're not making any sense.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Few things are more honorable than to respond\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "to a plea for help from the princess.\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "I cannot stop her.",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "Beside the point, I believe it is now too late.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Huh...? Wh--When did they--",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "Oh, they took their leave while we were talking,\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "I imagine.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "That's my dear sister for you, I'm afraid.\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "Always acting in the manner one least expects.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "Ougi's small, faintly amused smile suggests he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "actually enjoying this whole mess.",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Are you seriously--",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "Ah, yes, and this is for you.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Ougi produces a piece of paper.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Observe. The run-down mountain retreat marked\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "on this map should do nicely. Escape will be\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "trivial.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "I will delay as best I'm able, but I can buy\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "only so much time. If you wish to take action,\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "be quick.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "I look forward to seeing what you do...",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "On that strangely nonchalant note, Ougi\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "disappears without a sound.",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "Would it kill these people to give some thought\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "to the guy who has to clean up their damn messes?",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "God. At this rate, all our heads are going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "roll for letting this get so out of hand.",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "And the only way to avoid that is to rescue Anju\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "before word even reaches Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "It's just one thing after another...",
+   "pt": ""
+  }
+ ]
+}

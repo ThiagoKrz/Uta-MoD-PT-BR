@@ -1,0 +1,735 @@
+{
+ "file": "13_06_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Ukon leads his company deeper into the mountains\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "to join up with the strike team waiting in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "wings.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "The journey takes maybe an hour...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "...and before long, the sounds of crashing metal\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "and shouted battlecries fill our ears.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "So it's already started...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Judging from how loud the noises are, it's a\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "pretty large-scale battle.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "I wouldn't stand a chance if I got involved in\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "something like that.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "...Sir Haku?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Whoa!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "N-No, it's nothing, sorry.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "That damn bird is still catching me off-guard...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Did you need something?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Oh... yes. I-I just... wanted to say I'm sorry for\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "dragging you into this...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Dragging me into this? What, you mean guarding you\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "while the others fight?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Don't worry about it. Really.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "I'd rather be here than in that huge melee\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "happening out there, that's for sure.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Besides, this was a personal request from Ukon.\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "If he wants me here, then I'm not gonna complain.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "You must have been scared, though, Rulutieh. You\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "holding up OK?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Even with Ukon's agents among the bandits, things\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "could have gone pretty badly back there.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "If that Moznu guy hadn't backed down...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I-I'm all right.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Miss Kuon was there with me... A-And you, too,\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Sir Haku.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "...While I'm happy to hear her say that, I'm not\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "sure there's much I would have been able to do.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "You really are noble at heart, Rulutieh. I guess\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "I should expect nothing less from a princess.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "A-Ah--a princess--N-No, please don't...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Oh? Did I say something to embarrass her, or...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Still... I think it turned out to be a good thing\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "we joined up with Ukon.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Hmhm. Even with our terrible experience so far?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Yeah. I mean, say we HADN'T taken him up on his\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "offer. We'd still have to take this road, right?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "We could've gotten caught on our own by those\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "bandits.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "If that happened... I dunno if we'd have made it\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "through unscathed like we did.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Even if Ukon has a mole in their ranks, there's no\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "guarantee they'd risk their cover for strangers.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "There's the distinct possibility that they'd just\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "as soon NOT help us to earn the bandits' trust.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "So, yeah. I think it was the right decision to\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "come along with Ukon.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Just so! Just so.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Master Haku, thy fate and ours are entwine'd as\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "the vine is unto the stem!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "M-Maroro? Didn't you go with the others?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Hardly! The prospect of abandoning thee wracked\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "my heart with worry. Ukon bade me stay, when I\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "asked the boon of him.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Maroro's magic is nothing if not a powerhouse.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "It's reassuring to have him with us, for sure,\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "but...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "...I can't honestly say I'm HAPPY about it?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "But to speak truth--so afear'd was poor Maroro\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "that his heart did threaten to beat out his chest!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "He'd been pale and trembling, true--but then, it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "difficult to tell through the makeup.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Is he really going to be all that helpful...?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Ah, but would that my companions told me of their\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "scheme! Is Maroro so undeserving of trust?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "I don't think they had a choice. Any hint of\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "suspicion might've ruined the whole ruse.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "That's the way it is, I'm afraid.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "All we have to do is wait for Ukon and the others\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "to get back.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "...Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Useless fuckin' SHIT-ass sentries! How'd they even\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "find the hideout to begin with!?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Bandit",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "B-Boss, uh... Y'think maybe that Nosuri broad\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "ratted us out? Just think about it...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Bandit",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Just 'cause you've gotta great pair of tits in\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "your face, do you gotta believe everything she\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "says?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Shut it! You all saw 'em. A man's only got so much\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "willpower with those things right in front of him!",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Bandit",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Yeah, fair enough...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Bandit",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Boss's got a point.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Heh... Too bad for The Chest, though. I'll bet she\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "never woulda dreamed there's a secret passage.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Now, let's scram. We'll regroup, figure out how to\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "get revenge on that b--",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "WHUT!?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Wh-What is it!?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "These guys--It's the bandits from earlier!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Wh-What the hell are YOU doin' here!?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Bandit",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "B-Boss, what should we do?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Hah! What're you, an idiot? We smash some heads!",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Ain't this a nice little surprise, you fallin'\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "into my lap again? Like moths to the flame,\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "aren'tcha?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Heh heh. I'll be sure to give you plenty of lovin'\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "after we get outta here.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "All right, boys! Tie the women up, and give the\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "guys what's comin' to 'em!",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Get back, Rulutieh!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Eep--",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "♪...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "A-Ah, no, Cocopo--",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "♪... ♪♪...!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Please, just run!",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "What're you saying? I can't just leave you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "this guy.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "No, you don't understand...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Please, all of you--get away as fast as you can!",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Eh? What're you sayin'?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "This bird is a gentle soul, but... I-If you make\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Cocopo angry... Y-You'll regret it!",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Pfffft. You think threatening me with your big\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "bird is gonna work, little girl?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Bandit",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Gyah!",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Bandit",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Hngaaah!!",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Eh!?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "So that's what she meant...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "♪♪♪♪♪♪♪~!",
+   "pt": ""
+  }
+ ]
+}

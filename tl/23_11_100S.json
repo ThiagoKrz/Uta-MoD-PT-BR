@@ -1,0 +1,3660 @@
+{
+ "file": "23_11_100S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "I must apologize. I asked you to accompany me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "but you must be tired from your travels.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I don't really mind, but why did I need to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "at that meeting in the first place?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "One reason is that I wish you to fully grasp\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "our circumstances. Even now, we generals are\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "divided.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "I kinda gathered. Raiko doesn't seem too happy\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "about having to babysit Dekopompo.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "The other reason... I was rather hoping you\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "might be able to devise a plan of action for\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "us.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Well, I'm honored that you think so highly of\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "me, but...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Dispense with the modesty. Lord Oshtor himself\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "praises your capacity for forethought.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "As you've likely gathered, Lord Dekopompo has\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "become blinded by his reliance on sheer numbers.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "The added pressure of his previous failures has\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "him agitated. In his mind, defeat is not an\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "option.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "And so he remains adamant that we hold this\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "position and fight on, only whittling down\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "our numbers.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Should this stalemate continue... It will force\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Lord Raiko's hand.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "He mentioned that should he take action, it will\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "be to assert total control by invoking his\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "office.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "In his capacity as marshal, the ramifications\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "of any strategy he employs would be forgiven.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Any strategy?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "I fear it is as it sounds.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "As Munechika's voice adopts a heavy, somber\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "tone, a chill rolls down my spine.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Now that I think about it, I don't think I've\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "ever seen Raiko's battlefield style firsthand...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "So that's... bad, I assume?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Lord Raiko views soldiers as pawns upon a board.\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "To him, war is as a game of numbers. Cold\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "mathematics and little else.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I do not mean to question his efficacy.\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Only... He is not swayed by such petty things\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "as \"emotion.\"",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Under his banner, I fear the losses on both\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "sides of this war would be too dire to recover\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "from.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Not simply soldiers on the field--civilians,\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "too, if he has his way. All of them, corpses\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "to tread over.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Think it naive if you must, but I will act\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "against the coming of such an end any way I can.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "I see now. Oshtor did tell me to help Munechika\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "however I could, and I'd really like to, but...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "It's not like a magic solution to the problem\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "is just gonna pop into my head.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Sounds like she's got some kind of animal\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "caged up in there.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Just pretend not to have heard it, and...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "...Tuskur's insect life makes such bizarre\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "sounds.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Yeah, you're not fooling anyone. Gutsy to try\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "and cover up a sound that loud, though.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "You can be rather mean-spirited at times, you\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "know.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Have you eaten anything today?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "I have, ah... thoughts on that.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Eh?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Something about the way she said that feels...\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "off.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Munechika, you... haven't been eating at all,\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "have you?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "I thought she was looking pale. Sickly, even.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Why haven't you eaten yet? We brought enough\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "provisions for everyone, I thought.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Yes, and I thank you deeply for them--but they\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "will not last forever.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "We must conserve supplies wherever and however\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "possible.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "That doesn't mean you should sacrifice your own\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "health. That's just counterproductive.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Besides, if the soldiers see their general like\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "this, it's only going to hurt morale.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "I know. I... I understand how foolish it must\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "seem.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "I know how you feel, but we can't have the\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "general stumbling around weak and hungry like\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "this.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "You are right. You are undoubtedly right, but...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "I mean, I get where she's coming from. If this\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "stalemate keeps up, even the new supplies will\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "drain.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "In other words, Munechika thinks conquering\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Tuskur is going to be a long, hard campaign.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Which means we need to prioritize securing our\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "supply lines for the future. It's worse than I\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "thought.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Fighting in a land where the enemy has complete\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "control of the roads must be hitting you hard.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "It was carelessness on our part.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "No matter how many resupply missions are\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "mounted, if they're taken before they reach\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "us...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Stolen, huh.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "It's probably easier said than done that we\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "should just steal the provisions back again.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "If the back of the fortress is a sheer drop,\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "that means the only angle of attack is the\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "front...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "...Where all their defenses will be focused.\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "They'd hardly just let us waltz in.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Which means attacking the fortress head-on is a\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "pointless endeavor. Unless--",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "...Uruuru. Saraana. You there?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "By your side.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Speak, and we shall listen.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "I'm going to go have a look at this fortress.\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Tell the others to--",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "We will escort you.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "We remain forever by your side, our Master.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Yeeeaaah, I had a feeling you'd say something\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "like that. Whatever.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "You're going...? Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Don't worry about it. Besides, it's not like I\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "can do anything before I scope this place out.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "I await good news, then.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "So I'm here for recon and all...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Hee hee.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Ah heh.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "But why the hell are you all here?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Well, it's not like there's anything better\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "to do back at camp.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Yeah, this is way more fun than anything back\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "there.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Reconnaissance and infiltration of secure places\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "is what I do. Why didn't you call on me for\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "this?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "I'm hardly about to let you do something this\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "dangerous alone, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "I was just planning on checking out the area.\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Don't worry so much.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "So what kind of sightseeing did we come here to\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "do?",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Sightseeing...? We're not here for leisure.\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "We're scouting out the Tuskur fortress's\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "defenses.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "I want to see if we might be able to steal back\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "those pillaged supplies.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "From what I've heard, the defenses are rock\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "solid, but I wanted to see firsthand if there\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "might be a gap.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Take back the stolen supplies...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "If we can, that is.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "I guess it can't be helped, if you all plan on\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "following me. Let's go around back.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Damn, that's tall...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "According to scout reports, atop this cliff is\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "the warehouse they keep their supplies in.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Not only is the cliff tall, but it's extremely\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "steep, too.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Imagine the effort that must have gone into\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "building a stronghold in a place like this...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Any sign of enemies?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Searching...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "We cannot sense enemy movements in the immediate\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "area.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "I don't see anything... nor do I sense any\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "presence around here.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "So they don't guard this area heavily, then...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Well, if I were them, I wouldn't exactly expect\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "an enemy force to charge up the cliff face.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Ougi, would you be able to climb this?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Ah, let's see... There aren't a great many\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "handholds, and the angle gets steeper and\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "steeper...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "I never say never, but I'd rather not try.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "I see.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "To be honest, it'd be close to impossible\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "unless you could fly.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Fly, huh...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Hey, Neko. You know any ways to fly?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Please. Beyond defying all logic and sprouting\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "wings, none of us are flying any time soon.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Really? But wasn't Kuon's sister flying about\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "in the sky, that one time?",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "If SHE can fly, maybe we ought to strap wings\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "to our arms and flap until we can fly!",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "That, ah...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Nekone looks troubled for a moment, until Nosuri\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "steps in to answer the question in her stead.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "That would be impossible. You may gain some\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "airtime, but not lift. You'd crash right to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "ground.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Oh. You're pretty knowledgeable, aren't you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Nosuri?",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Ahaha, I don't mean to brag, of course--but yes!\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "I am. A good woman has knowledge of all kinds.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Yes, well--she also has firsthand experience.\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "I remember when she fell out of a tree trying\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "it.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Ahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Astounding. I never would have thought someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "would attempt that in reality.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "I figured as much. I'm surprised you managed to\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "get airtime trying it, though.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Then how did Kuon's sister fly with such thin\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "wings?",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "My sister and... others of Onkamiyaryu possess\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "mastery over certain powers.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "She was flying by other means.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Besides, from what I can tell, it's more like\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "floating or gliding than actual flight.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "I guess so. Now that I think back on it, she\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "was just sort of... hanging in the air.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Like a balloon or someth--",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "...A balloon.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Haku...?",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "That--That's it!",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Wh-What's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "If we can use a balloon to get up there--no,\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "a regular one is too small. We need a hot-air\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "balloon!",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "It wouldn't even need to be able to move\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "laterally. As long as I can build one to go up\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "and down...",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "It's just an armchair theory, though. I mean--\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "what would I even do for materials?",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Where would I find something even remotely\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "appropriate? It'd need to be light, sturdy,\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "airtight...",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Everyone watches me suspiciously as I go on\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "muttering. Kuon, meanwhile, seems to find\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "something.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Oh, look what I found.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Kuon wanders over to a bizarrely large flower,\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "digging at the dirt beneath it.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Is that flower special somehow?\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "...Is it even a flower? It's got an odd scent...",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Could that be a yanmororo?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Mhm. The roots are edible, if you prepare them\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "right. It could help the food shortage. Help me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Ah, of course.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "As the rest of us watch on, Kuon and Nekone\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "dig out a large, plump bulb, easily as big as\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "their hands.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Ah, so that's the edible part? How does it\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "taste?",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Uh... I'd say it doesn't really HAVE a taste?\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "It's bland, but it should keep you full for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "while.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "I see. It's... pretty big, huh.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Hard to imagine something like this has no\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "taste... May I, ah, hold it...?",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Oh, be careful when you handle a yanmororo bulb.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Yes. It's poisonous uncooked. Keep it out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "your eyes, and never eat it raw.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Wh--poisonous!? Are you sure we can eat these?",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Mhm. It's completely safe as long as you\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "observe proper procedures.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "There seem to be a lot of them around here, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "do me a favor and dig up any you come across.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Something wrong, Haku? If you could help dig,\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "too, I'd appreciate it...",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Judging by the shape, the texture... Could this\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "be... konjac?",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Konjac?",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "Konjac...hot air balloon...",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "That's it. I've got it. It'll be a risky\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "proposition, but with some luck...",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Kuon... I know how we're going to get at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "storage warehouse.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "A-Are you certain?",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "How do you plan on surpassing the cliff?\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "I hardly imagine you intend on making a\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "frontal assault.",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "No, this isn't that reckless. I mean--yes,\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "OK, it's reckless, but not STUPID reckless.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "More importantly--Kuon, what are you gonna do?\\n",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "You can... pretend you didn't hear anything,\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "y'know.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "Haku...",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "You still have time. Think carefully before\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "you give me an answer.",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "We quickly dig up as many of the yanmororo bulbs\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "as we can, then go back to camp to make\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "preparations.",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "Ouch!",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "Nekone gives a surprised yelp as she\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "accidentally pricks her finger with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "sewing needle.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Are you OK?",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "I-I am all right. Merely a small poke...",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Oh, you're bleeding! Here, let me--",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "Kuon takes Nekone's hand in hers, then sucks on\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "the injured finger.",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "D-Dear sister, you don't have to--",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "It's fine.",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "Those two are getting along, as ever...",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "Haku, your hands aren't moving.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "Oh, right. Sorry.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "Jachdwalt, Kiwru, and I all grate yanmororo\\n",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "while Kuon's group sews pieces of cloth\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "together...",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "All the extra scraps of cloth I'd gathered from\\n",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "camp will ultimately form a single, enormous\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "sheet.",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "With Munechika's help, I was able to obtain\\n",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "permission to gather all the cloth I needed.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Rulutieh and the twins seem to be decent hands\\n",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "at sewing, so that part is going smoothly...",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "...While I watch Nekone and Nosuri stab\\n",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "themselves with their needles for the umpteenth\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "time.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "With Rulutieh overseeing the sewing, though,\\n",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "I'm not too worried.",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Hm hm hm...",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "Hup, hup, hup.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "I didn't expect you two to be this good with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "needle and thread, honestly.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "Well, that's just rude, I think.",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "Sewing is a key skill for the solo traveler.\\n",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "Your clothes go through a lot when you're on\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "the go.",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "Yeah, I guess that makes sense.",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "Of course, it's not just mending I have a knack\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "for. I can make stuff, too. Like these clothes\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "I have on!",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Ah--I can make some new clothes for you later,\\n",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "if you like?",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Clothes for me?",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "Yeah. You don't seem like you're, uh, terribly\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "big on fashion. You wear the same things every\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "day.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "Well, if you're offering, I'm not gonna refuse...",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "Clothes?",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "For Master?",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "Do you desire new clothing, Master?",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "Suddenly, several of the girls in the sewing\\n",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "circle approach me, needles still in hand.",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "I will fashion some.",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "I will also set about making new garments for\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "you.",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "I-I'll make some, too, if we have any leftover\\n",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "cloth...",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "U-Um, well--I'd prefer if you... didn't,\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "actually.",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "You... don't want them?",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "Gah, no, it's not that I don't want clothes\\n",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "made by you--",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "Even if no cloth remains, I will do as\\n",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "commanded.",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "If you wish it, we can disassemble our own\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "clothing and fashion your new wardrobe from\\n",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "the pieces.",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "Don't... Don't take off your clothes here,\\n",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "please. Or at all. We'll talk about this later.",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "In a bid to change the subject, I turn abruptly\\n",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "to Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "S-So, uh, Atuy. You're pretty good at this too,\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "huh...?",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "Well, my reason's pretty similar to Kuon's!\\n",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "Living on a ship, you learn to repair canvases\\n",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "and nets.",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "Most of Papa's clothes are things I made for\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "him, actually.",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "Oh, you made those?",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "Maybe I'll do the same for you, love.",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "Uh?",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "I'm starting to get a really bad feeling about\\n",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "all this.",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "How go the preparations?",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "I turn to the source of the new voice to find\\n",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "Eh, it's... going. So-so, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "You speak the truth when you say this\\n",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "contrivance will float in the air?",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "Munechika looks over the giant, stitched-together\\n",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "sheet of cloth the girls are working on.",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "Yes. I admit to never encountering this\\n",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "particular technique, but the governing\\n",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "principles are sound.",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "...Has nobody pointed out yet that it's going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "hurt if we fall? There'll be broken arms, at\\n",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "LEAST.",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "If we fall from that cliff, I think that's gonna\\n",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "be more like \"broken everything.\"",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "M-Miss Atuy, please don't joke...",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Don't worry about it. We've pulled off more\\n",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "ridiculous schemes than this. It'll be a walk\\n",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "in the park.",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "Well, you ARE the king of ridiculous schemes,\\n",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "Haku--even if you're a layabout and a lazy bum.",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "This \"hot air balloon\" seems quite plausible.\\n",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "I know of a small-scale proof of concept using\\n",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "paper...",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "But never a full-size application. No material\\n",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "would work--but cloth rubbed with yanmororo\\n",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "could do it.",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "The air tightness lent by the yanmororo fiber is\\n",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "a sound principle, but I had never considered\\n",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "it...",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "Ahaha, well, sometimes you just need to think\\n",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "outside the box.",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "The group turns to me with no small amount of\\n",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "awe in their eyes...",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "...Is what I'd LIKE to say, but I'm pretty sure\\n",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "I just got lucky on this one.",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "But I have to keep the aura of confidence\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "rolling if this crazy plan is going to work.",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "Exaggeration is the word of the day.",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "...I'm still not certain I fully grasp the\\n",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "details, but we will support you however we\\n",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "can.",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "This'll sound weird from the guy who came up\\n",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "with it--I'm surprised you agreed to this\\n",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "insane idea.",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Lord Oshtor trusts you, and so do I.\\n",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "Perhaps it sounds odd, but... You give me hope,\\n",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "Lord Haku.",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "I'm not sure I've done anything to deserve this\\n",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "much of your trust...",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "But you have. The princess is smiling.",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "The princess... huh?",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "You heard me. It is no easy feat to make\\n",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "Her Highness smile so.",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "As of late, however, she often smiles so broadly\\n",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "that it infects those around her... Ever since\\n",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "you came.",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "I sense a kind of greatness in you for that.\\n",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "As such, you have my implicit trust.",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "Still not sure I quite get it...",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "Well, we'll do our best to pull this off,\\n",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "just... Don't get your hopes too high.\\n",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "It makes pressure.",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "Haha.... I don't think anyone's ever said\\n",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "something like that to me.",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "Thank you for your time.",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "Welp. As you all may have heard, certain people\\n",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "are putting their trust in us. Let's get this\\n",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "done.",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "I remain surprised you managed to find this\\n",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "much scrap cloth.",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "Yes... Sir Haku and Sir Ougi went all over camp\\n",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "gathering it...",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "...Even so, it is not abundantly clean, either.",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "*Sniff*... There's something off about how it\\n",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "smells, too.",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "Really? I made sure to wash it all beforehand,\\n",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "so it shouldn't be that bad...",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "Wash? You mean they were even dirtier before?",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "...Did you pick these up off the ground or\\n",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "something?",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "Oh, come on. You'll hurt the feelings of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "people who kindly donated these to us.",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "Beg pardon?",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "Be a little more careful with them. These are\\n",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "the loincloths of every soldier in the army.",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "Kuon and the others immediately drop the needles\\n",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "in their hands.",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "Urp... Hrrrk...",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "Ah... ahaha...",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "Oh, and all us guys donated a few extras, too.",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "Hey, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "Yeah?",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "Kuon smiles at me sweetly... Then in an\\n",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "eyeblink, wraps her tail around my head\\n",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "tightly.",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "W-Wait! Hold on!",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "Nope. No getting out of this one.",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "Argh... You're not gonna be satisfied until my\\n",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "head looks like an hourglass, are you...?",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "Now, be sure you're wearing those leather\\n",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "gloves. Don't touch this stuff with your\\n",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "bare hands.",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "We all pour the grated yanmororo into buckets\\n",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "and begin to rub it like a paste into the\\n",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "loincloths.",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "It's rote work, and it takes ages--I'm bored\\n",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "half to death by the time Atuy breaks the\\n",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "monotony.",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "Hey, you said this stuff is edible and all,\\n",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "right? Should we be using this much of it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "considering...?",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "Ah, um... You shouldn't eat it raw, remember...",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "I thought you'd say something like that, so I\\n",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "prepared some yanmororo to eat. Shall we take\\n",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "a break?",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "That's my Kuon! So considerate.",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "Kuon steps away from pasting the ground\\n",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "yanmororo onto the cloth to carefully set out\\n",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "dishes.",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "She produces a cutting board and a knife from\\n",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "somewhere, then carefully unwraps a package.",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "This ought to do, I suppose?",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "Kuon fishes a grey, jelly-like lump from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "package as she speaks.",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "Is this...?",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "It feels... very springy?",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "Is this like Rulu?",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "Oh... I-I think I know what this is. It's\\n",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "nyaku-nyaku, right...? I've never actually\\n",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "seen it...",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "I have read of nyaku-nyaku. A traditional health\\n",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "food through the ages, if I recall.",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "How exactly are you supposed to eat it?",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "Well, first you slice it into thin strips...",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "Kuon takes the knife and cuts into the lump--\\n",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "apparently made from yanmororo liquefied and\\n",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "then reconstituted.",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "All right, let's have a taste.",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "Jachdwalt snatches several pieces with his\\n",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "chopsticks and pops them into his waiting\\n",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "mouth.",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "This stuff...",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "This stuff?",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "...has no taste at all.",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "No taste? No way. It looks so much like the\\n",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "Rulu, it's gotta be...",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "Well, it's got a funny texture, if nothing else.\\n",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "Kinda squishy? Feels like I'm eating a cloud.",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "D-Dear sister, could you perhaps have...\\n",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "mistaken the recipe?",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "Ahahaha, it's not SUPPOSED to have a flavor.\\n",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "That's how you know you did it right. Try it\\n",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "with sauce.",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "Ah, this is better...",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "Quite intriguing.",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "This sauce is unfamiliar to me...",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "It's just common Tuskur seasonings and\\n",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "vinegar.",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "We all take some time to enjoy the yanmororo\\n",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "dish...",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "en": "And with our break complete, we finish pasting\\n",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "en": "on the yanmororo. Now to let it dry for a day\\n",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "en": "or so.",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "en": "That's all the preparations done. Nothing left\\n",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "en": "to do but wait and see how it all turns out.",
+   "pt": ""
+  },
+  {
+   "id": 559,
+   "en": "Well, off we go.",
+   "pt": ""
+  },
+  {
+   "id": 560,
+   "en": "Are you sure you don't need any additional\\n",
+   "pt": ""
+  },
+  {
+   "id": 561,
+   "en": "soldiers?",
+   "pt": ""
+  },
+  {
+   "id": 562,
+   "en": "This is more of a heist than a military\\n",
+   "pt": ""
+  },
+  {
+   "id": 563,
+   "en": "operation. More people will only attract undue\\n",
+   "pt": ""
+  },
+  {
+   "id": 564,
+   "en": "attention.",
+   "pt": ""
+  },
+  {
+   "id": 565,
+   "en": "Besides, only so many people can fit in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 566,
+   "en": "balloon, and we're used to these kinds of jobs.\\n",
+   "pt": ""
+  },
+  {
+   "id": 567,
+   "en": "Moreover...",
+   "pt": ""
+  },
+  {
+   "id": 568,
+   "en": "I understand. I will place a group of soldiers\\n",
+   "pt": ""
+  },
+  {
+   "id": 569,
+   "en": "within sight of the gates to divert their\\n",
+   "pt": ""
+  },
+  {
+   "id": 570,
+   "en": "sentries.",
+   "pt": ""
+  },
+  {
+   "id": 571,
+   "en": "Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 572,
+   "en": "I look forward to hearing of your success.",
+   "pt": ""
+  },
+  {
+   "id": 573,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 574,
+   "en": "I turn toward Kuon, who seems to be wearing a\\n",
+   "pt": ""
+  },
+  {
+   "id": 575,
+   "en": "stiffer expression than usual.",
+   "pt": ""
+  },
+  {
+   "id": 576,
+   "en": "I guess I should ask just in case.",
+   "pt": ""
+  },
+  {
+   "id": 577,
+   "en": "I take a moment to work up the resolve, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 578,
+   "en": "open my mouth to ask her directly.",
+   "pt": ""
+  },
+  {
+   "id": 579,
+   "en": "I'm going to ask one last time, Kuon. Are you\\n",
+   "pt": ""
+  },
+  {
+   "id": 580,
+   "en": "OK with this? We'll be fighting your\\n",
+   "pt": ""
+  },
+  {
+   "id": 581,
+   "en": "countrymen.",
+   "pt": ""
+  },
+  {
+   "id": 582,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 583,
+   "en": "I understand you've seen this through so far\\n",
+   "pt": ""
+  },
+  {
+   "id": 584,
+   "en": "because we're your friends.",
+   "pt": ""
+  },
+  {
+   "id": 585,
+   "en": "But Tuskur is your home. I don't want to make\\n",
+   "pt": ""
+  },
+  {
+   "id": 586,
+   "en": "you kill your own kin.",
+   "pt": ""
+  },
+  {
+   "id": 587,
+   "en": "If we end up encountering someone you know--",
+   "pt": ""
+  },
+  {
+   "id": 588,
+   "en": "I'm going with you. I'm worried about you all.",
+   "pt": ""
+  },
+  {
+   "id": 589,
+   "en": "...That is my decision.",
+   "pt": ""
+  },
+  {
+   "id": 590,
+   "en": "Kuon mutters quietly.",
+   "pt": ""
+  },
+  {
+   "id": 591,
+   "en": "Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 592,
+   "en": "It's true that I'm from Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 593,
+   "en": "But I wouldn't be able to live with myself,\\n",
+   "pt": ""
+  },
+  {
+   "id": 594,
+   "en": "knowing you're far away, risking your lives.",
+   "pt": ""
+  },
+  {
+   "id": 595,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 596,
+   "en": "It's all right. All I need to do is incapacitate,\\n",
+   "pt": ""
+  },
+  {
+   "id": 597,
+   "en": "not kill... I can go for their legs...",
+   "pt": ""
+  },
+  {
+   "id": 598,
+   "en": "...I just... I hope those two don't show up...",
+   "pt": ""
+  },
+  {
+   "id": 599,
+   "en": "Hm? You say something?",
+   "pt": ""
+  },
+  {
+   "id": 600,
+   "en": "No, it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 601,
+   "en": "Maybe the threat of Raiko's scorched-earth\\n",
+   "pt": ""
+  },
+  {
+   "id": 602,
+   "en": "tactics is motivating her...",
+   "pt": ""
+  },
+  {
+   "id": 603,
+   "en": "She wants to keep casualties on both sides to a\\n",
+   "pt": ""
+  },
+  {
+   "id": 604,
+   "en": "minimum to avoid approaching that.",
+   "pt": ""
+  },
+  {
+   "id": 605,
+   "en": "Maybe she plans on brokering negotiations...?",
+   "pt": ""
+  },
+  {
+   "id": 606,
+   "en": "All right, I understand. I really appreciate you\\n",
+   "pt": ""
+  },
+  {
+   "id": 607,
+   "en": "coming with us.",
+   "pt": ""
+  },
+  {
+   "id": 608,
+   "en": "...Haku.",
+   "pt": ""
+  },
+  {
+   "id": 609,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 610,
+   "en": "Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 611,
+   "en": "Huh? Sure...",
+   "pt": ""
+  },
+  {
+   "id": 612,
+   "en": "Kuon finally smiles, then moves to where\\n",
+   "pt": ""
+  },
+  {
+   "id": 613,
+   "en": "Munechika is standing.",
+   "pt": ""
+  },
+  {
+   "id": 614,
+   "en": "Miss Munechika, I... need to ask you something.",
+   "pt": ""
+  },
+  {
+   "id": 615,
+   "en": "Lady Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 616,
+   "en": "Have you seen an enemy commander, riding a\\n",
+   "pt": ""
+  },
+  {
+   "id": 617,
+   "en": "white steed? And another man who seems to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 618,
+   "en": "his lieutenant?",
+   "pt": ""
+  },
+  {
+   "id": 619,
+   "en": "Yes... I have clapped eyes on the pair of them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 620,
+   "en": "They seem to be a cut above most other Tuskur\\n",
+   "pt": ""
+  },
+  {
+   "id": 621,
+   "en": "warriors.",
+   "pt": ""
+  },
+  {
+   "id": 622,
+   "en": "Please... don't fight them. Either of them.",
+   "pt": ""
+  },
+  {
+   "id": 623,
+   "en": "Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 624,
+   "en": "I apologize, Lady Kuon, but one's personal\\n",
+   "pt": ""
+  },
+  {
+   "id": 625,
+   "en": "feelings have no place in a war. I cannot keep\\n",
+   "pt": ""
+  },
+  {
+   "id": 626,
+   "en": "that promise.",
+   "pt": ""
+  },
+  {
+   "id": 627,
+   "en": "Please...",
+   "pt": ""
+  },
+  {
+   "id": 628,
+   "en": "Kuon looks at her with pleading eyes for a long\\n",
+   "pt": ""
+  },
+  {
+   "id": 629,
+   "en": "moment, and Munechika finally seems to relent.",
+   "pt": ""
+  },
+  {
+   "id": 630,
+   "en": "...I shall do my best. If we cross blades, I\\n",
+   "pt": ""
+  },
+  {
+   "id": 631,
+   "en": "will prioritize securing a surrender.\\n",
+   "pt": ""
+  },
+  {
+   "id": 632,
+   "en": "That is all I can do.",
+   "pt": ""
+  },
+  {
+   "id": 633,
+   "en": "...Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 634,
+   "en": "Shall we be off? We have a big load to carry,\\n",
+   "pt": ""
+  },
+  {
+   "id": 635,
+   "en": "and we need to be at our destination before\\n",
+   "pt": ""
+  },
+  {
+   "id": 636,
+   "en": "noon.",
+   "pt": ""
+  },
+  {
+   "id": 637,
+   "en": "Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 638,
+   "en": "I didn't expect Kuon to say something like\\n",
+   "pt": ""
+  },
+  {
+   "id": 639,
+   "en": "that. Does she know those two...?",
+   "pt": ""
+  },
+  {
+   "id": 640,
+   "en": "Form ranks! We depart as soon as Lord Haku's\\n",
+   "pt": ""
+  },
+  {
+   "id": 641,
+   "en": "contingent does.",
+   "pt": ""
+  },
+  {
+   "id": 642,
+   "en": "Yes, yes, lead the charge! I leave it to you.\\n",
+   "pt": ""
+  },
+  {
+   "id": 643,
+   "en": "I shall see to our most IMPREGNABLE defense!",
+   "pt": ""
+  },
+  {
+   "id": 644,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 645,
+   "en": "Milady Munechika...",
+   "pt": ""
+  },
+  {
+   "id": 646,
+   "en": "Let us move.",
+   "pt": ""
+  },
+  {
+   "id": 647,
+   "en": "And so they go.",
+   "pt": ""
+  },
+  {
+   "id": 648,
+   "en": "It seems the swine seeks to make more hindrance\\n",
+   "pt": ""
+  },
+  {
+   "id": 649,
+   "en": "than help of himself to Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 650,
+   "en": "And you are all right with that?",
+   "pt": ""
+  },
+  {
+   "id": 651,
+   "en": "Should I not be? It hardly demands my\\n",
+   "pt": ""
+  },
+  {
+   "id": 652,
+   "en": "interference.",
+   "pt": ""
+  },
+  {
+   "id": 653,
+   "en": "The filth is exceptionally crafty in matters of\\n",
+   "pt": ""
+  },
+  {
+   "id": 654,
+   "en": "subterfuge. He would be a fine general, if he\\n",
+   "pt": ""
+  },
+  {
+   "id": 655,
+   "en": "desired...",
+   "pt": ""
+  },
+  {
+   "id": 656,
+   "en": "...But instead he seeks to tighten the noose\\n",
+   "pt": ""
+  },
+  {
+   "id": 657,
+   "en": "around his own neck. What folly.",
+   "pt": ""
+  },
+  {
+   "id": 658,
+   "en": "\"Craft brings nothing home\" is a phrase\\n",
+   "pt": ""
+  },
+  {
+   "id": 659,
+   "en": "applicable to fools such as he.",
+   "pt": ""
+  },
+  {
+   "id": 660,
+   "en": "He satisfies his immediate desires at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 661,
+   "en": "exclusion of all else. Even children know not\\n",
+   "pt": ""
+  },
+  {
+   "id": 662,
+   "en": "to indulge so.",
+   "pt": ""
+  },
+  {
+   "id": 663,
+   "en": "But Munechika...in all her naivete, may have\\n",
+   "pt": ""
+  },
+  {
+   "id": 664,
+   "en": "only made the situation worse.",
+   "pt": ""
+  },
+  {
+   "id": 665,
+   "en": "Lady Munechika? I wouldn't think her so\\n",
+   "pt": ""
+  },
+  {
+   "id": 666,
+   "en": "oblivious as to fall for a trap laid by a man\\n",
+   "pt": ""
+  },
+  {
+   "id": 667,
+   "en": "like him.",
+   "pt": ""
+  },
+  {
+   "id": 668,
+   "en": "Heh.",
+   "pt": ""
+  },
+  {
+   "id": 669,
+   "en": "Lord Raiko?",
+   "pt": ""
+  },
+  {
+   "id": 670,
+   "en": "Then keep watching. You may yet see something\\n",
+   "pt": ""
+  },
+  {
+   "id": 671,
+   "en": "interesting come of this war.",
+   "pt": ""
+  },
+  {
+   "id": 672,
+   "en": "Fan it more! We need the hot air to fill the\\n",
+   "pt": ""
+  },
+  {
+   "id": 673,
+   "en": "cloth up.",
+   "pt": ""
+  },
+  {
+   "id": 674,
+   "en": "G-Got it!",
+   "pt": ""
+  },
+  {
+   "id": 675,
+   "en": "You may leave it in our hands.",
+   "pt": ""
+  },
+  {
+   "id": 676,
+   "en": "We've returned to the bottom of the cliff,\\n",
+   "pt": ""
+  },
+  {
+   "id": 677,
+   "en": "where we immediately lit a fire beneath the\\n",
+   "pt": ""
+  },
+  {
+   "id": 678,
+   "en": "balloon.",
+   "pt": ""
+  },
+  {
+   "id": 679,
+   "en": "Wouldja look at that. It's really fillin' out.",
+   "pt": ""
+  },
+  {
+   "id": 680,
+   "en": "Wow...",
+   "pt": ""
+  },
+  {
+   "id": 681,
+   "en": "Amazing...",
+   "pt": ""
+  },
+  {
+   "id": 682,
+   "en": "It really is floating...",
+   "pt": ""
+  },
+  {
+   "id": 683,
+   "en": "Indeed. It seems my sacrifice of falling\\n",
+   "pt": ""
+  },
+  {
+   "id": 684,
+   "en": "headfirst into the ground was no waste,\\n",
+   "pt": ""
+  },
+  {
+   "id": 685,
+   "en": "after all.",
+   "pt": ""
+  },
+  {
+   "id": 686,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 687,
+   "en": "Things look like they're coming along much\\n",
+   "pt": ""
+  },
+  {
+   "id": 688,
+   "en": "better than I'd hoped, but...",
+   "pt": ""
+  },
+  {
+   "id": 689,
+   "en": "I look over at the twins.",
+   "pt": ""
+  },
+  {
+   "id": 690,
+   "en": "Don't push yourselves too hard.",
+   "pt": ""
+  },
+  {
+   "id": 691,
+   "en": "We are fine.",
+   "pt": ""
+  },
+  {
+   "id": 692,
+   "en": "The barrier is... No, pay it no mind.\\n",
+   "pt": ""
+  },
+  {
+   "id": 693,
+   "en": "This is no problem.",
+   "pt": ""
+  },
+  {
+   "id": 694,
+   "en": "The two of them have been using their powers\\n",
+   "pt": ""
+  },
+  {
+   "id": 695,
+   "en": "to stoke the flame enough to make the balloon\\n",
+   "pt": ""
+  },
+  {
+   "id": 696,
+   "en": "float.",
+   "pt": ""
+  },
+  {
+   "id": 697,
+   "en": "Whooaa...",
+   "pt": ""
+  },
+  {
+   "id": 698,
+   "en": "Do you think this will be enough?",
+   "pt": ""
+  },
+  {
+   "id": 699,
+   "en": "I would never have imagined this to work.\\n",
+   "pt": ""
+  },
+  {
+   "id": 700,
+   "en": "As a theory, perhaps, but in reality...",
+   "pt": ""
+  },
+  {
+   "id": 701,
+   "en": "No, we need more! To the skies,\\n",
+   "pt": ""
+  },
+  {
+   "id": 702,
+   "en": "Loincloth Force One! Onward!",
+   "pt": ""
+  },
+  {
+   "id": 703,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 704,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 705,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 706,
+   "en": "Gah!? Why are you all kicking me!?",
+   "pt": ""
+  },
+  {
+   "id": 707,
+   "en": "Why don't you look deep inside your heart\\n",
+   "pt": ""
+  },
+  {
+   "id": 708,
+   "en": "and ask yourself that?",
+   "pt": ""
+  },
+  {
+   "id": 709,
+   "en": "I-I don't think my heart's going to tell me\\n",
+   "pt": ""
+  },
+  {
+   "id": 710,
+   "en": "anything.",
+   "pt": ""
+  },
+  {
+   "id": 711,
+   "en": "You never change, do you, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 712,
+   "en": "Seems the attack on the fortress has begun.",
+   "pt": ""
+  },
+  {
+   "id": 713,
+   "en": "Ougi, how does it look?",
+   "pt": ""
+  },
+  {
+   "id": 714,
+   "en": "Lady Munechika never ceases to amaze. She's\\n",
+   "pt": ""
+  },
+  {
+   "id": 715,
+   "en": "quite handily drawn off the enemy.",
+   "pt": ""
+  },
+  {
+   "id": 716,
+   "en": "All right, then. Everyone go when I give the\\n",
+   "pt": ""
+  },
+  {
+   "id": 717,
+   "en": "signal.",
+   "pt": ""
+  },
+  {
+   "id": 718,
+   "en": "You ready, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 719,
+   "en": "Whenever you are.",
+   "pt": ""
+  },
+  {
+   "id": 720,
+   "en": "...Good. She seems to be fine.",
+   "pt": ""
+  },
+  {
+   "id": 721,
+   "en": "All right. Untie the ropes.",
+   "pt": ""
+  },
+  {
+   "id": 722,
+   "en": "You got it!",
+   "pt": ""
+  },
+  {
+   "id": 723,
+   "en": "We ascend.",
+   "pt": ""
+  },
+  {
+   "id": 724,
+   "en": "We have achieved enough lift to take off,\\n",
+   "pt": ""
+  },
+  {
+   "id": 725,
+   "en": "Master.",
+   "pt": ""
+  },
+  {
+   "id": 726,
+   "en": "With a thunk and a shake, the basket holding\\n",
+   "pt": ""
+  },
+  {
+   "id": 727,
+   "en": "us all begins to rise...",
+   "pt": ""
+  },
+  {
+   "id": 728,
+   "en": "Ahahaha, I'll bet they were never expecting us\\n",
+   "pt": ""
+  },
+  {
+   "id": 729,
+   "en": "to FLY up the cliff. I can't wait to see their\\n",
+   "pt": ""
+  },
+  {
+   "id": 730,
+   "en": "faces.",
+   "pt": ""
+  }
+ ]
+}

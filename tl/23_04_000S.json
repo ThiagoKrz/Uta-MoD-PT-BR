@@ -1,0 +1,1520 @@
+{
+ "file": "23_04_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "So, Oshtor, what did you want to talk to me\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "about? I came alone, like you asked.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I enter the room to find Oshtor seated in his\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "chair with eyes closed, as though meditating.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "I sit down across from him.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "I didn't bring Kuon, Nekone, or even the twins\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "with me today.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Oshtor had instructed me to come alone... and\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "specifically asked that I not bring Kuon with\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "me.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Oshtor opens his eyes in grave silence.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "...We have lost contact with the army we sent\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "to Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "We sent reinforcements immediately after, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "we shortly lost our communications with them\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "as well.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Are you saying... Munechika's been defeated?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "No, it does not appear as though the enemy has\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "fallen back yet. We seem locked in stalemate.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "A sigh of relief escapes me.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "However, the situation is dire. The army is\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "isolated, and beyond the reach of supply\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "convoys.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Their supplies may last a while yet, but it is\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "only a matter of time until they run dry.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "So what is it you're trying to say?\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Don't tell me you're planning on--",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Hm. Your keen mind makes this much simpler, as\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "usual. I would have you deliver supplies to our\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "army.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Figured as much...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "At the same time, depending on the situation\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "there, I wish for you to lend your aid to\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Lady Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Hold it. Delivering supplies is one thing,\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "but we don't exactly have a bunch of soldiers\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "around.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "I seriously doubt we're going to be much help\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "to her...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "I did not mean martially. I had hoped that you\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "would be able to provide more... moral support.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "...What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "You remember Dekopompo, do you not?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Fatass general, basically a petty crook, only\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "has his position because of nepotism or\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "something...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "What about him?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Firstly, you must know why he was chosen for\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "this campaign. In the last war, he erred\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "gravely.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "To put it plainly, he has been given an\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "opportunity to redeem himself.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Thus, I believe Dekopompo is likely to attempt\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "to seize glory in a blind, artless assault.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "However, Lady Munechika's expertise lies in\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "defensive strategies...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "One can say they are like oil and water. Without\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "the cooperation of her allies, even Lady\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Munechika will be hard-pressed.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "But isn't the marshal Mikazuchi's brother?\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "That Raiko guy?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "I don't know him that well, but Mikazuchi\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "says he's a tactician beyond compare.\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "I doubt he'd let that slide.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "I speak in all earnestness when I tell you\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "I am certain Dekopompo will not obey Lord\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Raiko's orders.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "He sees Lord Raiko as an upstart, and Lady\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Munechika as a novice who won her title through\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "wiles and charm.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Blinded by pride, and believing himself the\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "greatest of us, he considers those below him\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "worthless.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "In fact, he would likely blame a poor situation\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "on the perceived incompetence of those around\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "him.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Eager to regain honor, he will act rashly,\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "forcing Lord Raiko and Lady Munechika to clean\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "up his messes.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "I don't get it. How the hell did a guy like that\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "ever become one of the Eight Pillar Generals?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "I'm not too clear on the politics around here,\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "but is corruption really that rampant?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "...Hm...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Oh, uh, if it's complicated stuff, you don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "have to explain. I don't want to know anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "too incriminating.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "No... it is nothing like that.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Yamato once had a general of great integrity...\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "On his deathbed, he begged our liege to look\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "after his child, worried for his future.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "That general... was a true paragon of honesty,\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "honor, and loyalty.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "I cannot go into too much detail, but I assume\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "you can gather the gist of the matter.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Yeah... I think I get it now.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "...Now, the topic at hand. In any case, that\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "is why I wish for you to join up with Lady\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "I would go myself, but as I have inherited\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Lady Munechika's duty of defending the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "capital...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "I am not able to leave this place.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Will you do this for me?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "I am sure Munechika will be well pleased to see\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "familiar faces coming to her aid.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "What to do...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Accepting this job means, however minor of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "role, we're taking part in the invasion\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "of Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "It's not just me wanting to keep my hands clean.\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "After all, there's no right or wrong in war--\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "just opposing ideologies.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "But Tuskur is Kuon's homeland, and that changes\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "everything.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "I can't help invade the homeland of the one who\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "saved me. And even for Munechika, Kuon\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "wouldn't--Wait...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Taking on this job might be better than just\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "mulling over it here.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "I do not wish to rush you for an answer--",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "No, I'll go.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Hm... You are sure?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "We handle the jobs you give us. That's just what\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "we do, and that's all there is to it.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Right?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "...I see. Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "And besides, whichever way this ends up going,\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "I want to be there to see it with my own eyes.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "And I'm sure Kuon would say the same thing...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "To Tuskur? All of us?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "After returning, I gather everyone to tell them\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "we're going to Tuskur. Shock is visible on\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "every face.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Yeah, sorry this is so sudden. Long story short,\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "we need to deliver some supplies to Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "But it probably won't just be a simple delivery\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "job.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "And by that, you mean...?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "The war's locked in a stalemate. If Tuskur\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "forces try to stop us, we'll have to fend for\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "ourselves.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "But that would mean...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Nekone glances uncertainly toward Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Her expression's hardened. That's expected,\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "though--she's shut herself away ever since the\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "invasion began.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "...But telling everyone except Kuon about this\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "would be unfair. I have to be honest here.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Depending on the situation, we may be doing more\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "than just protecting ourselves if Munechika\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "needs us.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "It is entirely possible that some of us may die.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "We have two days. Pay's good, but it's no\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "ordinary job. If you don't want to come, you\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "don't have to.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "That's all.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Master, wake up.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Master Mito calls for you.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Got it.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "I get out of bed before the twins can slip into\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "it.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Had a feeling he'd be calling for me tonight.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Guess I was right to sleep in my clothes so I\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "don't have to waste time getting ready... ",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "What's wrong? Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Disappointing.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "You are an incorrigible tease, Master.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "...What exactly do you two want from me?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "Hoho... I thank you for coming.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Welcome. Please, come sit down here.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "The two of them welcome me with familiar smiles\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "when I enter the room.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I had a feeling you'd want to see me tonight.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "...Oh?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "You've already heard from Oshtor about me\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "heading to Tuskur, right?",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "...Yes. You're exactly right.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "It appears we must part ways for a while.\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "I wanted to see you one more time before you\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "depart.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Oh, right. I actually have a gift for you\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "today.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "The twins standing by my side move forward,\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "placing a parcel on the table at my cue.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "For you.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Please have some while it is still cold.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "As the twins open up the parcel, the two faces\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "before me break into soft smiles.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Oho...! This is...",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Is this...?",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "On the tray are two plates, with puffs for each\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "of them.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "...Did you make this, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Nah. I mean, I might have worked on the recipe,\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "but the actual cooking is all Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "She's gotten really good at it now. She makes\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "it way better than I can.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Rulutieh... The youngest princess of Kujyuri,\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "if memory serves.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Ah, yes. Now that I recall, you quite enjoyed\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "sweets like these... You often made them\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "yourself.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Oho, the outer shell is nice and crunchy, with\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "a soft center...! It brings back such memories...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "He wasn't too picky back then, but he always\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "loved sweets like these. Said sugar was good\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "brain food.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Hm? Memories, huh...? Now that I think about\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "it, this country has a pretty distinct food\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "culture.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Did you teach them all that too?",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "No, Yamato's cuisine arose on its own.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "I taught them agriculture and the use of simple\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "seasonings, but they did not ask for culinary\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "knowledge.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "It seems they wished for more practical things...",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Of course, even had they asked me, I would have\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "had little to offer... I am certainly no chef.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Oh yeah. I guess he didn't know anything about\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "cooking back then.",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "I sneak a small glance at Honoka.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "And as for my sister-in-law, she was a brilliant\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "scientist too, but her culinary skills were, uh--",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "I can almost hear Honoka's neck straining as she\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "pointedly avoids eye contact.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "For a while, we talk about the simpler things,\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "enjoying the green tea poured for us by Honoka.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Even knowing these two are my brother and\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "sister-in-law from the past, we act the same\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "way.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "As usual, I talk about my boring everyday life,\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "and my brother and Honoka happily listen to me.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Time passes peacefully here, as it always does.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Hey... Could you tell me why you decided to\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "invade Tuskur?",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "The smile fades from my brother's face, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Honoka's gentle expression clouds.",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Are you disappointed in me for starting this\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "invasion?",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "No. I know politics is dirty work.\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "But this is you we're talking about--there's\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "gotta be a reason.",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "So what I want to know is why.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "...Hah. How very like you.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "I suppose you have the right and responsibility\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "to know, then...",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "You are aware of the region known as the\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Onkamiyamukai, within Tuskur?",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "The holy land, where the one who calls itself\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "a god sleeps...",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "But when I probed further, I found that the\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "land is filled with myths, legends, and all\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "manner of mysteries.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "All the information I gathered... led me to one\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "conclusion.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Wait, you mean--",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Yes. There is most likely a grand ruin located\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "within that region.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "And I have come to believe that it may contain\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "the answers I seek.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "In order to find that out, I must first take\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "control of Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "But why go to war? Couldn't we just have\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "negotiated with them and gotten them to\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "cooperate?",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Camyu and Aruruu seemed friendly enough.\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "If we try to talk things over, maybe we could--",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "Negotiations have come to no avail.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "To the people of Tuskur, the Onkamiyamukai\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "is a forbidden land.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "They would never allow outsiders such as\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "ourselves within its boundaries.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Moreover, years ago, a massive war wracked the\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "nation, over control of the power slumbering\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "within those lands... ",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "If they will not allow us in, I have no choice\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "but to take it by force.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "Haku... Each and every one of us has one thing\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "that they refuse to sacrifice.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "The only way for you to realize your goals is\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "to crush those that oppose you.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "You should know this well, for we are all the\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "same. These people... and we humans.",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "Heh... I only wanted to accomplish what I still\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "can, before you succeed me. That is all.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "This... will be my final act of selfishness.",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "As the old man before me smiles, I see a flash\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "of my brother behind his eyes.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "...There's nothing more I can say in response.",
+   "pt": ""
+  }
+ ]
+}

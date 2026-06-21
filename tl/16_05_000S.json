@@ -1,0 +1,515 @@
+{
+ "file": "16_05_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Ah, the air's so fresh up here...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Yes... It truly is.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "After annihilating those guys, we find our way\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "above ground and head down the mountain path.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Our destination ought to be near.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Let's see...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "I compare our surroundings to the map, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "sure enough, the conifer used as a landmark\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "is within sight.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Hey, Yuuri. Um... yeah. I...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "You see, I...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "I've... thought you were really, really dreamy...\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "ever since we first met.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Huh? ...Ahahaha, I'm blushing. You flatter me!\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "No one's ever said anything like that to me\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "before.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Hmhm. They seem to be hitting it off...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Ah... By any chance, will Yuuri and Miss\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Atuy...?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I do wonder about that. As a princess, it would\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "ruffle feathers, but I don't think she cares\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "much.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "If she wants to, then we should wish her well.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Now hold on! I-If we don't stop her from doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "something rash, there'll be consequences!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "I thought you were a strong and lovely woman\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "when we first met, to be honest, Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "I admire you, really.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "R-Really? Then--",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Hey, looks like you made it safely.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Ukon?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Ukon appears from behind the trees with a grin\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "plastered across his face.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "You're late. I was getting worried about you\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "kids, y'know?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Yeah, well. You could say, uh...\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "We ran into some trouble.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Why are you here, dear brother?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Hm? Ah, I was escorting the other person.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Yuuri!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Nhalai!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "With a joyous look on her face, Yuuri casts\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "off her aperyu and runs to the newcomer.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "...HUH?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "A-A... a woman...?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Are you safe? You're not hurt, are you?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "I'm fine. They protected me!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "I see... Good. That's good to hear.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Oh, so that's what...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Dear sister?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Everyone... Thank you very much.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I wouldn't have made it here without you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "protect me.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "...\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "...\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Allow me to express my gratitude, as well.\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Thank you all very much.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "I intend to confront whatever the future holds\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "with Yuuri by my side. Together.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "And I'll stick with him and be whatever support\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "he needs.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "I see. Anything I can say is gonna come off\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "as cliched, so just... Take care, you two.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Yuuri & Nhalai",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "We will!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Miss Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Hearing your encouragement made me very happy,\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Miss Atuy. I won't forget the kindness you\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "showed me.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Thank you very, very much.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "U-Uhm. Yeah, sure...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "All right, you two. We should get going.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Yes, let's be on our way.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Miss Atuy, everyone, please take care.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "And with that, they all lived happily ever\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "after, huh? Let's go home, gang.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "...What's wrong? Why's everyone looking at me\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "like that?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "She... had a lover.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Not only that, but she was... a-a woman.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "...Haku?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Kuon's tail is swaying... And as ever, her\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "smile doesn't quite extend to her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Everyone please stop looking at me like that.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "So you knew.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Haku, love? YOU JERK!!",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "*WHONK*",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "GYAH!!",
+   "pt": ""
+  }
+ ]
+}

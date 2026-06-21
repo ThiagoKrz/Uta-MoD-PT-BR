@@ -1,0 +1,2030 @@
+{
+ "file": "15_03_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Somehow, even more bodies pack the market street\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "than usual, making it nigh-untraversable.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Yeesh. Isn't this a bigger crowd than usual?\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "I'm having trouble walking through all this...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Are you OK, Rulutieh?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Yes, I'm... I'm all ri--O-Oh, sorry, excuse me--",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "The streets are always like this, this time of\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "year.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Is something big happening?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Yes. Look there--they appear to have just\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "arrived.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Nekone points down the road, indicating a\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "colorful, garish procession parading toward\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "us.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "...What is that?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "A large, embellished cart, inlaid with gold and\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "silver filigree, leads a caravan of others like it.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "The capital will be playing host to a number of\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "owlos and their families as the nativity nears.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Each will pledge their loyalty to the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "princess, who someday will take the Mikado's\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "throne.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Hm. So, kids from well-to-do families are\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "coming to the capital for that...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Awful lot of trouble to go through just to bow\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "to someone and head home.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "A truth I do not deny, but it would probably\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "be best to keep that kind of comment to\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "yourself.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Oh?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Not everyone shares in the temperament of my\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "dear br--of Lord Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Her Highness Princess Anju is the only heir\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "to the Mikado. A true Divine Scion--\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "the blood of the God Incarnate himself.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "A great many people in the capital--no, all in\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Yamato, have devoted their very lives to her\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "name.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Lord Oshtor may let your japes pass, but if\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "such remarks fall on less tolerant ears...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "You may find yourself vanishing one day, you\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "understand.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Nekone's matter-of-fact tone is unnerving, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "she's stating fact--she's not trying to\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "intimidate me.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "That's... unexpected.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "What is?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "That you'd show actual concern for me, for\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "once.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "It would have a negative impact on my mental\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "health if an acquaintance just disappeared.\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "I get bad dreams.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "So it... wasn't actually a threat, or...?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Besides, the nativity festival is far from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "only reason they have come.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "The festival aside, influential families typically\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "send their heirs to the city around this time.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Once they arrive, they will spend years studying\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "here, acquiring the skills needed for rule.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Some apprentice themselves to the greatest\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "scholars in the empire, devoting themselves\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "to academia...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Others who excel in the arts of war can also\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "find mentors among the famed masters of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "capital.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Is that all true...? Amazing...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Um... You, ah. You are one of those heirs\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "yourself, Lady Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Eh?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Rulutieh exclaims in surprise.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Were you, um... unaware?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "I-I was only told... to deliver my country's\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "tribute... t-to the Mikado, as a\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "representative...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Your father might've kept the true reason for\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "your visit a secret. To keep your anxiety at\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "bay, maybe?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Now that she mentions it, that feels like it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "probably the case.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "I only say so because your father sounds like\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "he loves you quite a lot, Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "This whole thing is thought out pretty well,\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "though.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "What is?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "This power structure. Making the capital the\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "center of learning for noble scions instills\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "loyalty.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Early exposure to its power quells any seeds\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "of defiance, and noble coin stimulates the\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "local economy.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "And those are just the advantages I can think\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "of right now. I'm sure there are more.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Just as I expected of you, dear sister.\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "You grasped the implications quickly.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Nekone smiles proudly, glancing back at me.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "What's with that smug look?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I realized as much too, y'know.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "It's clever. At any time, the capital can keep\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "its vassals in check by holding the kids\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "hostage.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "I was... deliberately not mentioning that part.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Kuon sighs deeply for some reason.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Hrm...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "...Huh.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Oh--N-No, that was just--\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "I didn't mean--",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "No, I... I don't mind, so... Please don't worry\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "about me...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Urgh, now I've just made her worry about me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "instead.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "As our conversation carries on, the procession\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "passes by our group...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Man, what a flashy display, though.\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Between the gaudy clothes, the singing, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "dancing...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "It's like a festival all unto itself.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Way different than when we arrived with\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Rulutieh, that's for sure.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Rulutieh seems to be in the same class as these\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "guys, but she's... really plain compared to\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "them.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Then again, I'd be at a total loss if she told\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "me to dress like that and put on a dance number\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "for her.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Savvy families often flaunt their wealth like\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "this to project power. It is to be expected,\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "really.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "That festivals and celebrations are so popular\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "with the commonfolk only spurs these debacles\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "on.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Well, it's nothing if not a golden opportunity\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "for the nobility to show off.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Anyone with notions of upward mobility is going\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "to be vying for renown and public adoration.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Personally, I find it tacky. The unbridled\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "egotism on display is disgraceful, not to\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "mention noisy.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "It also breeds an unseemly phenomenon of people\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "going above their means to put on airs for it.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Whole families will lead frugal lives just for\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "this chance to make an extravagant, wasteful\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "debut.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "I see. Garish stuff like this isn't really Nekone's\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "cup of tea, then.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "She seems to avoid noise and chaos in general,\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "so I guess it's understandable.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "We all watch the first cart in the procession\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "go by, and before long, another follows behind\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "it.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Now, that's an awfully drab one.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "I want to be able to say it's drab only by\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "comparison to the others, but... it's really,\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "REALLY drab.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "The cart we brought Rulutieh in on wasn't too\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "flashy. Some colorful decorations, but tasteful\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "ones.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Hardly any decorations or ornaments adorn the\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "approaching cart at all.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "\"Strong, simple elegance\" is a fine aesthetic,\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "but done wrong, it can just look like farm\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "equipment.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "It doesn't look to be dirty or beaten-up, at\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "least...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "The crowd that had gathered to watch slowly\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "begins to splinter, losing interest.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Is something simple like that more to your\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "liking, then?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "For some reason, Nekone averts her eyes in...\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "embarrassment?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Nekone!",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Then, a voice cuts through the noise of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "crowd, calling Nekone's name.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "As I look around for the source of it, my eyes\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "land on a young boy, waving from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "drab-looking cart.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Do you know him?",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Hhnnh.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Nekone scowls wordlessly.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "The boy dismounts from the cart, running at\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "full tilt toward Nekone.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Boy",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "It's been so long, Nekone! I didn't think I'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "see you as soon as I arrived. I'm so happy to\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "see you!",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "...Hello.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Boy",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "I'm glad to see you well.\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "What's new with you?",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Nothing, really.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "The boy speaks to Nekone like they're lifelong\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "friends, but her responses are conspicuously\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "curt.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Her attitude about this whole situation is\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "pretty clear, but he doesn't seem to get the\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "picture.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "If they're friends, Nekone's being unusually\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "cold.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "He looks to be a good-natured young man, though.\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Not the type to really... be disliked easily.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "If anything, he's the kind of pretty boy older\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "women who like that kind of stuff would fawn\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "over.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Allow me to introduce you. This is my\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "countryman, Kiwru.",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "The boy--Kiwru--looks disappointed at Nekone's\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "overly brief introduction, and he bows to us.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Ah, you're Nekone's acquaintances?\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Forgive me for not introducing myself.\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "I am Kiwru, of Ennakamuy.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Nice to meet you. You can call me Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Dear sister is an apothecary.\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "She is a very knowledgeable person.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "I see. An apothecary... {W260}\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "But, um? Dear... sister?",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Not my blood relative, to be clear. She is\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "someone I admire as a cherished, sworn sister.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "O-Oh, I see. That just... surprised me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Especially from you, of all people, Nekone.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "The boy glances at Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "When she smiles back at him, he freezes as\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "though entranced.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "...Bwuh.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Soon enough, he averts his eyes, snapping back\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "to attention.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Captivated by Kuon's gentle outward appearance,\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "huh...?",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Don't be fooled, kid. Her true colors are far\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "worse than--",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "*WHUNK*\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "*THWAP*",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Gyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Kuon's elbow and Nekone's shin connect with me\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "before I can finish the thought. How did they--",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "This is Lady Rulutieh, a companion of ours\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "for... reasons.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Oh... I-I am... Rulutieh of Kujyuri. It's a\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "pleasure to make your acquaintance...",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Rulutieh... of Kujyuri...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Could you be...",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Ah, n-never mind. Pleased to make your\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "acquaintance.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Ah... Sir Kiwru of Ennakamuy, you wouldn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "happen to be...?",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Just as I thought. You're, ah, also...",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "I-I'm very glad to meet you.",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "No, the pleasure's all mine.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "What's this strange vibe they're giving me...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Oh, looks like I'm next.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "I straighten myself and prepare to greet Kiwru.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "This is Haku.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "...That is all.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Hey, come on. That's it? Why'd you stop there?",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Tiresome explanations bore me. Especially when\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "there is little of substance to explain.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "What? There's a bunch of stuff.\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Like... a WHOLE lot.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "I don't hear you volunteering any information.\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Presumptuous of you, to ask me to do it for\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "you.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Then, how should I put this...?",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "What about how reliable I am, or trustworthy,\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "or how I'm like another dear brother.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "So you would rather I say things I don't even\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "believe. I might add that you are a fiendish\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "person.",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "Yikes. That frown... Like she's viscerally\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "disgusted from the bottom of her heart.",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Oh... This, ah...",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "He's Haku. You could call him... our leader.",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "He may not look it, but he really is an\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "interesting guy. I hope you can get along with\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "him, too.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Rulutieh nods in fervent agreement with Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Your \"leader,\" though?",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "The boy looks between me, Kuon, Rulutieh, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "Nekone, confusion writ plain on his face.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "Reluctant though I am to admit it, that would\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "be the most accurate description of his duties.",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "I'm Haku. Charmed.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Oh, yes, it's a pleasure to meet you as well!",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Kiwru hurriedly bows his head several times,\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "bobbing in place.",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "Did you come to study in the capital as well,\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "Lord Kiwru?",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "Oh, yes! I finally received permission from my\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "grandfather to start this year.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Yet another child from a high noble family,\\n",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "huh?",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "But for someone from a powerful background like\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "that...",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "I hazard a look over at the cart he arrived in.",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "I'm a little embarrassed that we don't have\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "decorations. People see us as country bumpkins,\\n",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "no doubt...",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "Kiwru seems to catch my glance, but despite\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "his words, he doesn't look embarrassed at all.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "That would be because you are, in fact, a\\n",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "country bumpkin.",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "Ack.",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "Kiwru deflates at Nekone's flat remark.",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "That being said, I admit I prefer how you do\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "things.",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "R-Really? Ah, hearing you say that makes me\\n",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "glad to be a bumpkin, then.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "You used to say stuff like \"too much panache\\n",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "makes things ugly,\" so I decided on a low-key\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "approach.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Ahaha... It was well worth it, if it meets\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "your approval.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Is that... so?",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "Well, at least the kid's awfully easy to read.\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Strange tastes, if he likes this little shrew,\\n",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "but...",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "I guess everyone has their own\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "preferences.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "That aside, you should get moving.\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "You appear to be holding up the parade.",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "Nekone points at the main procession, which\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "has ground to a halt behind Kiwru's cart.",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "Ack! S-Sorry. I won't keep you.\\n",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "I'll drop by and say hi later, then!",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "I-If you'll excuse me!",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "Kiwru hurriedly climbs back into his cart, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "the parade trundles on before too long.",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "...Nice kid, him. Cheerful and polite.",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "I wouldn't go so far as to say you should\\n",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "emulate him, but maybe you could stand to\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "cheer up a little?",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "Leave me alone.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "Still... hmhm.",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "Kuon prods Nekone's cheek, giggling.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "...Dear sister?",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "You seemed to get along very well with that\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "boy.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "Really? I hardly think our relationship to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "anything special.",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "He brightened right up when you started talking\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "to him. I think he probably... no, definitely.",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "Don't you agree, Rulutieh?",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "Yes, he... projects a very... warm feeling.",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "I know women have a reputation for getting\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "excited over romance, but come on. This is a\\n",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "bit much.",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "You are sorely mistaken. Kiwru only talks to me\\n",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "because I happen to be my brother's sister.",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "What do you mean by that?",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "Kiwru is my dear brother's sibling by oath.\\n",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "They share in a bond of sworn brotherhood and\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "kinship.",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "Because of that, he often expresses concern for\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "me--his sister-by-proxy--and how \"alone\" I look\\n",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "when I read.",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "He says I needn't mind his attentions.\\n",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "He talks to me because he wants to.",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "I... see. And what do you think of him?",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "Me?",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "I find him tiresome, clingy, and possessed of\\n",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "the mental fortitude of a gnat. He squanders\\n",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "his talent.",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "He never knows when to give up, and has zero\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "aesthetic taste. He often confuses the refined\\n",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "and the crude.",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "I could go on, but I will not.",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "That's... excessive.",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "Dear sister?",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "Lady Rulutieh?",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "Huh? Oh, um...",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Ah... Well, how should I put this.",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "By any chance, do you find him annoying?",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "Nekone shakes her head.",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "I fail to understand. Why would I find him\\n",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "annoying?",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "Is something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "Um... No, nothing.",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "Y-Yes, nothing at all...",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "So she doesn't even acknowledge him enough to\\n",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "hate him. Wow.",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "Poor kid.",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Looking on as the procession trails out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "sight, I quietly shed a single tear.",
+   "pt": ""
+  }
+ ]
+}

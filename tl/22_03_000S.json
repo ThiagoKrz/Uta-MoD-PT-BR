@@ -1,0 +1,1900 @@
+{
+ "file": "22_03_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Bodyguards...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Correct. I would have you act as security detail\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "for a particular group of officials.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "After I answer Oshtor's summons, he greets me\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "with a strange assignment.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Tomorrow, ambassadors from a certain nation\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "will be arriving in the imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "They are from a country far to the west of\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Yamato... An island nation beyond the seas.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Huh. Must be a real hassle, coming all the way\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "They are indeed a much smaller country than\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Yamato, but my liege seems quite interested\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "in them.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Their homeland is known as... the land where\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "god sleeps.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Where god sleeps, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Naturally, we must take utmost care to ensure\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "that nothing happens to them.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "That is where you come in, Lord Haku. I would\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "have you act as their protection.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Us as bodyguards, huh...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Something troubles you?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Not really. I just don't get it.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Isn't that kind of job reserved for actual\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "soldiers?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Our usual jobs aren't in the public eye.\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Shady stuff. That's what I thought, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "You need not discredit yourself.\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "I am asking you to do this because I have\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "faith in your skills.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Believe me, I'll take all the credit I can.\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "I fully understand that people like us are\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "necessary.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "But I'm not so sure how that's going to come off\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "to the ambassadors.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "If Yamato sends them a bunch of ragtag misfits\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "instead of soldiers, it doesn't give the best\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "impression.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "I'm just saying, it might not be in Yamato's\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "best interests to send us if it might offend\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "them.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Haha... A keen eye, as ever. You truly are\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "full of surprises.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Very well. Then allow me to speak with complete\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "honesty.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "With that, Oshtor suddenly rises...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "And strides into the backroom, abruptly leaving\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "me behind.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Hey! Sorry for the wait.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Ukon scratches his head as he ambles back,\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "and flumps back down onto his seat.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Whew. Feels a lot more natural to talk to you\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "when I'm back to this look.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I see. Well, honestly, I don't really care\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "which one I'm talking to.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Man, this guy's as complicated as ever...\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Well, I guess I'm kind of used to it by now.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "...Well, where was I?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Of course, we'll have our soldiers guarding them\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "as well. Your group will be more like a support\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "team.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Basically, you'll be guides for the ambassadors,\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "handle their everyday needs... That kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "thing.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Yeah, all right. That sounds more like our\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "style.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "But, of course... This is all just a front.\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "There's actually something else I want you\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "to do, kid.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "I figured you were going somewhere with this...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "So, what exactly do you need me to do?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Put plainly... I want you to observe them.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Observe?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Yep. Yamato's only had a bit of trade contact\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "with this island nation. Nothing big or\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "official.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Of course, we've got all their basic info.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "The state of their country, their government,\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "their military might...\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "The usual stuff.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "But it's all just words on a page. Can't jump\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "to any conclusions about them based on that\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "alone.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "...Guess you have a point.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "I want you to trust your own eyes, your own\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "ears, your own senses... Learn all you can\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "about them.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "We need to learn whether or not this country\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "of theirs can be a good ally for Yamato...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "...And that's pretty much it.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "*Sigh*... I should have known my dear brother\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "would devise something like this.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "So these ambassadors are arriving in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "imperial capital soon.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Hmmm. I wonder what kind of people they are?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "But it will be a little while until we are\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "officially appointed as their bodyguards,\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "correct?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Yeah. In the meantime, let's see what these\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "foreign ambassadors look like.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Hm... I see. I was wondering why you gathered\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "us here on the main street. So that was your\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "plan...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I look over to see Kuon holding a steaming cup.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "What're you drinking there, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Huh? Oh, it was a little chilly today, so I\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "bought some warm tea from the vendor over\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "there.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Huh. This market sells practically anything you\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "could think of, doesn't it?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "So, what country exactly are these ambassadors\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "representing?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Oh, it was an island country to the west of\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "The name was something like...\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "To... Tuss...?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Oh, right. It was Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Pffffft!!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Kuon immediately spits the tea she's drinking...\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "straight into the nearby Atuy's face.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Ack! Hot!!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "S-Sorry, Atuy!!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "You caught me completely off my guard there...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I'm so sorry... Let me wipe that off for you.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Um... Miss Kuon, do you know something about\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "this Tuskur country?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "What kind of nation is it?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Huh? Wh-Whatever are you talking about?\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I have no idea, I think--not the slightest!",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "She's an open book. She must know a lot about\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "this country...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "B-But I suppose I... I may have heard it\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "mentioned before, I think!",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "I-I see... So Tuskur has...\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Hmmm...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "She mutters to herself as she rubs furiously\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "at Atuy's face with a cloth.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "*Rub* *rub* *rub* *rub*",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Owie... Kuon!? That huuurts!",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "You heard of them before, Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "I have not heard much about them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "All I know is that they are a small island\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "nation to the west.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "That must have been quite the journey for them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "To have crossed the sea to come all the way\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "here...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Yeah, right? And I hear one of the officials\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "coming here is a kamunagi or something.\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Someone important.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "A kamunagi...!?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "*Grind* *grind* *grind* *grind*",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Kuon's grip tightens on the cloth in her hand.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Owowowowowow! Kuon, you're hurting me!\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "You're going to grate my skin off at this\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "rate!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Oh! S-S-S-Sorry! I wasn't paying attention!!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "This visiting kamunagi... It must be difficult\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "for her, being in a completely different land.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Indeed. I would like to be of service to her,\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "regardless of her station.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Agreed.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "I'm sure that concern would only go to waste.\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "They're not the type to be daunted by such\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "things.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Huh? How would you know that?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "W-Well, that's...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "I-In any case! I think we should reject this\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "job.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "I don't think we need to be the ones to handle\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "such an assignment.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "If these people are strange enough to cross\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "an entire ocean to come here, we should let\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "them be.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "I mean, they might not even like the fact that\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "they're getting bodyguards, you know?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "...You're acting rather cold today, Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "You are not acting like your usual self,\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "E-Er...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Eeep!?",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Aha. It would seem the dignitaries in question\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "have arrived.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "We look back to see a number of carriages\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "heading our way from off in the distance.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "We can hear the cheering of the crowd as the\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "carriages pass.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Wha--!? What are those steeds?\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "There's not a single hair on them!",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "You are right...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "The woptors pulling the carriages look pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "strange.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "They make an odd sight compared to the woptors\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "from Yamato. Instead of a light fur, their skin\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "is scaly.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Well, Tuskur's climate is much warmer...",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Oh... So that's what it is.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Wait, how do you even know that, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "O-Oh, you know... I just remember reading it\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "somewhere.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "I must say, this is quite the spectacle...",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "It's... so beautiful...",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "The carriages pulled by these furless woptors\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "also have very strange decorations over them.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "It's not flashy, but it has a delicate yet\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "elaborate pattern... just enough not to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "gaudy.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Even someone without an eye for this stuff\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "can tell their culture has a different style\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "from Yamato's.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Oh, look!",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "The window on the carriage slides open to reveal\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "a woman inside.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Immediately, we hear gasps from the crowd.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "She's... extremely beautiful.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Her glossy pale cyan hair is neatly cut to\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "around her shoulders, and her face has a\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "gentle smile.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "What draws the most of our attention, however,\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "are the large black wings on her back.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "I've seen all kinds since we came to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "imperial capital, but never anyone with wings.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Could that person be the kamunagi?",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "I'd say that's a safe bet.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Uruuru and Saraana suddenly glide in front of\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "me, glaring at her as if to scare her away.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Worrying that she might be offended, I send\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "them back, and take a good look at the foreign\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "kamunagi.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "She looks very gentle, and so elegant...\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Pretty much the complete opposite of Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "...I suddenly realize that I've lost track of\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "I glance around, and see her trying to sidle\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "inconspicuously into an alleyway.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "What do you think you're doing?",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "I-I'm not doing anything.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Quit skulking around. Why don't you take a good\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "look at the people we're supposed to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "guarding?",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "I-I'm not hiding! And besides, they really have\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "no need for bodyguards anyway.",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Yeah, like that excuse is gonna fly. C'mon...",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "I struggle to pull Kuon out of the alleyway\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "as she tries desperately to hide herself...\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "for some reason.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "As the kamunagi looks around her new\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "surroundings eagerly, we happen to lock eyes.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "...*Grin*",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "*Wave*",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "I'm not sure why, but the kamunagi suddenly\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "smiles and begins to wave.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Huh? What? Is she waving at me?",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "I don't really get it, but I figure I might\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "as well wave back.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "The kamunagi smiles back at me, apparently\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "satisfied.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "The carriage eventually passes us, and disappears\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "into the crowd of people.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Wooooow... She was sooo pretty.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Yes... I don't think I've ever seen someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "so beautiful before...",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Atuy and Rulutieh are still giddy with\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "excitement after seeing the woman.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Was she... waving at me?",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "But if she was, then... why?",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "As I bemusedly watch the procession move on,\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "another shocking sight fills my view.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Rrwr?",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "Bwah!?",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "A giant white beast trudges forth.\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "It's huge--easily bigger than a normal person.",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "Wh-What the hell!?",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "The previously boisterous crowd suddenly goes\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "quiet.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "The beast seems completely unbothered as it\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "continues along the main street.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "The crowd holds its breath as they watch it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "but they don't seem afraid. More like...\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "in awe?",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "Wh-What in the world is THAT beast!?",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Please stay your hand, dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Nosuri reaches for her bow instinctively,\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "but Ougi calmly stops her.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "Look.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "Ougi points his finger in its direction.",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Around the giant four-legged beast appear to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "its guards, following along as they keep a\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "lookout.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "The fact that they're more wary of their\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "surroundings than the beast itself shows how\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "much they trust it.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "That means... that thing is from Tuskur as\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "well...?",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "They even sent Mukkuru...?",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "You say something, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Huh!? Uh, no. I didn't say anything!",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "As I peer at Kuon, I realize that everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "is suddenly a little darker. I look back to\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "find--",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "...Wh--Holy--",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "The beast is right next to us, looming menacingly\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "over me.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "It's stopped right in front of us.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "Wh-Why is it looking at us?",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "N-N-N-Nekone! Please, get behind me!",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "I wouldn't make a nice meal, you know?\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "I recommend something with a little more fat.",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "Wh--!? Hey, s-stop pushing me!\\n",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "And I am definitely NOT fat!",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "Suddenly, the back of the beast seems to\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "bulge up.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "Over the frizzy fur, a girl pokes her face out.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "Even my fear disappears from the surprise.",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "She's just as beautiful as the woman with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "wings.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "But she feels a little more... approachable.\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "A different kind of charm--more mysterious.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "Perched on her shoulder is a small furry white\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "creature.",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "*Stare*",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "Wait, why is she staring at me?",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "H-Hi there.",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "I give in and give her a friendly smile, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "the beast and the girl continue to stare at me.",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "*Stare*",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "This is a little weird...",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "I suddenly realize I'm still holding onto\\n",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Kuon's hand.",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "I look around to see Kuon shrinking back,\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "a guilty expression on her face for some\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "reason.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "...What the hell is going on?",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "...*Smile*",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "Did she just... smile at me?",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "Just as I think that, the giant beast suddenly\\n",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "turns its huge head around.",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "Before I can even figure out the reason behind\\n",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "her smile, the massive feline is already\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "prowling away, moving down the street.",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "And eventually its enormous figure disappears\\n",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "from our line of sight.",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "The bubble of silence pops, and the crowd\\n",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "immediately begins murmuring again.",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "Crowd",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "What was that!? What WAS that!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "That thing was huge!!",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "Crowd",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "Do those things just wander around freely in\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "the lands across the sea!?",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "The crowd's gone from being mesmerized by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "winged woman's beauty to this sudden uproar.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "*Sigh*",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "Kuon seems to deflate with a sigh, and she\\n",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "slowly sags to the ground.",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "...Tuskur, huh. Looks like they're kind of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "big deal.",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "And we're supposed to be the ones guarding\\n",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "THEM...?",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "I can't even imagine what we'll have to deal\\n",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "with...",
+   "pt": ""
+  }
+ ]
+}

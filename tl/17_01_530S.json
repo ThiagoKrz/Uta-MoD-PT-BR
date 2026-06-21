@@ -1,0 +1,495 @@
+{
+ "file": "17_01_530S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Hey, Haku. Wanna go on a shopping trip with me?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "The door suddenly opens, admitting Kuon into\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "my room, where I've been relaxing with some\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "tea.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "I don't mind, but what are you planning on\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "buying?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "I was going to see if the produce market has\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "the fresh fruit I need to make bath oils.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Bath oils?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "You haven't heard of it? You put it in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "water, and it gives off a fragrance and soothes\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "your skin.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "One of the inn workers told me I could use\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "some in the baths, so I thought I'd make my\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "own.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Oh, she must be talking about a bath additive.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Hm? Additives, though...? Is it really OK to\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "put those in a communal bath?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "The face of the inn's proprietress flashes\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "through my mind.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "...She's sure it won't be a big deal... right?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "I need a lot of fruit to make a full batch,\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "though, which is where you come in.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Oh. You just want me to be a pack mule, in\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "other words.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Do you mind?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Eh. I'm not busy, so not really.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "All right! Then let's go.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Kuon smiles and grabs ahold of my hand.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Whoa, easy. Don't pull me so roughly.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "And as usual, \"bath\" is the magic word to\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "unlock Kuon's enthusiasm...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "I haven't been to the market here before.\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "It's full of all kinds of fresh produce,\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "fruit and otherwise.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Fragrances both sweet and sour attack my nose\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "from every single booth.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Just looking at the colorful array of fruit\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "laid out for sale is enough to excite and\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "tantalize...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "To be expected of the center of the empire,\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I guess. There's stuff here I haven't even\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "heard of.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "With a pensive look on her face, Kuon inspects\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "a colorful, prickly-looking fruit...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Even something like this, huh? So much I've\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "never seen before...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "That's a weird one. You're gonna make bath oil\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "out of that?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Ahahaha, not this one, but the variety is...\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "intimidating.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "I know! Excuse me, could I get some of these\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "cut up for samples?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "The shop owner complies with her request, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Kuon takes in the fragrance of each new\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "slice...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "This one's pretty sweet. I think Nekone would\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "appreciate it.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Hmhm. It is the kind of thing Nekone would\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "like, isn't it?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "This one... Eh, a bit grassy. Not exactly ideal\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "for a scent you want to put in your bath...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "I pluck what seems to be a citrus fruit from\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "the display and inhale deeply.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "So you like those types of fruit, huh.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Eh, it's not that I have a preference, they\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "just... seem like the kind you'd put in your\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "bath?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "I can see it easily, if I close my eyes.\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Citrus fruits floating in a bathtub.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Hmhm, I see... And I agree.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "I'll take these red ones, those little orange\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "ones, and... that long one, there.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "That one too? It's got a pretty weird smell,\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "though.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Well, we don't want the sweetness to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "overpowering. The whole thing wouldn't come\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "together, otherwise.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Is that how it works...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Yes, that's how it works.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Kuon happily plucks another fruit from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "stand.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "She really does love her baths, doesn't she...?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "I think we might've bought a little too much,\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "though.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "They're all useful, so it should be fine\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "either way.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Many pieces of fruit bob and float in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "bathwater that evening, and they suffuse it\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "with their scents.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "We bought quite a bit to make the oils, so this\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "will do until Kuon finishes refining it...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "It seems to be a hit with the rest of the inn,\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "for more than one guest has emerged smelling\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "of fruit.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I suppose I should go take one, too...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Yeah. I think I'll go take a nice, long bath\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "and munch on a piece of fruit.",
+   "pt": ""
+  }
+ ]
+}

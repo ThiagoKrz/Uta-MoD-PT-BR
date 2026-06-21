@@ -1,0 +1,1215 @@
+{
+ "file": "15_06_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Ah, good, everyone's here.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Ukon plonks himself down in the middle of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "hall, and everyone gathers to sit around him.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "What brings you here on such short notice,\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "dear brother?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Well, I think I'm gonna have work for you guys\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "soon. As undercover agents.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Undercover... agents.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "No one is quite sure how to react.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Ukon--Oshtor--can't really move in public\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "because of his position as Imperial Guard of\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "the Right...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "...So it falls to us to work in his stead.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "The only question is, what is he going to make\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "us do...?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Hey, relax a little. It's your first job, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "I've picked out a few nice and easy contracts.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Ukon produces a worn, dog-eared notebook,\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "leafing through the pages carefully.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "I'll read these off in order, and you guys\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "tell me what sounds good. Starting with...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "First up, cleaning up the restroom area in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "plaza.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Second one's transporting the, ah, by-products\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "of that process...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Third, stirring the contents of the cesspool\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "so it doesn't stagnate...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "And then the fourth job is taking THAT stuff\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "and--",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Wait. Wait a second.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "You can talk around it all you like, but, uh.\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "There seems to be a... common theme to these\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "jobs.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Ah, not much I can do about that.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "What... else do you have?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Well, uh. There's one concerning a peruko named\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Hanako suffering from constipation, wh--",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Like I said, why are they all like that?\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "You've gotta have SOMEthing different.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "B-Brother...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "It may not seem it, but these are the easiest\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "jobs I have for you.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Ukon. Stop fooling around and give us our\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "choices.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "I'm not fooling around.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Yeah, you'll have to endure some...\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "unpleasantness. But these are safe, profitable\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "gigs apart from that.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "All right, all right, don't give me that\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "murder-stare. Good grief. How about... this one?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Ukon flips to another page, then hands the\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "notebook to Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "A kyorori hunt?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Yep. Job entails going out into the mountains\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "and capturing a wild animal called a kyorori.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Huh. That sounds good, don't you think?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "And what exactly is this... kyorori?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "They're birds that inhabit the frontier.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Big suckers. Five times a person's height,\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "feathers tough as stone, armor-shredding beak\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "and talons...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Ferociously carnivorous, 'course.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Oh, and there's matarii fishing.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "...And how many times larger than a person is\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "this matarii, pray tell?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Oh, not all that, y'know? Like... about yea\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "big.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Ukon holds up his hands, perhaps shoulder-width\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "apart.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Then is it very ferocious, or...?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Nope. Regular old fish.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "It's pretty good grilled. Nice and tender.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Um, ah--about matarii, though...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "You know something about them, Kiwru?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "It's a... fairly famous delicacy, traded at\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "high prices. U-Usually you serve it at\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "celebrations...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Regular fish that fetch a high price, huh?\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Sounds like a good deal to me.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Eh? But aren't those...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Ukon watches in silence as we discuss, a smirk\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "on his face.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Yes, i-if I recall, they only inhabit the\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "frozen seas north of here.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "A-And what's more, the waves are routinely\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "rough, and the reefs... Even seasoned sailors\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "often die in those waters.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Nope. Rejecting that one.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Come on, I went through all the trouble of\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "finding deals that work out for you. Don't be\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "a buzzkill.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "\"Work out for us?\" That one is straight-up\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "life-threatening.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Cripes. Picky, picky. Here--there's another\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "contract for capturing a furomun.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Dear brother, isn't that...?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "They're extremely venomous. In concentrate,\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "one animal's worth of venom is enough to kill\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "hundreds.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Extreme care is required to handle it, but if\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "prepared properly, its liver can treat heart\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "diseases.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Color me impressed, missy. Its venom can be\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "airborne, too--breathe any of it in, and it\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "can knock you out cold.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "...I thought so.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "So you don't have anything, like... safer?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Hey, listen. Safe, sweet deals that turn a\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "good profit are hard to come by.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "And sanitation is important work.\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "It prevents the spread of disease.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "It's a dirty job, but someone's gotta do it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "You understand, don't you, kid?",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "He's got us there.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "It's a stroke of luck this is even available!\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "It may be a shitty job, but I trust you'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "toil-it through.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "...Ukon?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "All right, all right. Relax. Let's move onto\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "our main subject for now.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Ukon flashes his typical, fearless smile,\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "posture relaxing slightly.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Main subject?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Yeah. You remember the bandits we captured\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "before?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Bandits... You mean the ones that attacked us\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "on the way to the capital?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Is something up with them?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "You could say that. Seems they escaped custody\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "after their court sentencing.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "From what I've heard, they still had comrades\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "on the outside who hit their escort during\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "transit.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "So... th-those men...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "It can only be called carelessness.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "A bit of luck, though. Eyewitness reports\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "place them here in the capital, hiding out in\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "the city.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "And you want us to find and apprehend them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Am I right?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Is that so...? I see. Is this my first test?",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "If that's the case, I'll be sure to exceed your\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "expectations!",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Well, hold on. I do want you to find them,\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "but when you do, don't try to capture them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Just call me.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "I don't want you trying to take them on your\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "own.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "In other words... Your honor takes a hit if you\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "don't bring them back yourself. Your men, your\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "problem.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Cripes, at least let me get a word in edgewise,\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "here. I shouldn't have to tell you this, but...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "They probably remember your faces. If you engage\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "them directly, chances are, they'll want blood.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Truth is, we don't have much more than\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "eyewitness accounts. No hard clues as to where\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "they're hiding.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "And they don't want to be found. Searching\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "randomly won't do us any good, but we can't\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "just do nothing.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "With all that in mind, I'd like to ask you guys\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "to patrol the capital for me, and to just...\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "stay alert.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "If that's all, I don't think we have any reason\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "to turn you down.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Next to the, uh... dirtier requests, this\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "sounds pretty manageable.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "And all we have to do if we find anything is\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "contact Ukon. No problem.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "All right. We're in.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "So, we took the request for the time being,\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "but...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Um... What exactly do we... do now?",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Searching for these bandits at random isn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "going to be any kind of efficient.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "In this situation, it may be best to put\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "ourselves in their shoes and act based on that.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Thinking of things from their perspective,\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "huh...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "To be honest, I can't say I have any clue WHAT\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "they're thinking.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Logically, one would seek out a hiding place\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "to lie low and wait out the storm, but...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "If it were me, I'd probably go out and find a\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "way to live it up. Celebrate my newfound\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "freedom.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Of course your mind would go there. Please,\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "try to treat this at least somewhat seriously.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "I'm just saying. Knowing me, that's what I'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "do.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "What manner of imbecile would risk attracting\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "such attention while the law seeks his head?",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Eep!",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Whup! Sorry, miss. Wasn't payin' attention.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "N-No, that's all right... I-I'm sorry...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Don't worry 'bout it. See ya later, cutie.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Henchman",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Ah! Hey, boss, come check out this bath!\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Thing's freakin' HUGE.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Not bad, not bad! Ain't nothin' like a nice\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "drink in a hot bath!",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Henchman",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "It's been too long since we been on the outside!\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "We gotta live it large. Large, damn it!",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Damn straight! Nothing better'n...\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Ah... Uhm...",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Wh--Y-Y-You guys!?",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "A-Ah...",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "YOU guys!?",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "You--You're those--From that one time we--?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "N-No... No, no, no, not that damn bird!\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "The nugwisomkami...!",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Stay AWAAAAY!!",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Th-They're making a break for it!\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Haku, what do we do!?",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Nngh. We have no choice! After them!",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Here, of all places--this was supposed to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "an easy job!",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "They're supposed to be in hiding. Why the hell\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "are they nonchalantly walking around like this!?",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "So. Haku's thought process was identical to\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "theirs, after all.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Get off my case! We have more important things\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "to be worrying about right now.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "If they slip through our fingers now, we might\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "never find them again! We can't miss this\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "chance! ",
+   "pt": ""
+  }
+ ]
+}

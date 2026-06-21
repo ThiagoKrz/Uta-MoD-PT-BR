@@ -1,0 +1,860 @@
+{
+ "file": "13_03_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Hmm, hm hm...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Kuon boils the water I'd fetched for her in a\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "large, metallic tub, humming to herself.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "I lost count of how many trips it took to get\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "enough water to fill that thing up...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "What is she boiling all this water for, anyway?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "It's not like she's cooking a hotpot or something.\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "We just ate, and there's way too much for that.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Not that I doubt she'd be able to eat that much.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Hmm, hm hm... The water's juuuust about right.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "She tests the water with her hand, then--apparently\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "satisfied--pours it into a different tub.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "The remaining water goes back on top of the fire,\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "and she adds more from the buckets I'd fetched.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "She's going through water like it's going out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "style, here.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "I'm probably going to feel stupid for asking, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "what are you doing?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Preparing a bath, obviously.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Yeah, I had a feeling. I didn't think she'd go\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "through all this trouble, though.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "You're going out of your way to boil all that\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "water in the middle of a campground...?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Sure. A bath feels great after proper hard work.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "\"Proper hard work.\" But I'm the one who went\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "through all the trouble...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Step back a bit, would you, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "My griping falls on deaf ears as Kuon drapes a\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "large sheet over a string to make a partition.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "♪~",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "The telltale rustling of clothes is perfectly\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "audible through the partition.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "She's as brazen as always...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "But to think she'd go to such lengths just for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "bath. She must REALLY enjoy them.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "*Splish*...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Ahh... This is just what I needed.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "She must have lowered herself into the water, for\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "a soft exclamation of comfort wafts over the\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "barrier.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "You like baths that much, huh?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Mhm. Very much.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Washing away a hard day's sweat with a hot bath\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "is the best feeling there is.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Honestly, if I had my way I'd take two a day, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "I suppose beggars can't be choosers.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "...What, is she waiting for some kind of quip for\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "that? A retort?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Do you do this all the time when you're out\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "traveling like this?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Mm. I know it's a bit extravagant, but as long as\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "I prepare it myself, it's not like I'm bothering\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "anyone.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "I'm the one who did all the heavy lifting,\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "though...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "So, thanks. I'm grateful for you helping me out.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Nngh. Sharp as always.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I lean back and lounge against our piled\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "belongings, exhausted.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "*Sssslip--*",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Then, shifting in a chain reaction, the part of\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "the string held up by our bags shifts--",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "*Flutter*...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Guh--",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Hmm~",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "W-Wait, why did--",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Over the fallen partition, I see Kuon has covered\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "her eyes with a washcloth, oblivious.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "She keeps humming to herself, kicking her legs in\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "the water.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "...I admit it's a pleasant sight, but I can't ogle\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "her like this.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Kuon's tail gracefully flicking back and forth is\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "almost hypnotizing.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "N-Not good. Not good at all.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "No, no, calm down. It was an accident, and knowing\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Kuon, she'll just smile and forgive me.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "She'll... smile...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "...She might smile, but her eyes won't be smiling.\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "And that dangerous tail will be swinging.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "B-But if I put the partition back the way it was\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "before it's too late--",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Taking extreme care not to make any noise or draw\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "attention, I try to pull the sheet back up...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Hm, hm...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Good... Slide that back into place like that, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "all I have to do is tie off the edges and--",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "*Slip*...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "My hand slips right as I finish, and instead of\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "tightening the knot properly, it all comes undone.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "No, what are you doing!? Stop! Just stop! You're\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "making it worse!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Ah, right.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Kuon pulls the washcloth off of her eyes as though\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "suddenly remembering something.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Ack--",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "But without turning around, she reaches for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "small bottle and dumps its contents into the\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "water.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Ah, that smells nice...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Then--still oblivious--she re-soaks the washcloth\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "and replaces it over her eyes once more.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Th-That was close. If she'd turned her head even\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "a few degrees, it would've been the end.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Hm, hm~",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Kuon happily swings her legs and hums a tune, a\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "stark contrast with what I'm feeling right now.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Haku, you've gone all quiet. Is something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "No, I just dunno what to say. No one else is here,\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "so it's gonna be quiet if I'm not talking to you.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "I suppose. You just got awfully quiet in a hurry,\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "and I was worried something was wrong.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Hmhm. You weren't thinking about peeking, were\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "you, naughty boy?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Geh--",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "D-D-Don't be ridiculous. Who'd ever do such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "thing?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Ahahaha, calm down. I'm just kidding. I know you\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "wouldn't.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "W-Well, as long as we're clear on that.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Nngh, this isn't weighing well on my conscience--\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "But I'm NOT peeking! Absolutely not! Not my fault!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "...Looks like I've got nothing left but my\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "contingency plan.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "I stealthily tiptoe to the tent's flap.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Yep. No choice but to bail!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Even if she realizes what happened here, she'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "probably let it drop by tomorrow. Probably...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "...Maybe Ukon will let me sleep in his tent\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "instead of Kuon's.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I creep ever closer toward the exit, and spare a\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "glance over my shoulder toward Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Her skin is flawless, free of any scars or\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "blemishes, her figure is tight and fit, her face\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "pleasant...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "\"Exquisite\" is a good word for her kind of beauty.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "...Now, personally, I prefer women with a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "more, uh... endowment than she has.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "With everything else Kuon has going for her, it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "actually almost... disappointing?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Kuon raises her head from the water, and the\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "washcloth slides off her eyes with an ominous\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "plop.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "She smiles.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "And just as I thought, those eyes...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "The smile doesn't quite... extend to her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Her tail uncurls sinuously--",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "No, wait--Wait, it wasn't on purpose! The cloth\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "came apart on its own!",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Never mind that. I'd like you to tell me what it\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "was, exactly, you found \"disappointing?\"",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Wh-What are you talking about? I didn't say\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "anything like that--",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "I only thought it was a bit of a disappointment\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "that she isn't a little bigger through the ch--\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "...Oh.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "You sighed all disappointedly. What was that\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "about?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "I sighed...?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Kuon's prehensile tail curls around the handle of\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "a bubbling, boiling pot and lifts.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "N-No--Wait, I promise, this is all a\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "misunderstanding!",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "You've got it all wrong, liste--",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "AIIEEEEE!!",
+   "pt": ""
+  }
+ ]
+}

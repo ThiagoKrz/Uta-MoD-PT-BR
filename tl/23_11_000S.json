@@ -1,0 +1,1935 @@
+{
+ "file": "23_11_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Eep...!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Amazing...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Hee hee. Makes my ears tickle, all this noise.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "I wasn't expecting the hero's welcome...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "I'm not very good with these situations.\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "It's a little embarrassing...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Their supply lines and communications were\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "totally cut off. They were desperate for this.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Guess that makes us big damn heroes.\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Not really my thing, to be honest.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Still, a welcome like this makes that grueling\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "trip over the ocean all worth it.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Haku. I'll accompany Miss Nekone and see to\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "necessary protocols.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Kiwru, let's go get all this stuff unpacked\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "from the carts.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Oh, right!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Guess I'll stay here and keep an eye on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "supplies then.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I can't feel the usual vigor from the Yamatan\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "soldiers. Morale must be rock-bottom, going by\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "the mood.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Lord Haku.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "I look up toward the source of the voice calling\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "my name.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Ah, Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "On behalf of everyone here, I'd like to extend\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "formal thanks to you. You arrived just in time.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Don't worry about it. I'm just here in Tuskur to\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "try its cuisine. The delivery is a side gig.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Hmhm... It's reassuring to hear your nonchalance\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "again, Lord Haku.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Hm. I didn't notice it before, but Munechika...\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "seems pretty worn down, even if she is smiling.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "I doubt she'll say as much openly, but the\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "battles up until now must have been\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "hard-fought.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "You've nothing to worry yourself over. Thanks\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "to these provisions, the tide will turn in our\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "favor.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "...I guess I was letting my expressions betray\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "my thoughts.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Oh, right. This is for you. Probably should\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "have led with it, but it's a letter from\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "I see. It seems my debts to Lord Oshtor continue\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "to accumulate...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "I doubt he sees it like that.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "You're likely right, but even so, I won't soon\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "forget all the help he's given me.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "That goes for you as well, Lord Haku.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Such a sense of obligation... But I guess that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "just how Munechika is.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Now, this letter transfers you to my command\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "as long as you're here. Is that correct?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Hm? Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Then I bid you follow me. I wish for you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "accompany me somewhere.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Munechika leads me to a tent much larger than\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "any of the others in the vicinity.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Along the way, she explains the current state\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "of the war.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "You've doubtlessly noticed that conditions\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "are not favorable for us.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "We've established a foothold in the area, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "thus far, we've been unable to progress any\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "further.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "We've yet to meet them in a full-on battle,\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "but skirmishes arise at all times of the day\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "or night.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "They appear as if from nowhere, raise a\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "commotion, then vanish beyond the treeline.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Any hunting parties we send out are unable to\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "track them down.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Many a squad has chased them too far out,\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "only to fall into a trap.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "And so our numbers continue to slowly diminish,\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "while Tuskur's assaults persist relentlessly.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Fatigue is the single largest threat to our\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "campaign, now. The troops are wearing\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "themselves out.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Guess the home-turf advantage is a bigger factor\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "than I thought.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "It's likely their knowledge of local, smaller\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "paths is enabling their guerilla tactics, yes.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Doubtlessly, they use those paths to stage\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "strikes on our supply lines, as well. We're\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "cut off.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "I see. So it's possible they meant for you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "camp here all along? The area they know best?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Quite. The Tuskur general is well-versed in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "arts of war.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "I've heard tell that Tuskur fought a large-scale\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "civil war some years ago... Perhaps that's why.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I remember my brother saying something to that\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "effect...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "How he tried to negotiate a way to study this\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "land with the kamunagi, and how they denied him.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Maybe they've been anticipating Yamato resorting\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "to force all this time. They've been ready for\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "us.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Lord Haku.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Munechika's beckoning pulls me out of my\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "thoughts as we arrive in front of the tent.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "This is our forward command center. Please,\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "come in.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "You are LATE, Munechika!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Apologies. I was seeing to the resupply and\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "reinforcement effort.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Oh? Then you must be part of the reinforcements.\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Your name was... Haku? Forgive me, it's been\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "a while.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Yes. Lord Haku will be under my command for the\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "duration, so it is my wish that he joins our\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "meeting.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "...I have no qualms. He may do as he likes.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Pffeh.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Raiko looks me over, and the corners of his\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "mouth turn up in a small grin.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Dekopompo, on the other hand, shoots me a\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "dubious glance as I follow Munechika to her\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "place.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "I THOUGHT you looked familiar. Oshtor's lackey,\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "hm? You certainly ran your mouth at the war\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "council.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "In my magnanimousness, I will forgive your\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "impertinence ONCE. I expect you to hold your\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "tongue.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Man, he REALLY doesn't like me, does he?\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "I guess it's because I'm more a mercenary than\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "a soldier...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Let's begin, if that's everything. Time is a\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "valuable resource. We oughtn't waste what we\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "have.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Indeed.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Dekopompo and the others seat themselves,\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "followed by Munechika. When I try to sit,\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "however--",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Eh? O, joyous day! Master Haku! Look upon me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Master Haku, and see a visage wracked with\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "rejoicing!",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "I'd recognize that voice anywhere.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Maro? How've you been?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Ho ho! Behold me, as fighting-fit as thou dost\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "remember! Maroro remaineth a PARAGON of health.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "O, but how our reunion gladdens me! Forsooth,\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "thy presence is worth a hundred men and more--",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Dekopompo levels a glare at him, and Maroro\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "freezes, sinking silently back into his chair.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Oh, right. I totally forgot he was working as\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Dekopompo's tactician.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Seems like he's having a rough go of it, as\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "usual. Not sure if I can say anything to help\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "right now.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Bah, wasting our precious time...\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Bokoinante! Begin.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "As you say, sir.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "The man called Bokoinante spreads a large map\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "across the table, then points out a particular\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "location.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Scout reports indicate an enemy stronghold in\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "this mountainous region, here.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "We can reasonably assume the enemy troops\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "waylaying our forces are deploying from it.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "One side is a sheer cliff, and the approach\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "is... made troublesome by the extremely\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "difficult terrain.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "The assembled generals and their tacticians\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "lapse into silence at Bokoinante's grim\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "description.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "He used the word \"troublesome\" to glaze over\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "the challenge, but it seems all but\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "insurmountable.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Not to mention the enemy's prior knowledge of\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "the territory, the terrible terrain disadvantage...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "We can't rely on our numbers in such narrow\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "spaces, but deploying with fewer troops won't\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "help, either.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Which means the optimal strategy is probably--",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Bah! This backwater country has only been able\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "to resist us thus far through sheer dumb luck!",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "This feeble \"stronghold\" will fall in but moments\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "if we rally our full, combined strength, yes?",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Dekopompo suddenly bursts out in enthusiasm.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Look at our enemy! They avoid a head-on fight,\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "continuing to nip at our heels with these\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "skirmishes!",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "They fear our military might! They are weak,\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "pathetic in the extreme!",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "We should rally for a proper, frontal assault\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "on th--",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "No. As one who prides herself on defensive\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "tactics, I disagree.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "I propose we abandon this location and make a\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "tactical retreat.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Nyargh!?",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Dekopompo, shocked, ceases his flailing at\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Munechika's words. She continues, ignoring his\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "reaction.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Holding our current position will only see our\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "numbers continue to diminish. We cannot push\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "forward.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "I submit that our priority should be to retreat,\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "regroup, and reorganize our available troops.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Wha--Wh--Wh--!?",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Absolutely not!",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "We are here under DIRECT orders from the Mikado!\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Have you already forgotten!?",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "You expect us to stand before the enemy, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "turn tail and run!? To accept such naked SHAME?",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Tuskur is primarily composed of woods and\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "mountains, with little in the way of flatland.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "That is why they equip themselves lightly and\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "favor guerilla tactics over traditional\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "rakusharai style.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Our army is composed of rakusharai accustomed\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "to fighting on plains. We have no advantage\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Positioned as we are, we cannot fight at even\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "a fraction of our full potential.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Their fundamental tactics differ too much from\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "ours. I bid you remember how much we've\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "struggled.",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "They target our weaknesses. They understand we\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "cannot hold out forever. Our supplies are\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "limited.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Knowing that, would you still force a fight and\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "sacrifice the lives of our soldiers for pride?",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Are you saying we're STRUGGLING against such\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "a tiny country!?",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "We have come here to SUBJUGATE these degenerate\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "primitives, as is the Mikado's will.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "We can hardly afford to shame ourselves in\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "front of our enemy and flee!",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "I am not saying we should run outright.\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "I merely propose we find a more easily-supplied\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "location.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Th-That statement itself REEKS of cowardice!\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Where is your fighting spirit?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Or do you intend to controvert the Mikado's\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "will!?",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Munechika, who'd maintained a conversational\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "tone up to this point, abruptly stands up.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "I cannot abide such slander. You will retract\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "those words, sir.",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Nyoh? Have I hit a sore spot? To be sure,\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "I'm astounded so disloyal a woman was made\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "one of the Eight Pillar Generals!",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Dekopompo... Watch yourself.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Wh--!? The gall! You would address me by name\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "alone?",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "General you may be, but a baseborn RAT hardly\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "compares to one such as me! You've allowed\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "your ego to--",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Be silent.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Nyeh! You dare...?",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Munechika glares at Dekopompo, her eyes full of\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "cold fire, while he glares back in a furious\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "sweat.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "This isn't good. Munechika's hard to rile, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "I can tell invoking the Mikado filled her with\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "rage.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "The tension continues to escalate, right to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "edge of swords being drawn--but then a low voice\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "speaks.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Please, generals. We need you to compose\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "yourselves.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Y-You DARE give ME commands!? You are naught\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "but Raiko's flunky!",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "I apologize. I mean not to offend, Lord\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Dekopompo, but such words are unbefitting a\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "man of your station.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "I would very much like to see you return to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "kind, understanding Lord Dekopompo I know you\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "to be.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Your brave, courageous demeanor never fails to\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "enkindle a fire in my heart.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Dekopompo's mood softens as the words of empty\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "flattery fill his ears...",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Hnyeh? Well... Yes, I suppose my behavior has\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "been somewhat juvenile. Most uncharacteristic.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "That guy's pretty good.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "Raiko's attendant weaves words of flattery for\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Dekopompo all but effortlessly.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Thank you, milord. I knew your understanding\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "heart would forgive me for my impertinence.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "I always knew you were a man of noble mind and\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "soul alike.",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Ahem! Yes. Well. I am one of noble birth,\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "after all.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Dekopompo's foul mood immediately dissipates\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "with the praise. I doubt he even remembers why\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "he was upset.",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "...And then Raiko, silent until this point,\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "goes and ruins it all in one sentence.",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "I expect this swine to make a habit of\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "unpleasant displays, but you disappoint me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Nyeh--",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "My apologies if I caused you discomfort.\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "I forgot myself.",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "Munechika nods in apology.",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "Nyurgh...",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "She apologized and admitted wrong in Dekopompo's\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "stead, so all he can do is remain silent...",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "With his reproach of Munechika done, Raiko\\n",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "turns on Dekopompo.",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "Dekopompo... Mine is the duty of \"watching over\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "you. This is code for cleaning up after your\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "messes.",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "Nyargh!!",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "I do not wish to oppose your every action.\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "Such is a waste of time... for now.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "Should it come to that, I WILL invoke my\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "office as marshal and assume control of\\n",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "this campaign.",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "N-Nyeeargh!?",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "I will not brook whining, nor complaints.\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "Return to Yamato and tell them to our liege\\n",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "if you wish.",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "But truly, I doubt you are so dim-witted as\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "not to realize that your presence here is an\\n",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "act of mercy.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "Your folly in Uzurusha... You'd do well not to\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "forget it. Repeating that mistake will see you\\n",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "replaced.",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "B-Bah! My soldiers were unused to the Uzurushan\\n",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "terrain. There is no other explanation for my\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "defeat.",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "Oh? You make it sound as though victory this\\n",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "time is certain. I presume you have a plan\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "prepared.",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "O-Of course! A SPLENDID plan. You'd best brace\\n",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "yourself, for my plan is astoundingly elegant!",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "We gracefully maneuver around our enemies, use\\n",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "their weaknesses, and adapt until the fortress\\n",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "is ours!",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "A splendid plan indeed! Brilliant in its simplicity\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "and elegance. I, Bokoinante, stand in awe.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "...How in the world is that a \"plan?\" Even\\n",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "worse, he seems deadly serious about it.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "Munechika. You will lead the offensive.",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "...I am a mononofu. It is my sworn duty to\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "cross blades with our enemies.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "That being said... Mine are abilities best\\n",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "suited to defense. Don't you wish to reconsider?",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "That is precisely why. A defender of fortresses\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "should know how best to dismantle one's\\n",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "fortifications.",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "I will bring up the rear! Rest easy knowing\\n",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "I am protecting your supply lines.",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "Dekopompo's mouth curls into a smug,\\n",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "self-satisfied grin.",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "We must all play our roles in this war, after\\n",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "all. Will you accept yours?",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "Ah, erm--Prithee, hold a moment! Were we to give\\n",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "Lady Munechika's proposition its due, mayhaps...",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "Imbecile! You dare suggest we put any stock\\n",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "in this \"tactical retreat\" nonsense!?",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "Eep!?",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "We need no retreat! No trickery! All we need\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "to do is CRUSH these barbarians in a frontal\\n",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "assault!",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "Just so. If their army is truly as lightly-equipped\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "as you say, their defensive capability is\\n",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "paper-thin.",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "Urk...",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "So? Does that plan suit you?",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "Very well. If this course enthuses you so, do\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "as you will. Merely remember what I said.",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "Nyech. A-As long as I win in the end...\\n",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "I know, I know.",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "I can tell you disagree, Munechika, but you\\n",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "have your orders. Fulfill them.",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "...Understood.",
+   "pt": ""
+  }
+ ]
+}

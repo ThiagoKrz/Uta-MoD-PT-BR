@@ -1,0 +1,525 @@
+{
+ "file": "12_06_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Yaaaawn...\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Sleepy...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Hmhm. Big yawn, there.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Since our plans were to leave for the capital at\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "dawn, I woke up before the sun even rose...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Mmnhh... aahh...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "But man, I'm liable to fall asleep right here at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "table. I didn't rest at all after that commotion.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "We're gonna have to walk for a few days, Haku. You\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "should eat up, or you'll tire out on the road.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "*Nomf, hromf--*",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Kuon, of course, makes short work of the mountain of\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "food before her--no match for her appetite.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "...Even so, I just got up. I don't have much of an\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "appetite myself, yet.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Hey, you kids are up awfully early.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "As I reply to Kuon, the man who'd called himself\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Ukon approaches us.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Good morning. You're up early, too. Did something\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "happen?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Oh, it's nothing major. The village chieftain hired\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "us to hunt down that swarm of gigiri.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "If we leave 'em like they are, they'll just attack\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "folks again. The chief wants something done.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "He said he'll compensate us fairly for the work, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "I accepted, circumstances being what they are.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "The others oughta be waking up soon.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Hunt down... that?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Hey, can I ask you something?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "You said \"hunt down.\" You're really planning on\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "going up against a monster like that?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Huh? Well, yeah, that's the plan. Not sure what you\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "mean.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Isn't it dangerous, even for a company like yours?\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Facing off with a creature like that...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Not at all. I mean, sure, there's some danger since\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "they're venomous and there's a bunch of 'em, but...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "They're not a big threat once you isolate 'em, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "my men are all skilled fighters.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "It's trivial work, really. No sweat.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Wh--Did he just call that thing \"trivial\"? Just ONE,\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "let alone a whole horde, is--",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Uh... Haku? I don't know how to tell you this, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "any reasonably strong person can probably kill one.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "I mean... I'm sorry?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "T-Take down that monster? What sort of people ARE\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "you guys?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "The fact remains, their venom is a legitimate threat,\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "and the sudden nature of the job means we're\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "underprepared.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Ukon sits and leans forward on his elbow.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "With that said, I'm impressed by your apothecary\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "chops. What would you say to joining up with us?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Kuon's apothecary skills...?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I'll pay you triple what the grunts make. How about\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "it? Sound fair to you?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Kuon chews her bite of amamunii slowly, mulling over\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "the offer.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "If that's the case... Yes, let's cooperate.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "So you'll accept?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Even if Ukon's warriors are skilled, that doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "mean Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "...No, she'll be all right. I can't really imagine\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "her falling behind.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Her constitution isn't exactly something I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "imitate, though.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "H-Hold on, did you say \"us\"?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Is something wrong with that?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Don't you \"is something wrong\" me! Are you trying to\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "get me killed?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "I don't stand a chance against a monster like that!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "It'll be all right. Even you should be able to\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "manage if you get attacked.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "No. No way. Nope. Not happening.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "That's my condition for accepting. You have to bring\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Haku along.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Would you listen to me for just a second!?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "The kid too, huh? Are you sure? He doesn't seem too\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "wild about the idea.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "He can come, but just because you're with us doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "guarantee his safety, understand? He's gotta pull\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "his own weight.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Mhm. I don't mind that.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Mind it, would you? Because I DIE if you don't!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Haku, it's probably safe to say the amnesia means\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "you don't really know the dangers of the world.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "And it's also probably fair to say you haven't done\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "a whole lot of strenuous activity so far.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "If you go on like you have been, you really MIGHT\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "lose your life in a future dangerous situation.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "I'd rather you experience the strenuous stuff that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "manageable now, to prepare you.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "But if you absolutely won't go, I won't force you.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Urk...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Won't pressure me? It's not like I have a choice,\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "when she says it like that...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "So, what'll it be?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "All right, all right. I'll go with you.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Good! Then that's that.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Kuon seems strangely cheerful...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "She's enjoying this, isn't she?",
+   "pt": ""
+  }
+ ]
+}

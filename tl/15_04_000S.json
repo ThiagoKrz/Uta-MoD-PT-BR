@@ -1,0 +1,1205 @@
+{
+ "file": "15_04_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "I find myself wandering the market streets\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "aimlessly.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I'm supposed to be gathering potential\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "collaborators for that thing Ukon mentioned,\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "but...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Eh. No point in unnecessarily rushing the\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "process. I'll find good talent sooner or later.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "As I walk, I munch thoughtfully on the snack\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "I'd bought from a street vendor.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "*Hromf, nomf*...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Hm. Fermented and steamed amam dough, huh...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "It's fluffy, subtly sweet, just chewy enough...\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "I'm doing better at finding food than talent,\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Hullo, handsome.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "As I reach into the bag for my second hunk of\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "steamed dough, a voice whispers right by my ear.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Wh--?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "I whirl on the spot, and behind me I find a\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "young, gentle-looking woman staring me down.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Oh, dear. You looked handsome from behind, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "that face is a bit of a consolation prize,\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "isn't it...?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "...A-And she's the type to just make\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "observations like that out loud, apparently.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "I can FEEL her radiating disappointment just by\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "standing near her. Yikes.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Ah, well. Hey, love, could I ask you for some\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "directions while you're here?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "And then she just talks to me as if she'd said\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "nothing at all. Does she just have zero filter?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "I'm looking for an inn called the Hakurokaku?\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "It's listed in \"The Empire's Top 100 Inns.\"",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "The Hakurokaku Inn?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Asking about a \"Hakurokaku Inn\" in the capital...\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Well, she can only mean THAT one.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Yeah, you could say I know it.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Really? Hey, would you mind telling a girl how\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "to get there?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Yeah, you take this street and--",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "...You know what? I was about to head back,\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "anyway. I'll just show her the way.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Hmm. D'you live at the inn, then?\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "That means we'll be neighbors!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Neighbors?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "That's right! Starting today, I'm staying there.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Her gaze on me is... no, her gaze on what I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "eating is really distracting me, here.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Ngh. Hard to eat with you just staring at me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "lady.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "That looks good.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "...You want some?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Left with no real choice in the matter, I break\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "off a piece and offer it to her.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Really? You didn't have to, love.\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Thank you!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "No, you were pretty clearly asking me with\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "your eyes, there.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "You're a good person, love. I'm Atuy!\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "What's your name?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Name. Your name, love.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Oh, uh. Haku. My name's Haku.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Haku, eh? That's a nice name.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "R-Really?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Come to think of it, no one has complimented\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "my name before. Kuon, maybe, but she came up\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "with it...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "I guess it IS a nice name.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Even if it's not my \"real\" name, I find myself\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "blushing at the remark. I'm genuinely flattered.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "...Hey, why so quiet all of a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "...Bah. You really are disappointing, love.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Not only ignoring me, but calling me a\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "disappointment. What the hell?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "From behind, you're so attractive, I thought\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "I'd met my soulmate right here and now.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "But to think, when you turned around... I want\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "that spark of love at first sight back, please.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Spark, my ass. How about giving me my shattered\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "heart back? Buttering me up and then letting me\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "drop...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "What are you even trying to say? I can't tell\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "if you're insulting me or complimenting me.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Huh? I'm complimenting you.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "...Is that so.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Hey, hey, so what's the Hakurokaku Inn like?\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "This is my first time in the imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I don't really know what to tell you, honestly.\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "It's... got a huge bath, I guess?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "The lodgings are comfortable, the beds are\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "spacious, the food's pretty good... and yeah,\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "the bath.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "From what I was told, there isn't another\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "communal bath that big in the entire capital.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Wow. I'll look forward to that, then. Looks like\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "I made the right decision to leave home, eh,\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "love?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "...Leave home? You're not some kind of runaway,\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "are you?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Eh? No, I left home because Papa told me to.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "It's a big tradition, see--coming to the capital\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "for Her Highness' nativity festival, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "So here I am, stranger in a strange city, arrived\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "from distant lands just in time for the big day.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Is she like Rulutieh and Kiwru, then?\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "A noble family's child?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Come to think of it, she does have a sort of...\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "otherworldliness to her. A foreign kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "refinement.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "But I guess a proper noble lady would have an\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "attendant of some kind. Am I overthinking it?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Hey, so what about the procession?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I'm not trying to trick the truth out of her\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "or anything, but... It's worth it to ask\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "politely.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Hm? Ah, all that. It was all a bit boring and\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "sort of a nuisance, so I slipped away.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "I figured as much. Good thing I went with my\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "hunch.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Besides, this is my first time in the capital!\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "I want to live as I like.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Papa arranged a manor for me, but really,\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "I just want to keep to myself. No big fuss\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "or pomp, see.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Provided a manor? That's...\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "He went pretty far, huh.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "And she broke away without telling anyone and\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "wants to hide out at the inn. This smells like\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "trouble.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "...Eh. Not gonna let it ruin my day.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Atuy keeps stopping every five feet, new stalls\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "and displays catching her interest.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Accompanying her to inspect each soaks up way\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "too much time, but ultimately, we arrive at\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "the inn.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Oh, wow. It's lovely. I've never seen a place\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "that radiates such an exotic atmosphere...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Yes, I definitely made the right choice.\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "This'll be loads more fun than the manor\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Papa had ready.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Oh, welcome back, Haku.\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "How'd it go?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "As we approach the gate, Kuon meets us halfway,\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "ostensibly leaving for some errand or other.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Huh? O-Oh. Uh, nothing really notable to report,\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "I'm afraid...?",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "I see. Ah, I guess it can't be helped.\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "We shouldn't force it--we'll find someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "eventually.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Crap, I completely forgot about the talent\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "search...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Oh, what a beauty YOU are. Hey, love, is she an\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "acquaintance of yours?",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Acquaintance...\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Well, she lives here with me, so.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "Who's this, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Oh, another guest of the inn, starting today.\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "I was just showing her the way here.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Atuy! I'll be staying here for a while. Charmed.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I see... I'm Kuon. Pleased to make your\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "acquaintance.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "We've made this our temporary residence just\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "like you, so if you ever need anything, come\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "find us.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Eh hee hee. Hey, love?",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Are you, by any chance...? You know, you and\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Kuon. Are you two an item~?",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "...What.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "You're not?",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Nope. Not at all.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Really? You're telling me you two aren't MADLY\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "in love with each other?",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Not even a bit. If anything, she's like...\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "my benefactor.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Me, lovers with Kuon? The thought's never\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "even crossed my mind.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Ahaha. Sorry to burst your bubble, but Haku\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "and I aren't like that in the slightest.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Aw, so you really aren't...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Why is THAT disappointing?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Hm? Oh! See, if you were, I was gonna ask you\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "all sorts of questions for, um. Reference.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "If you were lovers, I figured you'd be doing this\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "and that, and I could pick up some tips, see.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "\"Th-This... and that?\"",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "I'm in the capital, after all! I'm not blowing\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "my chance to have a full-blown passionate love\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "affair.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Eh hee hee. It's a little embarrassing, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "You came to the heart of the empire for... love.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "You know! FALLING in love.",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "I-I see.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "At least she's open about what she wants...",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Love... Love, huh.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Well, then! I think I'm off for a nap. Papa sent\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "his four strongest to escort me home, so I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "winded.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Hee. I crushed them easily enough, of course,\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "but it's tiring work looking out for yourself!",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "...And she definitely just said something\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "unbelievable with utter nonchalance. Right,\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Oh, if you're tired, go try out the baths.\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "They're wonderful here.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "I'll do that! I've been looking forward to\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "using them.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "All right. Thanks for showing me the way here,\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "love.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "S-Sure...",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Atuy heads into the inn proper, giving a\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "parting wave over her shoulder.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Whew. I'm... oddly tired after all that.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "What an odd girl.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "No kidding.",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "...Not that you should be talking.\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "You're not far behind her.",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "From a distance, I watch the girl slip inside\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "the inn, leaving me with my thoughts.",
+   "pt": ""
+  }
+ ]
+}

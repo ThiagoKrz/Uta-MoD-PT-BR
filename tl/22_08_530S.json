@@ -1,0 +1,1360 @@
+{
+ "file": "22_08_530S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "*Grind*... *Grind*...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "A little past noon, the sound of herbs being\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "ground down fills Kuon's room.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Is this... enough?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "My pestle slows, and I peer into the contents\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "of the mortar.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "How are things coming along on your end, Haku?\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Is it ready yet?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Well, you think this'll do?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Mhm, that should work fine. And next we add a\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "pinch of pecalpe...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "She takes the mortar I pass over, and adds some\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "kind of powder I've never heard of to the mix.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "...Good. That should do it. Thanks for all your\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "help, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Whew, finally over... I'm exhausted. This really\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "does take a lot. My arms are sore--I can barely\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "move.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Nicely done, Haku. You were a big help today.\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "This takes so many ingredients, so I needed the\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "hand...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Well, I didn't mind helping... I just wasn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "expecting it to be this hard.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Haha, let me at least get you some tea as\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "thanks.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Thanks. Make it real strong, with plenty of\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "milk and sugar.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Fine, fine. Just wait here a moment.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "As Kuon gets up to leave, the door suddenly\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "opens and someone peeks in.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Hey, you in here, Kuon? You want to hang out\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "a bit?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Oh, hey, Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Oh, you're here too, love? What were you two\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "doing here together?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Been helping Kuon with this stuff since morning.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Help... Oh, dear. This looks like something\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "terribly bitter. What's it for?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "This one's a nourishing tonic. I thought I'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "have Haku drink it.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "...Hang on. You want ME to drink this medicine?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Did I not mention before? You've been\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "complaining so much recently about being so\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "tired all the time.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "First I've heard of it! You want me to drink\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "this when it's clearly going to be bitter as\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "hell...?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Don't worry. It might look bitter, but it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "actually sweet and quite easy to drink.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "S-Sweet...?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "She's lying. She's gotta be. The only word that\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "comes to my head when I look at this is\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "\"bitter\"...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "I eye the murky green paste in the bowl. Even\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "trying to imagine the taste just makes my face\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "contort.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Really? I wasn't expecting that. I thought all\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "medicine was supposed to be bitter.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Medicine doesn't have to taste bad to work.\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "And besides, sweet things are often good as\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "stimulants.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Some things even taste spicy, so as to elevate\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "the body's temperature.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Hmmm. Sounds like there's all kinds of medicine,\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "then?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Mhm. There are a multitude of effects depending\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "on the mixture, so it's a lot to remember.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "A multitude... Ooh, ooh, do you have anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "like a medicine for love?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Huh...? For love?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "At the bizarre question, Kuon just stares at\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Atuy for a couple seconds.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Yep! I was just wondering if you knew something\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "about it, since you're an apothecary and all.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "What, a medicine that literally makes someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "fall in love?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Something like that! I'm not so good on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "details, but I've been curious about it for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "long time.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "A long time...?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "I saw someone selling one, back in my country.\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "This really shady fellow was talking to a\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "woman.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "I eavesdropped a bit, and heard the lady was sad\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "that her husband wasn't interested in her\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "lately.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "So the man goes \"Roight, luv, give 'im this and\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "'e'll be all over yeh!\" And he gave her a\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "bottle!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "A-All over her...? So that's your \"medicine of\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "love\", Atuy?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "From how the guy was selling it, I'd be pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "suspicious of whatever's in that bottle...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Um, Atuy. Are you perhaps talking about--",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "I asked for one too, but he just scowled and\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "said, \"Yeh're too young, kid.\" I couldn't get\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "any!",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "*Sigh*... I suspected as much.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Kuon gives an understanding nod, apparently\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "realizing what she's talking about.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I'm pretty sure this salesman of yours was\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "talking about an aphrodisiac.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "An aphrodisiac?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "It seems like Atuy's never heard the term\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "before. She tilts her head in puzzlement.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "What's that? What kind of medicine is it?\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Is it a proper medicine of love? Well?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "What... kind of medicine is it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Um, well...?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Well!?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Atuy leans over, focused intently on Kuon.\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "She seems very interested in this topic.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Well... it stimulates your body so that you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "ah...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "You what? What is it? What does it make you do?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Y-You, ah... Haku! Why don't you explain it\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "to her?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Kuon's gaze drifts around the room and finally\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "settles on me, her face bright red.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "I'm sure he can explain it better than me!\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Right, Haku? See, he says he'll explain it\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "to you.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Me? Aren't YOU the authority on this herbal\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "stuff?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Just explain it to her!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Kuon quickly turns away after making her\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "demands.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Why's she acting like that? She seems pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "agitated... Whatever, I don't see any harm\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "in it.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Well, to be blunt, an aphrodisiac is a sexual\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "stimulant. By manipulating body chemistry, it\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "makes one more inclined to fornication.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "So when you drink it, your libido greatly\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "intensifies, and you end up consumed with your\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "own lust.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Kuon is blushing furiously. She's staying quiet,\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "but I can see her ears perking at every word\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "I say.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Ooh, it sounds like a proper drop of passion.\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "You think that'd make someone fall in love with\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "me?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "I mean, loosely speaking, sort of? But I think\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "you're misunderstanding what this stuff is\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "meant for...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Oh, that sounds lovely! I wonder how a man\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "would approach me after a sip of that...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Seems like she's not listening to a word I say\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "anymore. She's off in her own little world.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "She's not listening at all... Wait a second,\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "though, do those really exist?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "If I remember right, most of the so-called\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "aphrodisiacs are fake. I've never heard of one\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "actually working...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Hey, Kuon... Quick question; are there any\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "real aphrodisiacs?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "...Wh-What exactly is that supposed to mean?",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Just curious. I've heard most stuff they call\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "aphrodisiacs are just fakes.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Oh dear... is that true?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Yeah, I hear most of them are just stimulants,\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "or they energize you a bit.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Then was that one a fake too? Now that I\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "remember, that lady looked awfully disappointed\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "the next day.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "So what's the answer, Kuon?\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Do real aphrodisiacs exist?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Tell me, tell me, tell me!",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Kuon backs off a little, pressured by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "combination of innocence and resolve in Atuy's\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "eyes.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "...They do exist in a manner of speaking.\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "I have been taught how to make such...\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "substances.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "And just so we're clear, I'm not going to make\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "any for you.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Why? It sounds like fun...",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Just as Haku said, you're misunderstanding the\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "core problem...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "But the medicine does make a man want a girl,\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "right? That's what you said.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "It makes them want--It just excites them. But\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "that doesn't mean they fall in love.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Oh... So it's different. So does a medicine for\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "love not exist?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "That's not quite true... I'm pretty sure\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "you're looking for a love potion.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "A love potion...? So if someone drinks it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "they'll fall in love with me? Real, proper\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "love?",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "...Something like that.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "So could you make it, then?",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "...I could, but preparing it would be a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "complicated.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "What part of the process is so complicated,\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "then?",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "It's a very difficult mixture to make.\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "I'm sure my mother would have been able to do\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "it, but...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "I see... So it'd be impossible for you to whip\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "it up.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Atuy droops her shoulders, clearly disappointed.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "I'm not saying I can't, but since handling it\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "requires a lot of care, I've been forbidden\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "from making it.",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Forbidden? Why's that...?",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "That kind of potion is considered taboo. Forcing\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "someone to love you is a form of mind control.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "If something like that gets in the wrong hands,\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "it'd be disastrous... You see the implications,\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Yeah, true... if that was common, it'd be a\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "huge mess. Make an owlo drink it, and you'd be\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "set for life.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Heck, it would only take a single potion to take\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "control of a whole country. No wonder she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "antsy.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "...So you're saying it's a terribly dangerous\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "potion...? I suppose I mustn't ask you to make\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "it, then.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "That's why Mother told me time and time again\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "to never use it. So it's not that I can't make\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "it, OK?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "...But isn't that curious?",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "What is? It's rare to see you this serious\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "about something.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Well, if this potion is so awfully dangerous,\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "why do they still teach people how to make it?",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "...You're right. It does sound as though they\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "keep passing down the formula...",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "And the fact that you can make it means that\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "somebody, somewhere in the past, has confirmed\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "it works.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "The lady's got a point! Pretty sharp there,\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Kuon, do you know any stories of people who've\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "tried it? Say... Maybe your mama, or someone!",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Um... I... don't think I've heard any stories\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "of it being used recently.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Kuon slowly averts her eyes from Atuy's wide\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "and curious stare.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Doesn't have to be recently! I'd love it ever so\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "if you told me.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "The more vague answers Kuon gives, the more Atuy\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "zeroes in on her, slowly shifting closer.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Why do you want to hear so much about it? Do you\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "have someone in particular you want to drink\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "it...?",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Me? Mmm, no, nobody's popping into my head...\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "but you know, it sounds like such a laugh!",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "...I get the feeling you wouldn't really like\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "the story, Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "So you won't tell me, then?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Umm... Let's leave it at that!\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "I'm going to go make some tea!",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Huh? Why, Kuon!? Why!?",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Atuy pleads with her, but Kuon quickly escapes\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "into the hallway, dashing off with a clatter.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "...If they do exist, I'm sure it'd be a real\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "hassle for the people who know how to make them.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "People would do anything they could to get ahold\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "of it, and the makers would have to run, like\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Kuon's doing now...",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "C'mon Kuon, pretty please!\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "I want to knooow!",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "I said noooo!",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "The two of them continue their pointless cat\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "and mouse chase for the rest of the day.",
+   "pt": ""
+  }
+ ]
+}

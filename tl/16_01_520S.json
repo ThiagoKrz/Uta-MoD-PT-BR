@@ -1,0 +1,1410 @@
+{
+ "file": "16_01_520S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Late at night...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Kiwru and I make our patrol of the city,\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "keeping a wary eye out for fires and suspicious\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "figures.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Gah, but it's cold... Working for free was\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "never my cup of tea, especially in this chill.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "But this is our duty! It falls to us to help\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "maintain the public peace.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "You're earnest to a fault, y'know. Try saying\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "that to the others, in their warm beds back\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "at the inn.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "It's no coincidence Kuon and the others\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "assigned this job to us, conveniently\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "exempting themselves.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Under the pretext of \"sharing the workload,\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "we've been stuck with patrols and they get\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "beauty rest.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "And with this weather... Sheesh, we've really\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "drawn the short straw on this one.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "It certainly is chilly. I just hope none of\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "the usual drunks pass out in the cold...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "I could go for a drink, myself. I would've\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "brought some sake, had I known about the\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "weather.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "You shouldn't patrol drunk! What state would\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "that leave you in if something needs your\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "attention?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Kiwru smiles wryly as he speaks.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Well, think of it this way. The cold impedes\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "how effectively we patrol, right?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Wouldn't it make us more efficient peacekeepers\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "if we had a drink to warm us up and raise our\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "spirits?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Eh...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "So, in light of that reasoning, you should\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "lend me some cash.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "What? Why?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "They made me leave my wallet behind.\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "It's not like I had a choice.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Haku...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Don't give me that pitying look.\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Come on.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "All right. I'm a little hungry myself, so if\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "it's only a light drink... Let's find a place.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "...Y'know what, never mind.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Nngh. I know I'm the one who suggested it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "but now I just feel pathetic.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Let's keep patrolling, then.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "In the end, the cold continues to relentlessly\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "bite...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Just then, something catches my eye--a straw\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "mat, left out to dry and forgotten.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Well, now. There's an idea...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Um, Haku? What are you going to do with that?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "What? Waste not, want not. It's just common\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "wisdom.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I wrap the borrowed mat about my shoulders\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "like a cloak...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Phew, this'll insulate me a bit.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Haku...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Hey, don't look at me like that. I'm freezing\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "half to death over here.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "At this rate, YOU'RE the one who's going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "attract suspicion dressed like that.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "What are you talking about? A true gentleman\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "can make anything work for his outfit, if worn\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "stylishly.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "...I give up. I can't keep up with your\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "extremely positive thinking.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "You should work on that, then. Practice\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "thoughts like that every day, if you can.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Right...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Stop right there! You're under arrest!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "...What's all this?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Sounds like bandits. It came from over there...\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "We should go assist.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "No, we shouldn't. Everyone has their assigned\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "patrol route. We need to stick to ours.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "What if we leave our post and something happens\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "here without us? We can't move around\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "carelessly.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "You're... You're right. We'd best patrol the\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "area we're assigned. It would be imprudent to\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "abandon it.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "That's right. I'm not trying to weasel out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "something tiresome--it's just the safer play.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Then, all at once, a figure seems to materialize\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "from nothing as it bolts toward us around the\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "corner.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Whoa--",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Gh--Who are you!?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "I'm sorry, but could you help me out? I'm being\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "chased by some awfully unpleasant men.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Going by her voice, she sounds to be a woman--\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "but she hides in the shadows before I can see\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "her face.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Capital guard",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "You there! Did anyone suspicious pass through\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "here just now?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "A group of capital guards appears in short\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "order, tromping through the streets with heavy\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "footsteps.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "She said she was being chased by \"unpleasant\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "men,\" but it's these guys, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "They're definitely capital guards, not ruffians.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Which means... I should turn her in to them,\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "right? Or... No, wait.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "I only caught a momentary glimpse of her, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "I'm fairly sure I've seen her before. She's...\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "that...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "I see. If that's the case...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Um, well--",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Eh, no one unusual. Why? Did something happen?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Capital guard",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "We're tracking a suspect spotted fleeing the\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "scene of a storehouse robbery. Have you seen\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "anything?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Now that you mention it, I did hear pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "frantic footsteps over that way. That's all,\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "though.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Capital guard",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "That's probably our thief. There's no mistaking\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "it, right?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Mm, well. To the best of my memory, they took\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "off down that alleyway there.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Capital guard",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "All right, then we'll pursue. Thank you for\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "your assistance, citizen.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "The guard turns to run in the direction I\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "indicated, then pauses and turns back to me.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Capital guard",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Oh, and citizen? If you've no work, you should\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "visit the job placement office when you can.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "The guard avoids looking at the straw mat\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "wrapped around me.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Haku...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "I know you've got stuff to say, but I have my\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "reasons.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "I don't think the mat was a good idea.\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "I-I think they mistook you for a beggar...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "...Yeah, you're right.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Thank you. You both did wonderfully.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "As the guards' booted footfalls grow more and\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "more distant, the girl peeks out of her cover,\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "wary.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "I should thank you properly. I'll never forget\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "this favor.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "I thought I'd seen her face once before.\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Her name was... Nosuri, that's it.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "I made the right choice after all. Handing\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "someone working with us to the guards would've\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "ended badly.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Don't worry about it. I had my own reasons.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Reasons?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "By \"reasons,\" surely you don't mean...\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "You know who I am...?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Well, you could say that.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "I see. You recognized me and hoped to preserve\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "my freedom... All my hard work hasn't been for\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "naught.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Misunderstanding, Nosuri looks at me with\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "grateful eyes, moved to the point of her voice\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "wavering.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "You'd best get out of here before too long.\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "They'll be back.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Yes, I'll be away shortly. But you...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Hm. So even in the affluence of the capital,\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "there are those who live in the shadows...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "My mission hasn't been in error, after all...!",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "To live so honorably, even as a poor man...\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "For the sake of people like you, I will strive\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "yet harder.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Nosuri sheds a dramatic tear, then produces a\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "small bag from her pocket.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Here, friend. Use this to eat something warm\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "on this cold night.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "The bag feels heavy for some reason.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Don't say anything, sir. I know. Even in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Mikado's own city, the destitute of the world\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "endure...",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Try not to catch a cold in this weather, sir.\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Be well!",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Then, with surprising dexterity, Nosuri nimbly\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "bounds off into the night.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "What's with the bag?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "No idea. Feels heavy.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "I loosen the bag's drawstrings to find... money.\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "A LOT of money. The bag is stuffed to the brim.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "...Um. So she was a bandit, right? A fugitive?\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Is it OK that we just let her off the hook?",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Yeah. I've got my reasons.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Oshtor's aware of her, so it ought to be just\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "fine.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "B-Brother knows of her...? That's OK, then,\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "but what are you going to do with that?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "I regard the bag lying open in my hands.\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "It's... really not a small amount. This is a\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "fat wad of cash.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Isn't that... the money stolen in the robbery?",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "I doubt it would look good if we have that\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "when the guards come back...",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "...In that case, I'll leave it in your care,\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Kiwru.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Huh? N-No! I can't be seen with that; I'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "arrested!",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Well, it's not like I can keep it, either!\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Just hold onto it for now.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Don't be unreasonable! Y-You do something\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "about it.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Urgh--",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Nngh--!",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "The coin pouch jingles as we toss it back and\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "forth frantically, trying to force it on each\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "other.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Uh--",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Wh--Uh oh.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "*Toss*...",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "As our struggle continues, someone--I'm not\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "sure who--fumbles the bag, and it sails off\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "into the dark.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Well! We've got a patrol to get back to.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "...Yeah, let's finish our patrol.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Alack, how the cold doth bore into my very\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "bones! To say nothing of the late hour...",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Upon so chill a night as this, a drink to warm\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "the spirit could--Nay, thrift. I must be\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "thrifty.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "GYAH!? Pain! Whence doth this pain come?",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Maroro suddenly flinches, writhing in pain as\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "a blunt object takes him off-guard.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Wh-Who? Who would hold such cruelty and\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "discontent for poor Maroro as to throw stones\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "at him?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "...Alas, no voice doth answer. But how now!\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "What's this?",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Wh-Why--such lucre! Wealth beyond compare!\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "A great hoard of coin, in so plain a vessel...",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Praise the day, blessed coin, for thou art\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "sufficient to pay Maroro's debts for once and\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "always!",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Oh, a prescient blessing thou art.\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Heaven doth smile sweetly upon poor Maroro\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "this day, forsooth!",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Whence this blessing cometh, so too doth good\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "fortune fall at last as a mantle o'er my\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "shoulders.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Ah, you there. A moment, sir.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "What ho?",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Capital guard",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "I want you to tell me where you got that\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "money from.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Wh-Wherefore dost thou ask? This coin hath\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "bestowed itself upon me, as befits a gift from\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "on high.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Capital guard",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "...Very well. I'll hear all the details at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "garrison.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Wh--Stay thy hands! I told thee, this money is\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "the heavens' own blessing upon me!",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Capital guard",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "All right, let's take him away.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Dragged by his arms, Maroro is taken away to\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "the capital guards' garrison.",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "I've done naught wrong! 'Tis a blessing from\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "the heavens, I say! A blessing...!",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "The scholar's cries fall on deaf ears as the\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "faint light of dawn begins to creep into the\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "sky.",
+   "pt": ""
+  }
+ ]
+}

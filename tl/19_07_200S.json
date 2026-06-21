@@ -1,0 +1,3230 @@
+{
+ "file": "19_07_200S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "A summons from Mikazuchi?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "I was working on my literacy assignments one\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "afternoon when Nekone told me, grim-faced.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Yes. A message has been sent to us to go to his\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "manor.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Mikazuchi... that guy we visited on Oshtor's\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "behalf? Imperial Guard of the Left...\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "right?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "He felt like Oshtor's opposite... He's kinda\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "menacing, and seems like a soldier more than\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "anything.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Yes, that Lord Mikazuchi. The message requested\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "that the two of us go to his manor.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "The two of us?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "What does the guy want with us?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "What's the sour face? You nervous about\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "something...? I can't blame you, considering\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "it's THAT guy.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "This must be some kind of ploy.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "He must be inviting those closest to my dear\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "brother... to beguile them into becoming his\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "own pawns.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "I have no doubt in my mind that is why he has\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "called for us.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Well, I've got SOME doubt in my mind...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "You must be cautious. You are falling right into\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "the Imperial Guard of the Left's trap.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Yeah, I dunno... I think it'd be a little too\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "obvious. Aren't you just overthinking this?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I sigh in exasperation, but I also remember that\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "ferocious smile on Mikazuchi's face.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "It can't be... can it?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "If you knew what kind of person he actually is,\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "you would not be saying such things.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "I can tell, though. That man is plotting\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "something.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Those cold, merciless eyes, and his cruel laugh...\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "They say it all.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "I'm not sure that's exactly proof.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "That said, she might have a point there...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Do you understand? You must not let him deceive\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "you!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "General Mikazuchi has been my dear brother's\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "enemy for years... If you falter, he will\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "consume you.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "And thus we arrive at Mikazuchi's manor.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Lord Haku, Lady Nekone, welcome. We have been\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "waiting for you... Please, come in.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Nnnngh...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Before she even sees Mikazuchi, Nekone cowers\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "behind my back, peeking nervously from my side.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Miruhj chuckles quietly, noting her blatant\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "display of fear.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Please, this way.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "C-Come on. We need to follow.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Yeah, yeah.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Looks as though she still feels compelled to\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "fulfill her duty.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "I proceed into the manor, Nekone trailing behind\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "me and pushing from behind.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "But what does Mikazuchi want with us? It's not\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "like last time, when we had something to\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "deliver...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "I am afraid there is not much I can say on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "matter... I am sure Lord Mikazuchi will brief\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "you in full.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "\"Heh heh heh. I suggest you look forward to\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "this.\"... are the only words I was told to\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "convey.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "E-Eep...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "I must apologize, but another guest is currently\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "present, and you may have to wait in the back\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "briefly.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Another guest?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Yes. It was a rather sudden visit, and Lord\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Mikazuchi could not refuse him...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "A guest that even Mikazuchi can't refuse...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Has someone come?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "As we walk, a voice calls out from beyond a\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "sliding door. Must have heard our footsteps.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "U-Um! Th-These are... personal guests of Lord\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Mikazuchi. I can vouch for their credibility...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Miruhj's voice cracks noticeably as he responds\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "to the voice beyond the door.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "The voice wasn't Mikazuchi's.\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Who could make Miruhj this flustered...?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Hm. Guests for you? Wonders truly never cease.\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Perhaps it will begin to rain spears next.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "So this must be that other guest. Who could it\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "be if he's talking to Mikazuchi so casually?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "U-Um, I truly apologize for any displeasure\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "I may have caused. We shall leave at once.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I do not mind. By all means, let them in.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "B-B-B-But...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "These guests have piqued my interest. You do not\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "mind, of course?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "...No...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I hear Mikazuchi give his permission to the guest\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "behind the doors.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "U-Understood...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Miruhj has paled, and I can see sweat beading\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "on his forehead as he whispers, hand on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "door.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I am... deeply sorry about this... but will you\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "accompany me in?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "He is a more merciful man than Lord Mikazuchi...\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "I believe.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Is that supposed to be reassuring?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "A-After you...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "I appreciate your coming.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Mikazuchi is first to greet us.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Across from him sits the other guest,\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "presumably...in military attire, with a young\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "page nearby.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Who is this guy...? I can tell he's no ordinary\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "person just from the atmosphere. He's got\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "presence.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Miruhj seems confused as to where to seat us,\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "dithering anxiously. The man looks over,\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "appraising us.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "H-He's...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Hm? Someone you know?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "I ask Nekone, as she seems to have recognized\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "him. She shrinks back even more, hiding behind\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "me.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Th-That man is one of the Eight Pillar Generals...\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Lord Raiko!",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Raiko... the general Kuon was talking about,\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "with the brilliant strategies!",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Nekone, having been hiding this whole time,\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "suddenly scampers out from behind me and bows\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "her head.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "U-Um, I-I am...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Raiko's gaze falls on Nekone, and something\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "appears to dawn on him.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "You would be... Oshtor's younger sister, then?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "H-Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "H-How did you know about that...? Only a very\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "small group of people are supposed to know...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Nekone darts a suspicious glance at Mikazuchi,\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "but he shrugs, as if to say he knows nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "of it.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Then how does this guy know she's Oshtor's\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "sister? I thought she was supposed to be known\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "as Ukon's.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Raiko responds with some reluctance, though his\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "detached tone suggests it's no big deal.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Information is the key to control.\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "I have known for some time now that that girl\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "is Oshtor's sibling.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "And I also know--",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Raiko then looks towards me.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "That you, Haku, work undercover as Oshtor's\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "agent, and perform tasks that he cannot publicly\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "support.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "I didn't expect him to have information on me\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "too...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "You seem surprised. Yet surely ignorance would\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "hardly befit one bearing the title of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Pillar General.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "I know quite a lot about you... but this would\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "mark our first meeting face-to-face.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "It would appear my reputation precedes me, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "allow me to give you a proper introduction.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "As he speaks, Raiko gracefully rises from his\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "seat.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "I have been granted the post of one of Yamato's\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Eight Pillar Generals. And also--",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Raiko's gaze turns to Mikazuchi, sitting across\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "from him.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "I am the brother of Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Right, I remember now. I guess it's not that\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "strange for him to be here.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Well, I'm Haku, and this is Nekone... Though...\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I guess you already know that.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "I am Shichirya. I serve as Lord Raiko's\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "attendant.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "The boy alongside Raiko smiles cheerfully at us,\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "and gives a small bow.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Hm? That guy looks kinda like Miruhj...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Miruhj seems to have noticed my expression,\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "and he whispers for my benefit.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Both Shichirya and I come from the same clan.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Aha. Well, that'll do it.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "But certainly, Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Raiko once again turns his eyes on us, and his\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "mouth curls into a thoughtful smirk as he\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "speaks.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Wh-What?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "The man does have a tendency to trust others\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "easily, but it is rare indeed for him to fully\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "rely on them.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "I hear you two have not known each other long.\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "For him to rely on a man such as yourself...\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Fascinating indeed.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "But that begs the question.\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Who exactly are you?",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Raiko's eyes become sharper, his stare fixed\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "and piercing.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "You met while Oshtor was traveling as Ukon,\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "escorting a caravan bound from Kujyuri...\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "That much is clear.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Yet you seem to have left no trail at all\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "prior... as if you just appeared out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "the blue one day, with no past to speak of.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Who are you...?",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Honestly, I think I'm the one who wants to know\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "that the most.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "If you find out anything, I'd appreciate it\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "if you let me know.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "I shrug wryly as I reply. The tension in Raiko\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "immediately fades, and his expression lightens\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "a bit.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "I see. Yes, most interesting. A question easily\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "answered makes poor entertainment, after all.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "With that, Raiko glides right past us, making\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "for the door.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Going already?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Raiko answers Mikazuchi without bothering to\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "turn.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "...Yes. I was merely close by, and thought I\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "would check in with my poor reprobate brother,\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "hm?",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "...Mother would very much like to see you.\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "You should come by the house, if the chance\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "arises.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Mikazuchi's brow furrows at Raiko's words.",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Farewell.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Raiko leaves with a strange abruptness, as\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "though he had suddenly lost interest in us.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Shichirya hurriedly follows... and Miruhj, after\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "a small bow, quietly exits to escort them out.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Mikazuchi remains where he is, motionless, still\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "staring at the closed door.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Urk...",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Nekone once again hides behind my back, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "gloomy atmosphere apparently breaking her\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "resolve.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Who knows how much time passed after that.",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Mikazuchi suddenly turns his piercing stare\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "on us, as if to ask what we're still doing here.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Nngh... Nnngh...",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "What's going on here...? Ugh, you could cut the\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "tension with a knife. This feels so damn awkward.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Mikazuchi's cold stare bores into us.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Unable to handle the pressure, Nekone shrinks\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "further behind my back, hiding as best she can.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "She was talking a big game, but the second we\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "end up alone with him--Gah!? I'm not your\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "shield!",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Grrr...",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "From time to time, Nekone glares at him in a\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "show of intimidation, but recoils from his\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "staring back.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Uhh... so why exactly did you want us to come\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "here today?",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "...Should be about time.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "At my timid question, Mikazuchi finally breaks\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "his heavy silence.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "About time?",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "D-Do you wish for a fight? Fine, I shall be\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "your opponent!",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "*jab* *fwoosh*",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "If she's going to threaten him, could she stop\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "using me as a shield...?",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Her little punches aren't doing much to\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "intimidate him, but he might be annoyed.\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "It's too quiet...",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "...Eep!?",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "Nekone jumps in surprise at the voice and tightly\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "grabs on to my clothes, hands shaking.",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Ah, you have come.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "The preparations are complete, Lord Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Carry it over here.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Yes, at once.",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "Miruhj and several others show their deference\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "to Mikazuchi, then enter with trays in their\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "hands.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Sweets... and fruit?",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Nekone tries her best to look completely\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "unruffled as the table is filled with tray\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "after tray.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "Holy crap, that's a lot... I've never seen so\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "many fancy sweets in one place before.",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "All these fruits are from the south, and they're\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "even fresh--not that usual preserved stuff.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "I hear fresh fruit from the south costs an arm\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "and a leg... Everything here must be worth a\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "fortune.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "I gaze in awe at all the high-quality treats\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "being placed in front of me.",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "I have received all of these as reward.",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "...Reward?",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "These sweets and fruits were gifts that we\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "received from the Mikado.",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "The fruits are finest ambrosial, handpicked from\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "all across Yamato. And the artisanal luxury\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "bonbons--",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "...Miruhj.",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "Oh... M-My apologies! I did not mean to overstep.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "Mikazuchi glowers in his servant's general\\n",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "direction, and Miruhj hastily apologizes.",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "No matter. You may go.",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "Y-Yes, my lord. Excuse me.",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "Miruhj quickly bows his head, then returns to\\n",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "his place among the other servants.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "Finest fruits of the south, eh?\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "And these luxury sweets...",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "What exactly did he do to get all this? Guess\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "they don't call him one of the Twin Shields\\n",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "for nothing.",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "So why is he offering it to us...?",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Do you not think it beautiful?",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "These sweets of the high court... Such intricate\\n",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "patterns are near works of art in their own\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "right.",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "I... guess...?",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "And these brilliant fruits of the south.\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "The vivid colors truly are a beautiful sight.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "Well... sure...",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "And the taste is exquisite.",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "The bonbons... soft jam within, crunchy shell\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "without. The fruit... juicier and sweeter than\\n",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "any other.",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "*Gulp*...",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "Sounds like somebody's mouth is watering.",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "A-Amazing...",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "I can smell the sweet and sour scents from\\n",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "here... Fruits of the south... Court sweets...\\n",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "So many...",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "Nekone looks on in wonder, admiring the mountain\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "of treats before us... beginning to waver.",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "That pitapita... so big and glossy... It almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "looks like a completely different fruit...",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "And these sweets, they all look so beautiful...\\n",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "I have never seen such decadence...",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "These gold ones... I have had one before.\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "My dear brother brought me some. They are made\\n",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "from eggs...",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "Haltingly, Nekone draws closer and closer to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "delicious spread, as though she is entranced.",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "Did this guy just invite us here to show all this\\n",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "off? He doesn't really seem the type...",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "You like it?",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "At the sound of Mikazuchi's voice, Nekone finally\\n",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "crashes back to reality.",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "Heh heh heh...",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "She's completely frozen... locked in place by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "leer of a vicious predator toying with its prey.",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "Eep!?",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "Nekone's body stiffens as the fog lifts, leaving\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "her trapped in Mikazuchi's gaze.",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "Eat.",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "What's wrong? You don't want any?",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "Um, I don't really get what you mean...",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "With such simple commands, I can't get a handle\\n",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "on his intentions. All I can do is stare at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "food.",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "*Smirk*...",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "Guh...!?",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "Ah... urgh...",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "This guy's terrifying. What a sinister grin...\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "He's gotta have some ulterior motive!",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "Why so modest? Eat.",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "That's why I invited you...\\n",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "It was the perfect opportunity.",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "A... perfect opportunity...? If someone as great\\n",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "as one of the Twin Shields is offering us a\\n",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "feast...",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "D-Does that mean... he intends to kill us,\\n",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "and this is our last meal...!?",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Then Nekone was right all along...!?",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "Wh-What... What exactly are you... plotting...?",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "...Hm? I have no idea what you could mean.",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "D-Do not play games with me! I-I know exactly\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "what your plan is!",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "These... These sweets. All these things I like.\\n",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "You intend to use them to try to win me over!",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "And once you have done that, you intend for me\\n",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "to be your spy in my dear brother's ranks,\\n",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "do you not!?",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "Whew... That was close. I almost fell directly\\n",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "into his trap.",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "Tough talk for someone who keeps hiding behind\\n",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "my back...",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "...Heh heh heh.",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "*Shudder*",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "Wh-Wh-What is it now? Trying to intimidate me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "now your bribery has failed? I-I will not yield!",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "*Fwoosh* *jab*",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "Dammit, quit challenging people from behind me...",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "Hah... Worry not, child. I'm not planning\\n",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "anything of the sort. Nothing... at... all.",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "*Smirk*",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "Eep!",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "Despite his words, his grin is more sinister\\n",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "than ever... He's done something to the food.\\n",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "I just know it.",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "You could say... I wanted tea.",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "My liege bestowed these delicacies upon me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "I wished to have tea, but it would be awfully\\n",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "dull alone.",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "Which is why I wished to have tea with you.",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "With us?",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "I heard the girl enjoys sweets, and it would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "nice to get to know a friend better. Do you not\\n",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "agree?",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "...A friend?",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "By friend, does he mean... me?",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "So you're saying you just... wanted to invite\\n",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "us over for tea?",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "What else would I have invited you for?",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Now that he says that... He still looks\\n",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "terrifying... but I don't feel any animosity\\n",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "from him at all.",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "If he really was plotting something, I probably\\n",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "would have felt something more sinister...",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "...*Smirk*",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "...Yep, nevermind, that's pretty damn sinister.\\n",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "However you look at this, he's up to no good.",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "But Nekone aside, why set a trap for me?\\n",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "Let's be real; I'm worth basically nothing as a\\n",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "hostage.",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "And really, if he wanted to do us in, there are\\n",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "easier ways of doing it than inviting us over\\n",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "for tea.",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "If he used plain old brute force, it would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "long over for us by now.",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "I glance to Nekone, and though she still\\n",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "looks wary, her eyes keep flickering to\\n",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "Dessert Mountain.",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "Ah well. Guess I'll take the plunge, then...",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "I pick up one of the so-called court sweets\\n",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "and take a bite out of it.",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Ah...!?",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "Whoa... this stuff's great!",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "Wh-What are you doing!?",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "Well, uh, y'know... Poison.\\n",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "Testing for poison.",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "So this one's that eggy thing you mentioned,\\n",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "right?",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "H-Haku...!? What are you thinking!?",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "Just hold on for a second. It's gonna take a\\n",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "moment before we get any results.",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "And with that, I begin to eat one treat after\\n",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "another.",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Mmph--! Thif crumbry texfture'f interefting...\\n",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "Looks like it was fried in oil. It's really\\n",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "filling.",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "And this fruit is...? It's red, and it has a\\n",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "bunch of thorns...",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "That is a fruit found in the south, known as\\n",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "a pitapita.",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "They spoil quite quickly, so you rarely see them\\n",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "in the capital... at least, not as ripe and\\n",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "sweet.",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "That one was cultivated in one of the Mikado's\\n",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "private conservatories. It should be at peak\\n",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "ripeness.",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "Owned by the Mikado? So these were originally\\n",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "for him, huh... This is some real high-class\\n",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "stuff.",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "...S-So that is the fabled--",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "She gulps. It sounds like she's practically\\n",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "drooling at the thought.",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "Ah... ahh...",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "You can even eat the seeds on these? It's got\\n",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "a nice crunchy texture... Ah, that's delicious.",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "Oh man, this is just too good! If anyone chose\\n",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "not to eat this, I would suuure feel sorry for\\n",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "them.",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "N-Nnngh...",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "At long last, Nekone's hand slowly reaches for\\n",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "one of the fruits.",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "Hey, whoa, you sure about that?\\n",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "Remember, it could be... poisoned!",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "Th-This is all part of my academic research!\\n",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "I-I rarely have a chance to eat fruits of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "south, yes?",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "And culinary science will not advance if it\\n",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "goes untasted. I-If I die, I die for science!",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "*Munch*... Mmm! This sweetness, this sourness...\\n",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "Is this the flavor of the tropical sun...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "*Munch*...",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "Guh...? N-Nngh!?",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "Nekone's face suddenly contorts in pain.",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "Wh-What!? Was it ACTUALLY poisoned!?",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "My gaze whips to Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "Unruffled, he pours something into a cup and\\n",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "hands it to Nekone.",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "...Have some tea.",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "I was granted this as well... I hear it was\\n",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "harvested from the Kujyuri highlands.",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "It has a rich and flavorful scent, like fruit\\n",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "itself. A very high-quality tea, you see?",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "Miruhj adds brightly as his lord hands over\\n",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "the tea.",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "Unngh! Nnnngh!",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "She must be desperate. She seizes the tea from\\n",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "his hands, and gulps it down immediately.",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "*Gulp* Whew... I thought I was going to choke\\n",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "to death...",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "So you just got it stuck in your throat!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "You really need to eat slower...",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "I-I put my life on the line for the sake of\\n",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "science...!",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "A-And also...",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "Nekone glares at Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "I-I only accepted your help because it was an\\n",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "emergency. Do not think that you have earned\\n",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "my trust.",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "Oh, come on. You're really gonna treat him like\\n",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "that after he helped you?",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "I-It... I do not recall asking for his help.",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "Nekone looks away as she says this.",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "Geez. What would Oshtor say if he ever found out\\n",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "about this?",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "Urgh... A-Are you threatening me?",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "Why the hell would I go to all that trouble?\\n",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "Look, you should at least say \"sorry\" and\\n",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "\"thank you\" to him.",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "Nn...",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "Nekone holds her head, falling silent. She's\\n",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "probably dealing with some complex emotions.",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "...I am sorry. A-And...\\n",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "After deliberating for a while, Nekone awkwardly\\n",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "mutters to Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "...No problem.",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "After a moment, Mikazuchi gives her a nod of\\n",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "understanding.",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "It almost seemed like Nekone's apology flustered\\n",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "en": "him for a second. Maybe it's just my\\n",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "en": "imagination?",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "en": "*Homf*... *nomf*... *munch*\\n",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "en": "*munch*...",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "en": "And despite her earlier mishap, Nekone continues\\n",
+   "pt": ""
+  },
+  {
+   "id": 559,
+   "en": "to wolf down the snacks, tail wagging in delight.",
+   "pt": ""
+  },
+  {
+   "id": 560,
+   "en": "It looks as though she's been completely\\n",
+   "pt": ""
+  },
+  {
+   "id": 561,
+   "en": "entranced by all the delicacies.",
+   "pt": ""
+  },
+  {
+   "id": 562,
+   "en": "So, pretty good, huh?",
+   "pt": ""
+  },
+  {
+   "id": 563,
+   "en": "Urk...",
+   "pt": ""
+  },
+  {
+   "id": 564,
+   "en": "I-It is... I do not find it, er...\\n",
+   "pt": ""
+  },
+  {
+   "id": 565,
+   "en": "It is tolerable.",
+   "pt": ""
+  },
+  {
+   "id": 566,
+   "en": "Nekone falters as she answers, but continues\\n",
+   "pt": ""
+  },
+  {
+   "id": 567,
+   "en": "reaching for more.",
+   "pt": ""
+  },
+  {
+   "id": 568,
+   "en": "I see... Well, at least it seems I was right in\\n",
+   "pt": ""
+  },
+  {
+   "id": 569,
+   "en": "inviting you then.",
+   "pt": ""
+  },
+  {
+   "id": 570,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 571,
+   "en": "Nekone looks a little guilty as she faces\\n",
+   "pt": ""
+  },
+  {
+   "id": 572,
+   "en": "Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 573,
+   "en": "Um, I th-thank you for... i-inviting us to tea...\\n",
+   "pt": ""
+  },
+  {
+   "id": 574,
+   "en": "today.",
+   "pt": ""
+  },
+  {
+   "id": 575,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 576,
+   "en": "It was... It was delicious.",
+   "pt": ""
+  },
+  {
+   "id": 577,
+   "en": "...I see. Well, glad you've taken a liking to it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 578,
+   "en": "No need for modesty--eat all you want.",
+   "pt": ""
+  },
+  {
+   "id": 579,
+   "en": "...Th-Thank you. I will do so, then.",
+   "pt": ""
+  },
+  {
+   "id": 580,
+   "en": "*Homf* *munch, munch, munch*",
+   "pt": ""
+  },
+  {
+   "id": 581,
+   "en": "Heh heh heh... Good! It's best when children\\n",
+   "pt": ""
+  },
+  {
+   "id": 582,
+   "en": "can speak their mind and act as they'd like to.",
+   "pt": ""
+  },
+  {
+   "id": 583,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 584,
+   "en": "Drink up. This tea is from your homeland,\\n",
+   "pt": ""
+  },
+  {
+   "id": 585,
+   "en": "Ennakamuy. I thought it might taste nostalgic\\n",
+   "pt": ""
+  },
+  {
+   "id": 586,
+   "en": "for you.",
+   "pt": ""
+  },
+  {
+   "id": 587,
+   "en": "Oh... *sip*...",
+   "pt": ""
+  },
+  {
+   "id": 588,
+   "en": "I'll have my men pack up the sweets and tea.\\n",
+   "pt": ""
+  },
+  {
+   "id": 589,
+   "en": "Take home as much as you please.",
+   "pt": ""
+  },
+  {
+   "id": 590,
+   "en": "Can we really!? O-Oh--",
+   "pt": ""
+  },
+  {
+   "id": 591,
+   "en": "Although she couldn't conceal her glee, she\\n",
+   "pt": ""
+  },
+  {
+   "id": 592,
+   "en": "quickly covers her mouth, looking between him\\n",
+   "pt": ""
+  },
+  {
+   "id": 593,
+   "en": "and the treats.",
+   "pt": ""
+  },
+  {
+   "id": 594,
+   "en": "Yes, you may. Take home as much as you can, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 595,
+   "en": "share with your friends.",
+   "pt": ""
+  },
+  {
+   "id": 596,
+   "en": "I tried sharing with my underlings, but they\\n",
+   "pt": ""
+  },
+  {
+   "id": 597,
+   "en": "all said they couldn't share in a gift from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 598,
+   "en": "Mikado.",
+   "pt": ""
+  },
+  {
+   "id": 599,
+   "en": "All that modesty. What's the point of being so\\n",
+   "pt": ""
+  },
+  {
+   "id": 600,
+   "en": "humble with me?",
+   "pt": ""
+  },
+  {
+   "id": 601,
+   "en": "Mikazuchi gives another sinister grin, like he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 602,
+   "en": "got some evil scheme in mind.",
+   "pt": ""
+  },
+  {
+   "id": 603,
+   "en": "A smile like that would make you think you'd get\\n",
+   "pt": ""
+  },
+  {
+   "id": 604,
+   "en": "sent to the front lines for taking one of his\\n",
+   "pt": ""
+  },
+  {
+   "id": 605,
+   "en": "gifts.",
+   "pt": ""
+  },
+  {
+   "id": 606,
+   "en": "Urk...",
+   "pt": ""
+  },
+  {
+   "id": 607,
+   "en": "Nekone gulps in fear.",
+   "pt": ""
+  },
+  {
+   "id": 608,
+   "en": "Hmmm, but after preparing all the sweets and\\n",
+   "pt": ""
+  },
+  {
+   "id": 609,
+   "en": "fruits for Nekone, and even getting her\\n",
+   "pt": ""
+  },
+  {
+   "id": 610,
+   "en": "homeland's tea...",
+   "pt": ""
+  },
+  {
+   "id": 611,
+   "en": "I mutter, for Nekone's ears only.",
+   "pt": ""
+  },
+  {
+   "id": 612,
+   "en": "Hey, Nekone. He's kinda terrifying, but... he\\n",
+   "pt": ""
+  },
+  {
+   "id": 613,
+   "en": "might actually be a real nice guy.",
+   "pt": ""
+  },
+  {
+   "id": 614,
+   "en": "...I don't think he realizes how other people\\n",
+   "pt": ""
+  },
+  {
+   "id": 615,
+   "en": "see him.",
+   "pt": ""
+  },
+  {
+   "id": 616,
+   "en": "Th-That is impossible.",
+   "pt": ""
+  },
+  {
+   "id": 617,
+   "en": "This man is my dear brother's...",
+   "pt": ""
+  },
+  {
+   "id": 618,
+   "en": "Nekone takes an angry chomp of the bonbon in her\\n",
+   "pt": ""
+  },
+  {
+   "id": 619,
+   "en": "hand.",
+   "pt": ""
+  },
+  {
+   "id": 620,
+   "en": "But I couldn't sense any hostility from her\\n",
+   "pt": ""
+  },
+  {
+   "id": 621,
+   "en": "towards Mikazuchi, either.",
+   "pt": ""
+  },
+  {
+   "id": 622,
+   "en": "Maybe she just doesn't want to acknowledge\\n",
+   "pt": ""
+  },
+  {
+   "id": 623,
+   "en": "Oshtor's rival? What with how she dotes on her\\n",
+   "pt": ""
+  },
+  {
+   "id": 624,
+   "en": "brother...",
+   "pt": ""
+  },
+  {
+   "id": 625,
+   "en": "I guess Mikazuchi's an OK guy.\\n",
+   "pt": ""
+  },
+  {
+   "id": 626,
+   "en": "His appearance and word choice just give people\\n",
+   "pt": ""
+  },
+  {
+   "id": 627,
+   "en": "the wrong idea.",
+   "pt": ""
+  },
+  {
+   "id": 628,
+   "en": "But maybe if we have the right opportunity,\\n",
+   "pt": ""
+  },
+  {
+   "id": 629,
+   "en": "we could be...",
+   "pt": ""
+  },
+  {
+   "id": 630,
+   "en": "I glimpse him slowly extending his hand toward\\n",
+   "pt": ""
+  },
+  {
+   "id": 631,
+   "en": "Nekone's head, just out of her range of vision.",
+   "pt": ""
+  },
+  {
+   "id": 632,
+   "en": "Heh heh, that's right. Eat your fill! Eat all\\n",
+   "pt": ""
+  },
+  {
+   "id": 633,
+   "en": "you can and grow strong...",
+   "pt": ""
+  },
+  {
+   "id": 634,
+   "en": "I get it now! He's just...",
+   "pt": ""
+  },
+  {
+   "id": 635,
+   "en": "But just as he's about to pat Nekone's head--",
+   "pt": ""
+  },
+  {
+   "id": 636,
+   "en": "...*Gasp*",
+   "pt": ""
+  },
+  {
+   "id": 637,
+   "en": "*Skitter*",
+   "pt": ""
+  },
+  {
+   "id": 638,
+   "en": "Hrrngh... So close.",
+   "pt": ""
+  },
+  {
+   "id": 639,
+   "en": "A crooked grin crosses Mikazuchi's face, as if\\n",
+   "pt": ""
+  },
+  {
+   "id": 640,
+   "en": "to end his sentence with \"to wringing her neck.\"",
+   "pt": ""
+  },
+  {
+   "id": 641,
+   "en": "Wh-What are you trying to do!? I take back\\n",
+   "pt": ""
+  },
+  {
+   "id": 642,
+   "en": "everything I said! You are not to be trusted!",
+   "pt": ""
+  },
+  {
+   "id": 643,
+   "en": "Y-You cannot fool me!",
+   "pt": ""
+  },
+  {
+   "id": 644,
+   "en": "...This is absolutely hopeless.",
+   "pt": ""
+  }
+ ]
+}

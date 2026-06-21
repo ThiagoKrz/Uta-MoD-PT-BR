@@ -1,0 +1,1775 @@
+{
+ "file": "20_07_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "We close in on the Uzurushan encampment under\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "cover of the morning fog.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Well, it looks like they're all celebrating\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "with drinks.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Probably been tipping it back the entire night,\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "yeah?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "The whole night... They're not even pretending\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "to take us seriously...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Well, it's far from the front lines, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Uzurusha has the upper hand. They probably\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "think they've won.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Looks like the lookouts are enjoying a bottle or\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "two as well. That makes our jobs easier...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "So, where are the hostages...?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Over there. They should all be imprisoned in\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "that carriage.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "I follow Jachdwalt's pointed finger, seeing a\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "large boxlike carriage with bars on it.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "They've locked all the women and children in\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "there...? How cruel.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "OK... Now we just stick to the plan. Nosuri\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "and Ougi will set fire to their supplies to\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "sow some chaos.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "I'm pretty sure you two can sneak in unnoticed.\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "You got this?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Hm. As a good woman, I am dutybound to\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "exceed all your expectations.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Such work fits neatly into our usual repertoire,\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "after all.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Me and the other guys use the chaos to our\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "advantage and free everyone, taking out any\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "guards in the way.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Don't forget that the enemies are all around us.\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Confused or not, if we slip up, they'll kill us\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "all.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "U-Understood.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Uruuru, Saraana, and Atuy will cut the saddle\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "straps to slow them down in case they try to\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "chase us.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Oh, love? I'd much rather be where all the\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "action is...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Please...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "No.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Pleeeaaase...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "I said no!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "An utter, terrible, beastly spoilsport, love.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Yeah, and you rampaging around is just going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "make things worse.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Uruuru and Saraana, go with Atuy, and if you\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "encounter the enemy, take them out silently.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Can you do it?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Easily.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Simplicity itself, Master.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Kuon, Nekone, and Rulutieh will stay here.\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Wait for the chaos, then have Cocopo tow the\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "carriage away.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "...I'm counting on you, Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Mhm. You have nothing to worry about, I think.\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Be careful, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Can I go now?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Not yet.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Nosuri and Ougi are infiltrating the base.\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Like it or not, it'll begin soon enough.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "And Atuy, your job is just to cut the saddle\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "straps to slow down their pursuit. You hear me?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "No problem! I won't be a moment. And it'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "all right if just ONE guard ends up accidentally\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "stabbed.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "No accidental stabbing. Ever.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Wait... Where is she...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Why isn't she here...?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "What's the matter? It's about to start.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "My girl... I don't see her in the carriage.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Just... can't see her anywhere, yeah...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "What do we do...? We can't stop the operation\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "now...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "...Sorry, boss, but I'm gonna have to leave.\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "I gotta find my girl.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Hey, wait! You're going to ruin the plan if you\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "go off on your own!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Look, I'm real sorry, but if I can't save her,\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "none of this means a damn thing. Just leave me\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "behind.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Jachdwalt dashes off, his expression frantic.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Argh... What am I supposed to...\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "No, there's no time to think.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Kiwru, I'm going after Jachdwalt.\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "You're in charge now. Stick to the plan.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Wh-What!? Wait, that's--",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "I stay low to the ground as I stealthily tail\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Jachdwalt.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Hold it, Jachdwalt! Do you even know where she\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "might be? You're not just gonna ransack the\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "camp...?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "There's one place she might be, yeah?\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I just gotta check that one place.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Jachdwalt dashes towards a tent with a unique\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "crest, a little ways from the center of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "encampment.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "You've gotta be kidding me. That's clearly a\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "tent for someone in charge...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Why would she be here? Or is she being forced\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "to...? No, can't jump to conclusions. More\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "importantly...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Hah...!",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Jachdwalt cuts the guard down with a single\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "strike, and rushes toward the tent.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "What kind of girl would make a guy like this\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "so crazy over her?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Jachdwalt's peering inside through the gaps of\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "the tent's canvas. I follow suit and peer in.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Open wide.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Small child",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Ahhhh... *homf* *munch*",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Do you like it?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Small child",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Yeah, it's delish!",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Really? Haha, I'm glad to hear it. Eat up now...\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "You need to eat a hearty breakfast.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "I see a girl and a small child having breakfast\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "inside.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "...Uhh...? Not quite what I was expecting.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Jachdwalt, is that the girl you're looking for?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Yeah. Looks like she's safe.\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "But why is she...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Jachdwalt gives a sigh of relief, but he looks\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "almost as baffled as I am.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Here we go again. Open wide.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Small child",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Ahhhh, *munch* *munch* *munch*\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "...Delish!",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Haha...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Small child",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "But it would've been more delish if Dad were\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "here...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Oh... He will be back soon, so be sure to behave\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "yourself until then. OK?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Small child",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "OK. I'll be good and wait.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "The girl wipes the child's face with a napkin,\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "gently removing errant food. They seem happy\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "together.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "...Oh crap. Jachdwalt, we're running out of time.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Right, almost forgot. We need to hurry, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Hey, something's on fire.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Fire...! Fire!!",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Dammit, there it goes...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Is it an enemy attack!?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "I don't know, but we have to put it out!\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Bring water!",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Plumes of smoke begin to rise, and chaos spreads\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "across the camp, bit by bit.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "A fire? Is it an enemy attack?",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "The girl notices the ruckus going on, and she\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "holds the child close as she looks about.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Shinonon, I am going to go see what has happened.\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Be good and stay here.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "Got it. I'll be good.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "That's a good girl.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "The girl peeks through the tent's entryway and\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "looks hesitantly around the area.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "She seems to notice that the guards are missing,\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "and begins to hurry towards the fire.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Hey, she's leaving.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Yeah, now's our chance!",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Jachdwalt hurries into the tent and runs to\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "the child's side.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Oh, Dad! You're back.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "That's right. You been good?",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "'Course I been good!",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "The child's speech patterns are oddly similar\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "to his. She seems to be in a good mood.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "We're gonna make a run for it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Hold tight, now.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Got it! I ain't letting go!",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "The child clambers onto Jachdwalt and clings\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "to his clothes, beaming.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Time to make tracks, boss.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Huh? W-Wait, what about your girl--",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Fine, I guess I'll go get her...",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "I exit the tent and look around, ducking behind\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "whatever I can for cover.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Extinguish the fire! All others, move the\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "supplies away! We cannot lose a single grain\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "of amam!",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Yes, ma'am!",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "That's her voice... It's coming from over there.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "How could this happen...? I cannot be so\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "careless. A change must be made...",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "I will have to be more strict about--",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "There she is...! And... nobody around.\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Now's my chance!",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "I check to make sure nobody's around, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "grab the girl's hand as I lead her away.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Wha--!? Wh-Who are you!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "What are you--",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "We're here to help. Keep running!",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Come to help? What do you...\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Who exactly are you?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "I'll explain later. Anyway, we need to hurry!",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "A-All right, but could you please stop pulling\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "me so hard...?",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "With those words, the girl's wariness seems to\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "fade, and she follows close behind.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Luckily, none of the barbarian soldiers spot us.\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "I manage to catch up with Kiwru and Jachdwalt.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Haku! Are you all right!?",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Yeah, I managed somehow.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Hey, Jachdwalt. What's wrong with you!? I wasn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "expecting you to leave your girl behind!",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "What are you talkin...What the--Boss, why'd you\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "bring HER with you!?",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "You're... Jachdwalt!? Then that must mean--",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "The girl glares at me and slaps my hand off hers.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Gah!? What are you--",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "She's THEIR boss! Dammit, I went through all\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "that to grab Shinonon without bein' noticed.\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Why'd you bring her here!?",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Hold on a sec. When you say your girl...\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "do you mean that kid!?",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Best little girl in the whole wide world.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Could we PLEASE clarify these things beforehand!?",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Wh-What are we going to do!? If she calls for\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "help, we'll be completely outnumbered!",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Kiwru doesn't really handle sudden changes of\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "plan well, huh?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "But he does have a point...\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "If she calls for help...",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "However, the girl doesn't call out.\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "She just gazes sadly at Jachdwalt and the kid\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "for a moment.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "...You should go.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "You...",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Be good now, Shinonon.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "...Entua?",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "You're going to let us go?",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "*Stomp* *stomp* *stomp*",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Lady Entua! Where are you!?",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Hm!? Is that the enemy!? Lady Entua, are you\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "unharmed!?",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "It seems these men were searching for her.\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Multiple Uzurushan soldiers appear behind her.",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "Nngh...! Draw steel!\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Our enemy stands before you!",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "The girl Shinonon called Entua has a conflicted\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "expression for a moment, but her command is firm.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "So this fire was their doing...\\n",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "It's the enemy! The enemy is here!",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "The barbarians handling the fire begin gathering,\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "too. We have to buy time for the others to\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "escape...",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Entua, fighting's bad.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "...Surround them. Do not let them escape.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Understood...! How dare you make a mockery of us!\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "I'll gut you where you stand!",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "No. There will be no killing.\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "They are to be taken alive.",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "We must question them for information first!",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "...U-Understood.",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "The barbarians take action, circling to surround\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "us.",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "Just then, the nakwans appear, keeping us from\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "being fully surrounded.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "You shall not pass!",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "We will not let you lay a single finger on our\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "saviors!",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "Haku, we shall keep them at bay!",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "We leave the rest to you...\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "Please, save my wife and child!",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "Don't be stupid! We need to run, not fight!",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "Haku, we're not going to last much longer here!",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "Not good. I messed up big time...\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "This could get real bad.",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "Uzurushan soldiers",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "Gwaaaaaaghh!!",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "Wh-What is going on!?",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "A little more.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "We apologize for the delay, Master.",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "You're here!",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Guh!?",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "Ahahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Oh, love, that's just no fair! You went ahead\\n",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "and started all the fun without me.",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Atuy...! For once, you're not just here to\\n",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "complicate things. You're a lifesaver!",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "Hmph! Kept you waiting? It seems you're hopeless\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "without me around, as usual.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "Truly, there is never a dull moment in your\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "employ.",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "♪♪♪♪♪♪♪♪!",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "Sir Haku...!",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "Did we keep you waiting?",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "Everything is in place.",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "Damn right you kept me waiting!",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Enemy reinforcements!",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "L-Lady Entua...",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "D-Do not falter! Their numbers have barely\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "increased! Show your pride as Uzurushan mononofu!",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "Y-Yes ma'am!",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "Hold on tight now, Shinonon.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "Dad... are you going to go away like Father did?",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "Don't you worry, now. I ain't goin' anywhere.",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "OK!",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "All right, let's do it!",
+   "pt": ""
+  }
+ ]
+}

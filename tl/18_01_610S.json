@@ -1,0 +1,1445 @@
+{
+ "file": "18_01_610S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "*Munch, munch*...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Everyone is sharing in a freshly-made batch\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "of Rulu.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Ahh, this is so good...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Hee. I think I'll take another.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "I doubt I will ever grow tired of this stuff,\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "sincerely.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "\"Rulu\" has been getting a reputation as the\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Hakurokaku's signature sweet. People come just\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "to ask for the recipe...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "As a result, we've been seeing it sold in\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "teahouses around the capital more and more.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "A-Ah, I've made some tea if you'd care for\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "any...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Aw, that's our Rulie. Always so considerate!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "You should sit down and have a bite too,\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Rulutieh. Take it easy.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Thank you... Oh, but do you want any milk,\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "before I...?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Rulutieh proffers a jug of milk--an essential\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "part of drinking tea in Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Sure, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "I take the jug and pour a helping into my tea...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Thanks. Anyone else want it?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "In the end...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "I consider the Rulu in my hand.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "In the end, this was a success and all, but we\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "failed in our original goal of making a\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "sweetener.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "I keep wondering... Why didn't it come out\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "like we wanted it to...?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Didn't you say something about it burning every\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "time you tried?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "You didn't experiment with the distance from\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "the fire, perhaps tried to boil it in water...?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "We tried, but it just took too long. The\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "temperature never got high enough with those\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "methods.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "There might be a perfect, optimum temperature,\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "but we can't get that much control out of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "cookfire.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "We might need an entirely new approach to this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "What if we cool it instead of heating? No,\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "ugh...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Hey.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "The stuff that sinks to the bottom.\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "That doesn't burn, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Well, no...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Can't you just heat that up, then?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "We mixed in amam powder to draw out the\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "bitterness, so all we'd get from that is more\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Rulu...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "At Atuy's words, however, a flash of inspiration\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "strikes me.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "The stuff that goes to the bottom, it's mostly\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "amam powder...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "You have my permission to eat three times what\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "you usually take.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "S-Sir Haku?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "That's it. What you said is exactly right,\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "The part that sinks doesn't burn because the\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "additive is PREVENTING it from burning...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Oh!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Recognition sparks in Rulutieh's eyes. She\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "seems to understand even before I finish\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "explaining.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Th-Then... if we were to find a suitable\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "additive for the supernatant liquid...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "It's definitely worth exploring. Let's try\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "experimenting with amam powder, first.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Y-Yes...!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Interesting. Just as we suspected, cooking it\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "with an additive mixed in doesn't burn it\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "at all.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "But I guess using amam powder makes the flavor\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "a little bland, doesn't it?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "It does become a little lackluster next to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Rulu... but we still need to kill that\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "bitterness.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "There's gotta be something we can add that\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "won't change the flavor...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "The extra flavor is excessive, right? So maybe\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "if you try balancing it out instead...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Balance it out? What, like add something else?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "I see... I was concentrating on diminishing the\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "bitterness, but if I add something else\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "instead...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "But what kind of flavor to add?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "I glance toward Rulutieh, thinking carefully...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Wait a minute. The milk she brought for the tea\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "earlier...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "U-Um...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Rulutieh fidgets as my eyes fall on her,\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "flustered.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "That's it!",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Y-Yes!?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "That milk jug you had before.\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Could you bring that here?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "The... milk? Y-Yes, I'll get it right away...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Rulutieh nods and retrieves the jug quickly.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Good. Now, mix that in with the supernatant.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "U-Understood...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Rulutieh follows my instructions and pours\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "slowly, stirring in the milk while heating it.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Good. Now, mix it evenly...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Everyone crowds around to watch our experiment,\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "intrigued.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "The resulting new mixture begins to bubble and\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "boil softly...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Ah, this smells much sweeter than anything we've\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "produced so far.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Y-Yes, it's a very nice scent...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Mind if I take a taste?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Oh, ah...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Impatient, Kuon steps forward and dips her\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "finger into the boiling pot.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Hey, easy--you're gonna burn yourself if you're\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "not caref--",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Unperturbed and unburnt, Kuon scoops up a\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "fingerful of the mix like it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "She licks her finger clean without so much as\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "hesitating.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Oh, wow. That's tasty.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Really?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Atuy follows suit, dipping her finger--wincing\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "a little at the heat--and sampling the mixture.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Oohh, that IS good!",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "She proceeds to suck every last drop from her\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "finger.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "At Atuy and Kuon's reactions, Nekone and\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Rulutieh step forward.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Tch, hot--",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "That's what you get for trying to take so much\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "at once.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Oww. But it looks so good...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "...so soft and delicious...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Here, Nekone.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Dear sister...?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "As Nekone nurses her burnt hand, Kuon offers her\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "a freshly re-dipped finger.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Open wide.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Nekone blushes fiercely, but obediently eats\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "off of Kuon's finger.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Mmf. Ith quite tathty...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Good!",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Care to try it, love?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Atuy playfully dips her finger again,\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "mimicking Kuon and bringing it to my mouth.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Do you really have to...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Don't be so modest!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Mmmff...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "She'll probably just shove it in my mouth no\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "matter what I say at this point. Ah, well.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "I steel myself and eat off of Atuy's\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "outstretched finger.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Mm, that IS pretty good.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Hee hee, right?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "It has that rich, milky flavor balancing out\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "the rest, bringing a smile to everyone who\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "tries it...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "If I were to give this a name... Well, let's\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "see. It's made by evaporating the water in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "milk.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "So, if it's condensed milk...\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Hm.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Kondens...?",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Rulutieh looks at me, puzzled. Maybe it's an\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "unfamiliar term.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Sure, kondens. We can call it that.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Kondens... a mysterious name for a mysterious\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "flavor.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Created another notorious sweet to be the pride\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "of the capital, huh, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Looks like... And this stuff will actually keep,\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "so it would make a good gift to other cities,\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "too.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Ah, it won't go bad? That's good.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "If only you stayed in the kitchen instead of\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "lazing about. You'd be of much greater use to\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "the empire.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Eh, I'm sure it'll line all the stores shelves'\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "soon enough. I'd rather be eating than making\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "it.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "With that, I reach for the pot to take some\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "more of the kondens, but...",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Hm.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "It's still way too hot. I'm surprised Kuon and\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Atuy could just stick their fingers right into\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "it.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Rulutieh seems to notice me hesitating in front\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "of the pot and blushes...",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Making up her mind, she holds out her hand to\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "me.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "U-Um, I mean--i-if you'd like...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Huh? O-Oh...",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "I falter for just a moment, but decide to accept\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "her offer and eat...",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "This stuff tastes a little different each time\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "I eat it off of someone else's fingers.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "I take a glance to the side as I eat from\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Rulutieh's hand...",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Everyone else in the room is looking at us.\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Oh, boy.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "I decided to pretend not to notice.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Several days later...",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Phew. What a day.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "All you did was watch us work from the back.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Look, I had a lot on my mind.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Genius though you may be with confectionaries,\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "you are a lazy bum when it comes to your real\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "job.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Hey, you know what they say. The right man for\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "the right job.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Why do I get the feeling you are misusing that\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "phrase?",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Nekone sounds exasperated with me, but her mood\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "seems to recover quickly.",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Ah, well. At least there's one thing you've\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "done I can appreciate.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "I have something to look forward to treating\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "myself to after work, now.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Nekone happily opens the door as she says this,\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "full of anticipation, to find--",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "An outrage! This is an outrage!\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Tantamount to treason!",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Y-Your Highness?",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "How dare you keep something so wonderful a\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "secret from me?",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Anju paces back and forth, eating greedily from\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "a small jar in her arms.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Y-You--I was saving that!!",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Nekone immediately pounces on the jar, trying\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "to wrest it away from Anju.",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Bwah!?",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Is that... from Nekone's stash of kondens?\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "How did Anju get into it?",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Give it back!",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "I appreciate your hospitality. Perhaps I'll even\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "overlook your tardiness in light of this!",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Imperial princess you may be, but that does not\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "give you the right to take what is not yours!",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Bah. It will find its way to my belly one way\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "or another. What does it matter if I take it\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "now?",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "They shout without listening to a word the other\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "has to say, tugging on the jar...",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Hey, easy--If you keep that up it's gonna--",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Nekone & Anju",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Ah!",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "The jar flies free of Anju's grasp and tips,\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "spilling its contents all over both of them.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Ewww.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "I tried to warn you.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "What happened here?",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Kuon arrives to find the mess, laughing to\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "herself.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Were you two fighting over that little jar of\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "kondens? You could have just asked. I have more.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Kuon's been making it for herself without\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "telling us?",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "Heh. Judging by the look of things, I guess\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "it's pretty popular.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "As Kuon takes in the scene of the fight, her\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "eyes settle on Anju, covered in kondens.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "That's it! If I advertise that the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "princess loves it, it's sure to fetch a high\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "price.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Kuon grins, pleased with herself, just as she\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "had after we created that first batch of Rulu...",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "It doesn't look like there's going to be an end\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "to this chaos any time soon.",
+   "pt": ""
+  }
+ ]
+}

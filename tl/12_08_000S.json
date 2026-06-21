@@ -1,0 +1,705 @@
+{
+ "file": "12_08_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "It was around here, right?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Villager",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Y-Yeah... Yeah, no doubt about it.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "The injured man's voice trembles, visions of\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "yesterday's encounter no doubt returning to his\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "mind.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "From the look of things, there don't seem to be any\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "gigiri nearby...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "All right. Everyone take a breather while we hash\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "out our strategy.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "At Ukon's command, his men break rank to take a\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "rest, sitting down and drinking from their flasks.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Maroro, I'll leave the briefing to you.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Unnhhh...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Despite Ukon's prompting, Maroro remains face-down\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "on the ground, flat on his belly and groaning.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Good grief. All right, I'll do it. This really\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "isn't my strong suit, y'know...",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Ukon sighs and steps up beside a large, folded net\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "in the bed of the cart, patting it pointedly.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "All right, before anything else, we're gonna lay\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "out this net. And then...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "He knocks on a large container next to the net.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "We'll pour this stew of rotten meat over the whole\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "thing.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Urgh. I was wondering what the cart's cargo was.\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "So that's what was in there...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Good thing that didn't spill on the journey up\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "here. Yikes.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Seems like rotting meat's their favorite. If all\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "goes as planned, it'll lure the gigiri in the area.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Once they step on the net, it'll tangle their legs\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "and immobilize them.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "So, they're going to use a trap to eliminate them...\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "But...?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "No, no, that's not going to work. Those monsters'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "tear through that flimsy net like it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Then Maroro'll hit 'em with a big one, and we'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "stationed at the perimeter to catch any stragglers.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Those gigiri are no match for us!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Ukon grins, and his company lets out a collective\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "laugh.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Is it... really gonna be that simple? Is that net\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "strong enough?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "I don't think those creatures are gonna be taken\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "care of that easily.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Still anxious, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Ah, well... I just can't help but think the trap\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "should be... sturdier. Among other stuff.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Stop being such a worrywart. Even if they're on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "bigger side for gigiri, it should be just fine.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "You say that, but I'm having a vision of everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "collapsing and our party scattering...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Ukon's Cohort",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "C'mon, kid, you don't gotta worry about that stuff.\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Relax a little.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Ukon's Cohort",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Yeah! We've done extermination jobs like this\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "before. Gigiri aren't a big deal.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "See? Don't worry so much.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "He's right about one thing, though. Let's not be\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "careless. Nobody let your guard down.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "And don't even think about getting hurt on purpose\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "just so you can get treated by missy here.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "I catch anyone doing that, I'm halving your pay.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Oops! Caught us red-handed!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Ukon's Cohorts",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Ahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "The sound of jovial laughter rings through the\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "clearing.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "I catch snatches of conversation about how being\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "treated by Kuon would make it worth the pay hit...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Kuon smiles vaguely, but she seems troubled more\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "than anything else.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Everyone's calm and composed--even relaxed. I guess\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "the gigiri really aren't so big a problem...?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "If that's the case, these guys' physical abilities\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "must be beyond belief...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "God. I'm starting to understand what Kuon meant\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "when she said she was worried I'd just die by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "roadside, left to my own devices out here.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Is something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "...It's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Haku, are you nervous?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "No, not... really.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "I'm lying, of course. Just the memory of the gigiri\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "is enough to make me shudder in fear.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "I'm not like these guys. For me, it'd be stranger\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "NOT to be nervous going up against that beast...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Haku.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Kuon smiles at me.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "...You don't have to be like them, you know.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "You have other talents that you should be proud of.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Am I wrong?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "...You think so?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Mhm. I do.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Kuon's smile relieves my worries for some reason...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "...Guess you're right.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Besides, with luck like yours? You might die by\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "the roadside some day, but you'll survive a scrape\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "or two before then.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Hey, now.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "...I must have looked pretty worried for her to\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "have cracked a joke like that.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "I guess she's right, though. I don't have to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "like those guys, so I shouldn't waste time worrying.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "If the gap between me and the others is so dramatic,\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "I'm not sure I care that much any more.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Ah heh heh.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "What, is there something on my face?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Oh, no, I just... You seem to be feeling better.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "I think you'll be just fine.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Oh, right--I was gonna give this to you.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Kuon proffers a slender object...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "What's this?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "A metal fan...? Is this that thing they call a\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "\"tessen\"?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Even though it's made of metal, I can tell the\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "grip's been worn down from long use...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "I'd rather you have a weapon to defend yourself\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "with, so go ahead and use that if you get cornered.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "I appreciate it, but this looks like an heirloom.\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Isn't this something precious to you?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Even though it's been well-used, it's also been\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "well-kept, polished and buffed free of any rust.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "It's probably been maintained regularly.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "I'm only lending it to you. I'll want it back\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "eventually, all right?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "All right.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "\"Eventually,\" huh.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "I tightly clench Kuon's metal fan in my hand...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "It's my first time holding it, but somehow, it\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "feels like it fits in my palm with perfect comfort.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "...And I can't help but wonder... If those stains\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "on the blade aren't rust, then...?",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,1320 @@
+{
+ "file": "15_02_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "All right, let's get to it.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "No sooner than we return to the inn does Kuon\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "lay claim to a section of the room, saying\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "that.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Why...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "I hold my head in my hands, taking in the state\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "of the room. Kuon and Nekone stand at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "ready...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Have some tea.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "...While Rulutieh serves tea and cakes, as ever.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Is it really OK for a princess to be doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "stuff like this...? As long as she's happy,\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "I guess.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "So, what are we going to do? Like, in general,\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "from here on out? I'm at a loss for how to\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "proceed.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Didn't Kuon say we were gonna give the job hunt\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "a rest for a bit? And now I'm back to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "grindstone...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Don't worry about that. For now, we're going\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "to focus on turning you into our group's\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "\"face.\"",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "...Face.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Would you prefer \"representative\" instead?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "We need a face, considering the kinds of things\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "we'll be doing. Someone who can be our Ukon.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Oh, no, I get that much. I just... don't know\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "what's really expected of me, if I'm gonna be\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "that guy.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "It's not complicated. You just have to...\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "well, represent us. Project our group's\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "attitude.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Eh, I guess that's not so bad...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Seems easy enough, if that's all.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "But representing the whole group, huh...\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Wouldn't you be a better choice for that,\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "You think? Someone popular and well-liked\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "would be best, which is why I think you'd be\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "suited to it.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "I-I see. Well, when you put it like that,\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I guess I have no choice...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "So Haku will be our face, and... If we're\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "emulating Ukon, we're going to need to do\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "recruiting.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Yeah, he's got, what--more than twenty men?\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "The four of us won't really cut it.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "My dear brother indicated to me he handpicked\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "each of those twenty. All are men who showed\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "promise.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Well, about that. I'd like to start with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "smaller, trustworthy group--do stuff on our\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "own to start.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Just us...?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Won't that be making things unnecessarily\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "difficult for ourselves?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Ahaha, well, um. We don't exactly have... money.\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "To recruit new comrades, I mean.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "What? Wait a second, didn't we just get, like,\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "a HEAP of cash?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Mm, we did, but... I used it up to arrange a\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "long-term contract with the inn so we can use\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "these rooms.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "...Huh? What do you mean, \"used it up\"?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "We need a base of operations. The contract\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "includes rooms for everyone, at the very\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "least.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Wait, wait. I understand we need a base, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "we can't do much with it if you spend\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "ALL OUR MONEY.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "It won't be a problem. I wasn't planning on\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "hiring any outside contractors to begin with.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "...Why?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Based on what Ukon told us, a small,\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "inconspicuous group can move without\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "attracting attention.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "In which case, I think keeping our numbers low\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "would be best.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "And how did you arrive at that conclusion...?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Even though Ukon hired us to act as his\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "counterparts, I don't think he intends to stop\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "working fully.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "I suspect he'll continue working just enough\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "to keep attention off of OUR work.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "In which case, we can pass jobs that require\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "manpower to him, and take more delicate ones\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "ourselves.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "That way, we won't be as likely to be hindered\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "by others.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Hindered?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "You noticed, then.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "I couldn't help but notice. One of the Twin\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Shields struggling to drum up funds stinks of\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "foul play.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Does your brother have enemies who would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "out to sabotage him?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Our family was low-ranked, noble only in\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "title--so his rise to Imperial Guard was\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "unprecedented.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "On top of that, he's well-liked and the Mikado's\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "confidant. Older titled families must resent\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "him.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Yes. We must remain vigilant of conspiracies\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "against our house at all times. Discretion is\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "paramount.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Is that why you refer to yourself as \"Ukon's\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "younger sister, instead of...?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "...Just so.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "So even a superpower like Yamato has its\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "conniving underbelly... or perhaps that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "natural for nobles.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "I know the old imperial courts were rife with\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "intrigue, but even Oshtor has it rough...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "I'm not really sure I understand, but I take it\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "that means things won't exactly go smoothly?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Um, dear sister...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Ah heh heh. I have to thank you, really,\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Nekone. You've pulled us into something\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "interesting.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Eh...?",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Right?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Dear sister...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Well, I guess Kuon WOULD say something like\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "that.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "That's fine and all, but even if a \"small\" group\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "is our goal, isn't just us four... TOO small?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I understand we don't have any kind of budget\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "now, but we're still going to need more\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "people.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Hrm. I suppose if there's no other choice...\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "I can dip into the secret savings.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Oh? We have some money, after all?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Thank you, dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Oh, no, thank Haku. It's his money, after all.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "WHAT?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Hey, hey, wait, what do you mean it's my--",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "You heard me. It WAS your pay from the gigiri\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "hunt. I was planning on saving it for you, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "now...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "What do you mean WAS?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Well, you're our leader, after all.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "I-If that's the case, then I qui--",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Kuon stops me, indicating the others with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "furtive point.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "I see. I misjudged you, Haku.\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Your selflessness is commendable.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Hurk...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Great. If I refuse now, I'll look like the\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "bad guy...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Now, if we're using Haku's secret savings, all\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "we have to do is FIND someone to hire.\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Nekone, do y--{W510}Hm?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Kuon turns her gaze to the side. There, in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "corner, sits Maroro--who'd come in without us\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "noticing.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "What are you doing, Maro? Come over here and\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "join us.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Oho? Master Haku, how my heart singeth, to hear\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "thee call me \"Maro!\" O, what joy!",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "What's he getting so worked up about?\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "It's just a nickname...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "But lo! Master Haku. Words that speak of thy\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "plight have reached mine ears, in assured\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "secrecy.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Sorry, run that by me again?\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "What did you hear?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Why, Lord Osht--ah, rather, Master Ukon's\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "request! The duty milord hath laid at thy\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "feet.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Oh, right. I forgot Maroro was in on that.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Speak now, speak! Art thou perhaps in need of\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "counsel? Wisdom? Hold not thy tongue, for Maro\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "is here!",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "*Glance, glance, glance--*",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "What's he looking around all shiftily like that\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "for...?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "There isn't anything troub--wait.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "We're shorthanded... And Maroro has his\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "magecraft, on top of being a scholar.\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "I get it now.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "A talented mage would be quite the acquisition\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "for our group...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Hey, Maro.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Wh-What dost thou desire of me?",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "If it's OK with you, would you like to help us?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "I-In what capacity, pray tell?",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Well, Ukon asked us to work for him, but we're\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "really shorthanded.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "We're looking for... comrades? At least, that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "the word Kuon used. We could use your help,\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "basically.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "What's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Heigh-ho!",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "F-F-Forsooth, what choice in the matter have I?\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "A friend hath need of Maroro's aid, and so he\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "aideth!",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "So be it! Thou mayst leave all in Maroro's\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "capable hands.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Is that so?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Uh... Um. Not to rain on anyone's parade, but I\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "don't think we can have you do that.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Wh-Wherefore dost thou speak such cruelties?",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "I fear we cannot have you as our comrade,\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Maroro.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "D-Dost thou revile me so?",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "M-Mistress Nekone? Pray hold thine silence no\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "more--",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "It's because you're an imperial scholar, Maroro.\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "That's why we can't bring you onboard.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Mine erudition is to blame? What piffle is\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "this? A scholar doth make for a fine asset,\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "surely.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "And that's exactly why.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "If we took you in, we'd have to pay you for\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "the services you'd provide us.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Being an imperial scholar, your commission is\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "just too high. Far outside our available budget.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "What? He gets paid that highly?",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "B-But...",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "I-I see. Mayhaps thou couldst take me as... a\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "friend? Naught more?",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Verily, a rate of recompense rightly reduce'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "is no sticking point for service unto a friend.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "...We can't do that, either.",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Zounds!",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "It would be all kinds of messy if we reduced\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "your pay on the basis of friendship.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "And if we lower a scholar's wages, then everyone\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "else's would need to be slashed to be fair, too.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Urk. That... I...",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "What then of milady Nekone, milady Rulutieh?\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "A scholar of philosophy, surely, doth command\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "far more a--",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "I, ah... I'm j-just here to learn, so...",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "...I am also a student. ",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "What's this?",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "I am still a student, not yet a proper scholar.\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Your insinuations scathe me, o great sage\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Maroro.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Gah! No, prithee--I meant naught in the way of\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "offense, milady--",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Well, Nekone and Rulutieh are here as\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "assistants, in any case.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "It'd be great to have someone with your skills\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "along, but paying you fairly is prohibitive at\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "best.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Alack...",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Maroro withers in disappointment.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "We can't have Maro, huh?\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "That's a shame...",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "...Which means our problem of the day is still\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "finding potential hirees, and doing so\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "discreetly.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "That's about the shape of it. Nothing to do\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "but keep an eye out for good candidates for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "while.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Calling this a rocky start would be putting it\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "mildly...",
+   "pt": ""
+  }
+ ]
+}

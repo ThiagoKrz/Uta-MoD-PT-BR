@@ -1,0 +1,385 @@
+{
+ "file": "12_02_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "After I wash up and groom myself, I head downstairs\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "for breakfast.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Kuon and I spot each other, and she smiles, waving\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "me over. I raise my hand as I approach...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Oh, boy. This again.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "This is... breakfast...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Not nearly as much food is laid out as last night,\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "but the amount is still ludicrously excessive.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Is it not enough?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "You didn't seem like you had a big appetite, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "I went a little light...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "N-No, this is plenty.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "In fact, by no stretch of the imagination is this\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "\"not enough.\"",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "All right, then! Let's eat.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "I hold the soup bowl in front of myself and take\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "an experimental sip...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Stewed vegetables and fish...? Seasoned pretty well,\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "too. Not bad at all.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "And I'm starting to warm up the more I drink...\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Huh, and I can feel my appetite growing, too?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Here, this is yours.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Kuon stacks up more of those amam rolls, busily\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "wrapping the food on her plate.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "I appreciate her thoughtfulness, but even with an\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "appetite, I can only eat so much in the morning...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "*Hromf, munch, munch*...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "...not that the time of day seems to have any impact\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "on Kuon's appetite.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Ah, Ma'am, could I ask you something?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Hm? You called?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Yes. I was wondering if you have any work available?\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Whatever's simplest will do.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Let me see, now...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "The innkeeper sets down her tray and pulls out a\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "dog-eared notebook, flipping through its pages.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "There's help needed, hm... cutting stones at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "quarry, and hauling fresh lumber. How's that sound?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Kuon gives me a sidelong look.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Uhm... If you have any work that doesn't require\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "physical strength, that would be best.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "No hard labor, nothing requiring strength... Hm.\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "What about milling flour?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "The amam you carried to the mill the other night\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "needs grinding. That doesn't really require brawn.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "That sounds perfect.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Kuon claps her hands excitedly.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "So you'll take the job?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Yes, that should be fine... I think?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Kuon looks over at me again.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Urgh. Not more of this...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "*Sigh*... It's quite troublesome. We usually would\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "just use the waterwheel, but it's broken right now.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Can't you fix it?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "I'd love to, but it's impossible. Hardly anyone out\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "here can tinker with machinery like that who really\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "knows what they're doing.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "We've sent for an engineer from the capital to have\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "a look, but no one will agree to come out this far\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "for one measly waterwheel.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Seems like she's just forging ahead and negotiating\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "the work without me...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "From the sound of things, she's probably going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "make me do this one, too.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Agh. I reject, I renounce, I REFUSE this \"work\"...",
+   "pt": ""
+  }
+ ]
+}

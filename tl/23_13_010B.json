@@ -1,0 +1,1195 @@
+{
+ "file": "23_13_010B.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Breathing and heart rates stable.\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "They are incapacitated.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "They're good...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "So this is what fighting Tuskur soldiers is\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "like... They're well-trained.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Everyone held to my orders not to kill anyone,\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "but we can't keep holding back at this rate.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "If we'd even made one mistake, it probably\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "would have meant death...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Not bad. Looks like the wind's shiftin' in our\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "favor.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "All right. Let's do this just like we planned.\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Ready, Jachdwalt?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Sure thing. If you're trustin' me with this,\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "'least I can do is make good on that.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Haku, we need to hurry. We haven't got much\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "time left.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Kuon, I understand we can't lollygag, but I\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "think you're getting too anxious about this.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Haku--Everyone else, too. You're all failing\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "to understand me.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Understand what?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "I'm worried for my country, sure, but I'm much\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "more worried about all of you.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "What do you mean, much MORE worried...?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Haku, do you really think Yamato can win this\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "war?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Huh? I mean... Things aren't looking too hot\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "right now, maybe, but I think they can pull it\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "off.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I'm fairly sure Yamato's not going to \"pull it\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "off.\"",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "In fact, I'm certain that Yamato is going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "lose this war.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "D-Dear sister...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Hold on. What do you mean, you're certain?\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "You know they have Munechika, right? The\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Akuruturuka?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Sure, Tuskur is a force to be reckoned with,\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "but I wouldn't count Yamato out just yet.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "I'm sure you've noticed, Haku. The Tuskur army\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "could annihilate Yamato's if they wanted to.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "But Tuskur's been holding back on taking the\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "offensive.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "She's right. Even with Yamato's forces isolated\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "and weakened, they haven't made a focused attack\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "yet.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "If they really intended to take the offensive,\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "they had a chance to take that fortress...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "But couldn't the same thing be said for the\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Yamatans? If they had their full strength...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "That's not it, Haku. It's not that Yamato wasn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "fighting at its full potential--it wasn't being\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "ALLOWED.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Nobody in the Yamato army noticed how they were\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "slowly tying the noose around their own necks.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Whittling down their numbers, holding out false\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "hope of victory until the point of no return...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "It's a tactic that a certain mononofu of Tuskur\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "excels at.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "And if I had to guess... I'd say that person is\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "here. Right now.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "\"That person\"?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Lady Munechika, we've received no word of\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "movement from Lord Dekopompo's forces.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "...It matters not. I did not intend to rely on\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "him for this plan, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Sound the retreat. We will fall back and regroup\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "outside of their range.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Understood!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "My soldiers are highly experienced in the arts\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "of war, and yet this fortress eludes my grasp...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "I must admit that I've underestimated the\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "enemy's strength.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "And this knot of foreboding in my chest...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "I worry that we're entrenching ourselves far\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "too deep.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Please be careful, Lord Haku. It may be that\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "we are already--",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Lady Munechika, the gates!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "The gates... Are they launching a\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "counteroffensive? But that sacrifices their\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "advantage...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "And if I had to guess... I'd say that person is\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "here. Right now.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Are they so conceited as to throw away their\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "high ground, or...? No. No, that is not it.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "...I see. We finally meet, you and I.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "When the perfect opportunity arrives, he'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "show himself on the battlefield--",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Ironic. At the moment I least wish to face him,\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "the man I've been waiting for finally appears.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Kuon & Munechika",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "The Warmaster of Tuskur, Benawi!",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "The Warmaster of Tuskur...?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Benawi's lieutenant is probably on the field,\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "too. He craves battle above all el--",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Oh, man. Took you long enough to show up,\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "didn't it?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Crap, there were still enemies around--",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "And here I was, waiting all patiently for you\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "to try and retake those stolen supplies...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "It... can't be...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "But man, FLYING up? Even the chief wasn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "expecting that one.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "This guy's... Everyone, stand back. This\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "could get ugly in a hurry.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Huh? What do you mean, ugly?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Oooh...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "I'll be damned! Who could've expected it?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "I thought you were busy making a mess across the\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "sea. What brings you back here...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "...my lady?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Kurou...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Dear sister, is that...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Does... this guy know Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "No, don't focus on that. He said something else.\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Something about expecting an attack from us?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "And fraternizing with the enemy, too! Is someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "having her little rebellious phase?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Oh, but how time flies...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Kurou... I...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Come, now, don't make that face. You know the\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "score. You've got it all figured out, right?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "We all go through this when we're young.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Oh, I know. Could it be you're thinking of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "as your grand betrayal? Tearing it all down?",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Heh. But that's not quite true, now, is it?",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "As if a pup going on the rampage is going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "hurt anyone. A little nibble at the ankle,\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "nothing more.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "I suppose it's your right as a child to see the\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "world as you please. Go on, then, pup. Rage!",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Kurou, is that what you think? That I'm treating\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "all this as a childish game?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "It isn't?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "...Nngh.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Do you have ANY idea how I've agonized over\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "all this?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "And you have the gall to call it a game...?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Miss Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Ahahahaha! \"Agonized,\" was it? A little trifle\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "like this was all it took to make your resolve\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "waver?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "In that case--",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Eep!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Nekone, stay behind me--",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "I think your resolve's just a touch weak,\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "wouldn't you agree, my lady?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Nothing like the kind of resolve it takes\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "to stand on the battlefield!",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "No matter who they are, if they stand against\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "you on the field--You cut them down and\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "press on!",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Even if it's your countryman. Your loving\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "parent. Even your child!",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Even if that person is the beloved treasure of\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "your sworn liege--",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "You cut them down!",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "THAT'S what it means to have resolve!",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "I'd appreciate it if you didn't push your\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "warped ideals on me.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "D-Dear sister... This man is...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "It's all right, Nekone. I'll protect you.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "♪~!",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Cocopo...\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Cocopo?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Why so surprised? This is what it means to stand\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "on opposite sides of a war.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "If you've just come to chat, that's one thing.\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Otherwise, I can hardly let you skip merrily\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "off, can I?",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Especially if you want to play with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "grownups. Or is this all a game, after all?",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "If that's the case, I can just close my eyes\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "and pretend I didn't see anything, if it\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "pleases you.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "So, what's it going to be?",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "If we turn back now, he'll let us off the hook...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "How very kind of him... Condescending bastard.\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "We didn't come this far just to back down.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Still, he feels different from the ones we just\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "fought...",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Kuon's been on-edge since he showed up.\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "He's definitely not an ordinary soldier.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Not to mention how anxious she's been... She's\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "been worried about running into this guy.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "What should we do? Take the chance, or fall\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "back?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "What's the matter? If you're not in a\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "decision making mood, I can speed things up\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "for you.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Ahaha... Hee hee hee...",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Ahahaha... AHAHAHAHA--!!",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Shit. Shit! Atuy, STOP!",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Whup.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "♪! ♪♪♪~!!!",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Aha!",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "C-Cocopo!?",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Both of you! With me!",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Hup, hup, aaand hup--",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Nngh. All right, if that's how you wish to play\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "it--",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Wh--!?",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Not bad. Not bad at all. You were VERY close.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Here! You can have this back.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Gah!",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "And these, too!",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Ah!",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Hee hee...",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Well, aren't you a feisty little thing?",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Tch... Damn it. We'll force our way past him!\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Jachdwalt!",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Here, boss.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Uruuru, Saraana. Keep your guards up.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Acknowledged.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Kuon--",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "...I'm... I'm fine. I've already made up my mind.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Oho?",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "You, boy. You're...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Ahaha, I see.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "This just keeps getting better!",
+   "pt": ""
+  }
+ ]
+}

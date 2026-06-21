@@ -1,0 +1,850 @@
+{
+ "file": "30_09_400C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Nrrgh... hah.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Is this... blood...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "They managed to... wound me?\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "To bleed me... my own blood...?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "...Very well. You are a worthy opponent.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Here it comes--",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "I was not expecting that you would be able to\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "harm me... I commend you.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Then here is your reward!!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Witness the full extent of my power!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Akuruka! Feast thou upon my soul, and bestow\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "upon me thy strength!!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "ORRRRRRRRRAAAAAAAAGGHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "WRRRRAAAAAAAAAAAAGGGHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Kuon!!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "I won't let you!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Nggh!?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "He's stopped in his tracks--",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Uruuru! Saraana!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "①{W12}⑧{W12}...{W12}②{W12}⑥{W12}③{W12}⑤{W12}...{W12}④{W12}⑦{W12}...{W12}\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "To the heroes of eld, from whose blood we\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "arose, we bow our heads.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "⑨{W12}⑩{W12}...{W12}③{W12}④{W12}...{W12}②{W12}⑧{W12}...{W12}...{W12}\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "We plead your benevolence, your deliverance,\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "your protection.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "⑤{W12}⑧{W12}...{W12}⑥{W12}②{W12}⑦...{W12}⑩{W12}②{W12}①{W12}\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Let your power unmasked ward all evils.\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Grant us the peace and harmony that knows no end.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Ghhh... nghh...\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "GHAAAAAAAAHHHHHHH!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "What... is...?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Where there is a collar, so too there is\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "a leash.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Did you truly believe the Akuruka would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "given freely without a way to control the\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "raging beast?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "You two... Of course... You are that woman's...!\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "The GALL! So you were waiting for this,\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "the whole time!",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "But I... I will not be stopped by such tricks...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "We will not let you.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Ngh.... NRRRRRRRRGGHH!!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Gh... agh...!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Huh? What's wrong, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "N-No, it's nothing... Just feeling a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "dizzy.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "If you say so...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "It seems to work through a different system...\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "but this is definitely...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "The Ohn Riyaak!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Ugh... gah...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "A-Are you sure you're OK?\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "You're turning pale!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I'll... be fine... More importantly...\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Now's our chance...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "We have to act, now!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Y-Yeah... got it! Come on, everyone!",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Got it! Better put your back into this one,\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Kiwru!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Right!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Time to end this! On my mark, Ougi!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Ready when you are.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Hrrrryaaaaaah!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Rrraaaaah!!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Take this!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Haaaaaaaaaah!!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "NGH...! N-NGHUUOOOOGH!!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Atuy, now!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "AhahahaHAHAHAHAHAHAHA!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Nghuuurrghh...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Hiyaaaaaaaaaaaaah!!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "And now... it's over.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "We... did it?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Hmph... Heh heh...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Is that... truly your best?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Impossible... After taking so many hits...?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Ngh...! Everyone, get back!",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "You believed that would suffice...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Do not INSULT ME!!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Everyone, GET DOWN!!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Guh... hahh... You guys... OK?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Y-Yes... I'm fine... Nekone, are you all right?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Only thanks to your shielding me, dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Perfectly fine over here!",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "...A touch close for comfort.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "A bit TOO close, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Well, that's worrying...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "What in the world was that...?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Ngh...ah...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Uruuru! Saraana!",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Wh-Where is Her Highness--",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Ngh... She is... safe. She has merely fallen\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "unconscious.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "D-Dear brother!",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Do not worry for me. Above all else, do not\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "lower your guard. This is far from over...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "FOOLS...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "We couldn't do... anything...?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "DID YOU TRULY THINK YOU COULD SEAL ME?\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "YOU, WHO LACKED THE STRENGTH EVEN TO\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "BREATHE?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Nnngh...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Urgh... I knew I was pushing the two of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "too hard.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Now he's at full power... and escape is\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "probably out of the question.\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "This might be it for us...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "What do we do...? I've got no more cards up\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "my sleeve...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "It's not over, Haku. It is too early yet to\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "give up. Mark Vurai closely.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "The form that he is in now...\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "His powers are still incomplete!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "The sealing has had a definite effect on him,\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "at least. And if that is true--",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "DO YOU BELIEVE YOU CAN STILL OPPOSE ME?\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "YOU CAN BARELY STAND--",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "RRGH... Y-YOU...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "That's enough! Stop! You can't take--",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "GRRAAAAGH... CEASE THIS FUTILE STRUGGLING!",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "You two...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Haku... stand up.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Haku... if you falter now, then their efforts\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "will all be for nothing.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "You guys... still got this, right?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Th-This is nothing.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Hah... who do you think I am?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "If my dear sister remains in the fight,\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "then you shall have my sword until the end.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "W-We won't let you fight alone, Sir Haku...\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Right, Cocopo?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "♪♪! ♪♪♪♪♪♪!!",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Gotta make sure to finish him off good and\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "proper this time.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "My mind was made up long ago!",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "No need to ask me. Doesn't look like we got\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "much of a choice anymore, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I leave the rest... to you.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Let's go, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Yeah!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "HAH... HAHAHAHA... I SEE.\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "AND STILL YOU STAND.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "ALLOW ME TO APOLOGIZE... IT SEEMS I HAVE\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "TRULY MISJUDGED YOU.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "AND ALLOW ME TO GIVE YOU YOUR DUE PRAISE.\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "YOU ARE WARRIORS WORTHY OF STANDING AS MY\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "ENEMY.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "VALOR FOR VALOR, I SHALL REPAY YOU IN KIND!\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "RELISH YOUR FORTUNE, THAT YOU NOW EXPERIENCE\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "MY TRUE POWER!",
+   "pt": ""
+  }
+ ]
+}

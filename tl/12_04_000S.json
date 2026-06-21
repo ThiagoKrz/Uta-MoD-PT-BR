@@ -1,0 +1,2800 @@
+{
+ "file": "12_04_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Gah. I thought for sure my skull was gonna crack...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Once Kuon finally releases me, I return to the inn,\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "where a commotion seems to be brewing.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Huh? What's with this crowd?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Doesn't seem like they're from around here...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "They look like they've been on the road for a while.\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Most of them are well-armed, too...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "So he... Explain again? He switched the, ah. Gears?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Right. You'll only be able to use one of them at\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "a time, but the machinery is in working order now.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "I work my way through the crowd of newcomers to find\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Kuon at the innkeeper's desk.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "She left me behind to suffer her \"little punishment,\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "and seems to have struck up a conversation in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "meantime.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "I'm not too sure I understand, but I guess as long\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "as the mill's working...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Everyone'll be glad to hear we don't have to hand\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "mill everything anymore. Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "That mill was a gift to us from the great Mikado\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "himself, you see...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "It would have been heartbreaking if we were never\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "able to use it again.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "The great Mikado?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Now, as for today's pay--I'll throw in a bonus for\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "fixing up the mill, shall I?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Yes! Talk about payoff. I guess I'm finally getting\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "a reward for good behavior.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "There's no telling what we might need the extra cash\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "for down the line. No point in refusing, either.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Oh, please, that's not necessary! Our fix is just\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "temporary. Save that money for a proper repairman.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Wh--Wait, what?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Oh, but that doesn't feel right... Please, take it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I insist.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Really, it's fine. Isn't that right, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Kuon seems to have noticed me, and turns to me with\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "a pleasant smile.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "W-Well, I don't really think--",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "See? Haku agrees. He doesn't really think a bonus\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "is necessary.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "What the hell? You've gotta be kidding me!",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Is that so? Well, aren't you two just the sweetest.\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "All right, if you say so...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "It's not as much as a bonus, but at least let me\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "make the best supper I can for you tonight.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Really? Thank you, ma'am! Your cooking is always\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "the best.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Oh, stop, you're making me blush! I just hope my\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "best lives up to your expectations.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "And of course she's going to eat a hellish amount\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "of food again. *Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Rugged Man",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Sorry to keep you waiting.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "As we continue speaking with the innkeeper, a man\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "suddenly enters and interrupts.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Ah, him. He looked to be the one in charge of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "group outside, as far as I could tell.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Rugged Man",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "I sent a message ahead, but I just wanted to make\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "sure you've got rooms for us all.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Ah, yes! I've been expecting your group. You've come\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "from far away, haven't you?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Rugged Man",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "We'll be here a few days. My men'll need food and\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "drink--ESPECIALLY drink. We'll pay, of course.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Even at a glance, I can tell this guy has some\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "serious muscles. A pretty impressive beard, too,\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "but he looks young underneath it.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Feels like the rough-and-brazen type. He doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "seem to give much thought to his appearance...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Rugged Man",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Huh. I'm guessing you two are guests here, too?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "That's correct. Nice to meet you, sir.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Rugged Man",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Same. Sorry if things get, uh, a little rowdy while\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "we're here.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "The stranger smiles and nods apologetically. He\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "seems like an honest, friendly sort, actually.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Here you are.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "The innkeeper hands him a stack of wooden room keys.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Rugged Man",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "That looks to be all of 'em. Thanks, ma'am.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Master Ukon! It pleaseth my heart to report my\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "belongings lay duly unpack'd, and await porters.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Another man enters the inn...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Snrrk--",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "I can't help but stifle a laugh, and I don't think\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "anyone else here will blame me for it.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Not after catching a look at this guy.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "His lanky figure, his ridiculously flashy robe,\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "those are both fine. The makeup I can't get over.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Ah. Well done.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "I am VERY tired, sir. Naught more now do I desire\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "than to nap erelong in restful repose!",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "\"Naught\"...?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Somehow, I manage to keep myself from laughing in\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "his ludicrous, painted face.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "God, I've never seen someone whose voice\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "matches his face so well. I can't BREATHE.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "I'm calling it now, his name is gonna be something\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "stupidly old-fashioned, like \"Maro--\"",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Really, Maroro? Seems like you get tired quicker\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "and quicker these days...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Pffffft!",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Maroro. His name is actually Maroro. Oh my God.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Get some exercise every now and then, huh? Stop\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "sitting behind your damn desk all day.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Prithee, time runneth but finite and my tasks are\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "legion. {W360}But soft! I behold a muse!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Maroro's face brightens as soon as he notices Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Fair, thy visage doth seem a bud on spring's cusp.\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Would that all could witness its blooming ere the\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "day arriveth!",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Wow. Ain't often I see you get worked up over a\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "girl, Maroro.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Hast thee no eyes to see, friend? Rare even amidst\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "the imperial capital's myriad beauties are such\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "visions of radiance.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Is this some kind of stunt to win my heart?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Alack, sweet lady! Prithee, I meant no such advance!\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Thy beauty hath simply captivated me.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Th-That is to say--ah, ahem! Pray ease thy\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "suspicions and grant me thy pardon. Maroro thou\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "mayst call me.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "If mine own eyes deceive me not as dear Master\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Ukon's do him, th'art our fellow guest in this\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "place of hospitality?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "On our company's behalf, I beg thee forgive our\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "unruliness anon. We seek benign revels only.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "It's fine, really. I wouldn't be so rude as to put\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "a stop to a good time.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Heh. That so? Glad to hear it.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "We aren't here to cause trouble. You'll barely\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "notice we're here.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "We oughta get back to unpacking the carts, though.\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "No better way to work up a thirst, eh?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "We beg your leave, sir and lady.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "With that, the two of them head outside.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "All right, you layabouts! Back to unloading.\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Then we feast!",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Ukon's Cohorts",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Yessir!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Ukon's men respond to his rallying cry in unison.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "And don't go causing trouble for the people around\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "here, you louts got that?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Ukon's Cohort",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Yessir!",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Sounds like a spirited bunch.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "I turn to Kuon, but she's fallen silent, eyes\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "lingering on the doorway.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Hm? Yes, they do seem... interesting. I'm curious\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "as to where they're from, I think.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "The guy who dresses like a clown and talks like an\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "old play would make anyone wonder.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Definitely. The way he talks and carries himself...\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "He's no ordinary person, is he?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "The makeup, the voice, the shamoji he's carrying...\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "I don't even know where to start with him.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Oh, you noticed too, huh? I'm actually a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "impressed, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "What're you talking about? Who wouldn't?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Ah, this is why I love to travel. I never would've\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "expected to meet someone like that on the road...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "So you're, uhm. Into guys like... that?",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Seriously? Guys who look like that?",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "I didn't mean it that way, but... I suppose I like\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "my men more like him, yes.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "I... I see...",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "I don't believe it. She really goes in for guys\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "like THAT...?",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Eh, to each their own, I guess. Hardly my place to\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "judge her for her tastes.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "But... Maybe I can use this to get on her good side.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "I see... thou preferest thine menfolk to talketh\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "liketh this... eth? Prithee! Verily!",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "...Why exactly are you talking like that, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Methought thou enjoyest men who speaketh so.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "What ails thee?",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Kuon just gives me a cold smile.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "My heart drops into my stomach, and I try to make\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "an escape--but her tail catches me like a lasso.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "W-Wait! Why--!?",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "*Krkkk--*",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "GaaaAAAHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Hey, you've barely touched your cup.\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Come on, drink!",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Hey, we're all out over here! Could you get us three\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "more bottles?",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "The inn's tavern-like dining hall is a lot livelier\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "than it was yesterday...",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "They're quite a spirited bunch, huh?",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "So it seems. I can't say I mind the atmosphere,\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "though.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Kuon pours herself a cup of sake, looking faintly...\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "nostalgic? It's hard to tell...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "So, Haku. I've been thinking about moving on from\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "here to the imperial capital. What do you think?",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "The imperial capital?",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Mhm. The only jobs we're likely to find for you here\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "are all manual labor, which you aren't fit for.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Suffice it to say, I don't think someone as weak as\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "you will survive out here for very long.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "You're a lost cause in brawn, but I think you have\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "the brains to make up for it!",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "The imperial capital would be just the place to find\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "work for someone with your skills.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Are you really doing all this just for my sake?",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Don't worry about it. I was planning on making for\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "the capital sooner or later, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "If you say so. I didn't even know this place HAD\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "a capital...",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Well, Yamato's made up of a lot of provinces, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "there are actually a few capitals.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "I'm not surprised it's hard for you to picture,\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "since all you've seen is this one little village.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "\"Yamato,\" eh...? I can't put my finger on why, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "the name does sound familiar.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "At any rate, my point is this; if we go to a proper\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "city, it might as well be the big one. The imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "capital.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "It's the seat of power for the Mikado, Yamato's\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "divine ruler. It's really--",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Eh, what's this? You kids planning on heading for\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "the capital?",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "One of the men at the next table suddenly turns\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "around to address us.",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "It's the guy from earlier...",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Hey, sorry to interrupt.",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Couldn't help but overhear you two talking about\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "my old stomping grounds.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "You're from the imperial capital, sir?",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Yeah. I'm out on a little errand right now, though.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "But hey, I haven't even introduced myself. I'm Ukon,\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "leader of this company.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "My name is Kuon. This is... I suppose you can call\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "him Haku.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Haku. We've been traveling together for a bit.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Kuon prompts me, and I keep my introduction simple.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Kuon and Haku, eh? Must be fate that we're all in\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "this inn together. Pleased to meet you.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Likewise.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Mmmashter Ukon, to whoooom dosht thou shpeak--?\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Ohoho, 'tish mmmmy LADY once again!",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Drunk already, Maroro? I don't mind you getting\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "sauced, but keep your nose out of trouble, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Whaaaaat? Prithee, MASHTER Ukon. I am but the\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "PICture of--hic!--stone sssshobriety.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Ha! Sorry, Maroro, but you're not fooling anyone.\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "You're as much of a lightweight as ever.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Bah! Mine is sssho keen a mind the Mikado HIMSHELF\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "doth recognizshe itsh luminance. A ssscholar am I,\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "lesht thou forget!",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Snnrrkk--*cough, cough*",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "I try to hold in my laughter as Maroro appears,\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "but it's no use.",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "I really should be prepared by now, but I can't help\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "it. This guy is just too damn funny.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Amazing...",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "If the Mikado appointed him, that means he passed\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "the harrowing Imperial Exam...",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "I don't get it. He passed a test? A really hard one?",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Hard enough that only one person every few years\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "does well enough to earn the imperial scholar rank.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Nyo ho ho ho ho HO! Thy wordsh do warm the very\\n",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "COCKLESH of my heart. Oh, go on, shweet paragon of\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "earthly beauty.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "If his rank is so lofty and impressive, then what\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "is he doing way out here in the boonies?",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Ho ho! Master Ukon himshelf SHEEKETH mine aid, shir,\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "worth fffivescore hands on shwords and more.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "What Maroro's trying to say is I brought him along\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "because he's a spellslinger. A damn good one, too.",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "It seems like you've placed your confidence in him.\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "I suppose one can expect as much from a scholar.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "Ho ho HO, forSHOOTH, such shtation cometh not from\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "idle lazinessh!",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "Nyo ho ho ho ho ho! Ha ha. Ha. Hoo...",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Maroro begins to laugh with pride...",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "...but ultimately hangs his head and sighs deeply.",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Forsooth, Maroro is naught but a foul sham.\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "A worthless fraud, unfit even to draw breath...",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "He begins to mutter and mumble something, then takes\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "an enormous draught from his cup.",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "H-Huh? Why's he depressed all of a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "*Sigh* This again. Maroro has some... problems. Best\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "if we leave him alone for now. He'll come around.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "So bizarre, for an imperial scholar to accompany an\\n",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "armed group so far outside the walls. What exactl--",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "A-Ah, uhm, never mind! Please forget I said\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "anything, sir.",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "...If you say so. It's not really anything we've\\n",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "gotta keep deadly secret, y'know.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "So, you two from overseas? I haven't seen clothes\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "like that around here before.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "Yes, sir. You could say I'm a... tourist?\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Just here for sightseeing, really.",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "Yeah, you don't look the \"traveling merchant\" type.\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "Tourist, eh? Wish I had time to sightsee.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Yamato's a peaceful empire, but it can be dangerous\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "for a noble lady like yourself.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Especially with only one bodyguard. You've got some\\n",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "serious guts, I'll give you that, missy.",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Ah, I'm sorry--I'm afraid you're mistaken. I'm no\\n",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "noble, sir.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "Eh? Oh, were you keeping it a secret? I should be\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "the one apologizin', then.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "A secret? What makes you say that?",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "Aw, come on, now. You talk and act like us common\\n",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "folk, sure...",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "But anyone with eyes can see you've got blue blood.\\n",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "And the education to match, too.",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "I bet you're from some high family, maybe a minor\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "princess. Am I close?",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "A princess? You flatter me. Or are YOU trying to\\n",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "win me over now, too?",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Ha! 'Course not. Just thinking out loud. I do that.",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "Well, then. I'll gladly take the compliment, sir.",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "I suppose it's a lot like how you're not just an\\n",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "ordinary sellsword, right?",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "Ha! Bwahahaha!!",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "Ahahahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "...Why do I feel so uncomfortable right now...?",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "Hey--",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "Unable to bear the uncomfortable tension between\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "Ukon and Kuon any longer, I begin to speak up, when--",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "Ma'am! We've got a problem!",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "The doors to the dining hall fly open, admitting\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "a panicked-looking man.",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "The talk in the hall dies quickly as he stumbles\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "in--and soon it's as quiet as the grave.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "What are you up in such a bluster about? We've got\\n",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "guests from out of town to mind, here.",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "That's not important right now, ma'am, please--!",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "The man runs up to the innkeeper and leans into\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "her ear, whispering.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "At first, the innkeeper had been smiling patiently,\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "but she pales as he speaks, expression hard.",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "They both seem pretty upset. Did something\\n",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "go wrong?",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "Kuon and Ukon have both gone dead silent, fixated on\\n",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "the innkeeper and the newcomer.",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "Oh... What should we do...? We don't have an\\n",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "apothecary in town right now...",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "Hey, miss. Is something the matter? Tell me what's\\n",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "up and I might be able to help.",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "Man lying down",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "Unh... urgh...",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "This...",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "A man writhes on the floor, his skin bloated and\\n",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "purplish in splotches, groaning in pain.",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "Another man struggles nearby, but he doesn't seem\\n",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "to be in as bad a condition--only his arm is purple.",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "So you were attacked by a group of gigiri on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "trail.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "N-Nngh... Yeah. The same road we always take.\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "A swarm of them just... appeared...",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "This guy tried to save the woptor that was being\\n",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "attacked, and they turned on him. And now, well...",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "I... I-I couldn't do anything, and more than that...",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "Hey. If you hadn't run, they wouldn't have been\\n",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "able to find him and bring him here in time.",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "Don't guilt yourself. If anything, praise yourself\\n",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "for making it back in one piece.",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "I... ghhk...",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "Hey, uh, Kuon? What's a gigiri?",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "It's a carnivorous insect with a segmented body.\\n",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "Lots of legs, hard carapace. Big, scissor-like jaws.",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "But... while they might bite, I've never heard of\\n",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "them attacking people unprovoked...",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "A... big insect... with a hard carapace and enormous\\n",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "jaws...?",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "Could it be...?",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "I was... probably also attacked by one of those.",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "You? But I didn't see a gigiri where I found you.",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "Ah, right. When Kuon saved me, the Tatari had\\n",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "already absorbed it.",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "I was attacked by one of those gigiri things before\\n",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "you came to my rescue.",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "I almost bit it, but the Tatari swallowed it and\\n",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "saved me in the nick of time.",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "Are you talking about the same one that was about\\n",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "to swallow YOU?",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "That's just like you, stumbling out of the frying\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "pan and into the fire. You're either REALLY unlucky\\n",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "or just lucky?",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "Wait, why is that \"like me\"?",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "What's with that look?",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "I mean, you're lucky in that you weren't bitten--\\n",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "Gigiri are highly venomous.",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "That's not what I--wait, venomous?",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Venom? Are these guys gonna be all right?",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "They'll probably pull through. The venom isn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "that potent, and highlanders like them tend to\\n",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "have a solid constitution.",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "It's only the type that paralyzes the infected\\n",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "host, anyway, so they're not in mortal danger.",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "That's good, at least...",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "So, yeah, you were definitely lucky. You wouldn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "have been able to escape if you'd been paralyzed.",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "...I'm pretty sure it would have split me in two\\n",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "before the venom could have any effect anyway.",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "Why aren't these guys being treated, though? You\\n",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "shouldn't just leave patients like that...",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "It may not be life-threatening, but I can't imagine\\n",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "being bitten up like that isn't painful.",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "Without a doubt, the swollen, purplish flesh around\\n",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "their wounds looks EXTREMELY painful.",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "They sucked out the venom, looks like, but their\\n",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "medicine ran out. The innkeeper lady's making more.",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "It's a rotten situation. The townsfolk say the\\n",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "attacks are so frequent, their stock is depleted.",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Seems they had a stroke of luck and got the\\n",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "ingredients for a new batch in just the other day.",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "I was gonna get advice from that big brain of\\n",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "Maroro's, but he's gone and drunk himself out cold.",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "Hhghk. Wh-Why...? We even burned insect-repelling\\n",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "incense, and they still came swarming...",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "I heard there'd been more injuries from these\\n",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "attacks, but geez. Entire swarms? Is it that bad?",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "They've b-been... happening more and more\\n",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "for... th-the last half a year or so...",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "B-But they've never attacked in swarms like they\\n",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "did today...",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "I've never heard of gigiri attacking people at all,\\n",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "let alone in organized groups.",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "Maybe some kind of outbreak...? Could be a real pain\\n",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "in the ass if we just leave them alone.",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "Urgh... g-gurgh--*cough, cough*",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "Hey, hang in there, all right? Is that damn medicine\\n",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "ready yet?",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "Can't you do anything, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "My medicines are more general-purpose. If there's\\n",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "a specific antivenom, it'll be much better.",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "And treating the swelling won't dispel the pain.\\n",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "Not immediately, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "Man lying down",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "Nngghh...",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "...But it looks like I have no choice. I didn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "want to use this, but...",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "Muttering that to herself, Kuon pulls a pair of\\n",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "small, round pills from her medicine pouch...",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "Now put this in your mouth, but don't swallow, OK?\\n",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "Just let it dissolve slowly.",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "Wh-What... is...?",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "It's an analgesic. It'll relieve your pain if you\\n",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "suck on it.",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "Th-Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "If you had something like that up your sleeve, why\\n",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "didn't you bust it out from the beginning?",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "It's for emergencies only. And just to warn you, it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "not the greatest-tasting stuff.",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "The wounded man regards the pill with trepidation\\n",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "at that, but boldly throws it into his mouth.",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "Did you hear what I said?",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "Kuon brings the second pill to the man lying down,\\n",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "holding it out to him.",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "Man lying down",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "Ah... nnhh...",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "Despite his pain, he seems to be conscious of his\\n",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "surroundings, for he also takes the pill obediently.",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "There. Those should help you feel better. You'll get\\n",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "some dizziness, but at least it's not pain.",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "Tense moments pass, and after a while, the men's\\n",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "faces lapse into peacefulness--just as Kuon said.",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "Their expressions, only just now wracked with pain,\\n",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "have softened significantly. Effective stuff...",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "Chyaaahhh!?",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "Within moments of me letting out a sigh of relief,\\n",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "the wounded man bolts upright, grinning widely.",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "Injured man",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "Kyeh HEH? Hyaaah!?",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "Whoa, what th--",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "Wh-What's going on? What's happening?",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "He laughs, head swiveling wildly, then falls to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "ground as if something inside him has snapped.",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "Man lying down",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "Ah... ahaha, any--anyohoHOHEE HEE!",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "The man already lying down begins drooling from his\\n",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "wide, dopey smile...",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "Then, he leaps to his feet and begins to dance\\n",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "listlessly.",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "Heavily injured man",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "Hooohh... hoo! Hmm, hmm, hmhmhm!",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "This... isn't normal, right? This could be serious\\n",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "trouble.",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "Oh, it's all right. The analgesic's concentration\\n",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "is pretty strong, so it's just affecting them a bit.",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "This is \"a bit\"?",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "Ukon and I share a look.",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "Silently, we each confirm the other's thoughts--\\n",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "This is nowhere near \"a bit.\"",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "Isn't it, uh... maybe working a little TOO well?",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "Mm. Like I said, it's for emergencies, so its\\n",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "effects are supposed to be powerful.",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "It was originally formulated to help grievously\\n",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "wounded soldiers fight through the pain in battle.",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "It has some addictive qualities, too, but it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "OK as long as it's not used frequently.\\n",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "Besides...",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "Look at them. Their pain is the last thing on their\\n",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "en": "minds.",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "en": "Kuon indicates the frantically dancing man and\\n",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "en": "smiles.",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "en": "I... suppose.",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "en": "Kuon's medicines are scary stuff...",
+   "pt": ""
+  }
+ ]
+}

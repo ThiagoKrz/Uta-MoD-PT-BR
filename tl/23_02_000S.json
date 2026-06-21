@@ -1,0 +1,910 @@
+{
+ "file": "23_02_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "The city's been filled with hustle and bustle\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "since early morning.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Today is the day Munechika and the others depart\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "for the invasion of Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "The court musicians, positioned along the main\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "gate, play a gallant and uplifting tune.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Soldiers decked out in extravagant parade armor\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "march in orderly rhythm to the music.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "The people of the city wave and cheer as they\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "watch the soldiers march past.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "All seem confident that Yamato will again be\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "victorious, and their eyes gleam with\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "excitement.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Dekopompo, whose army leads the march, nears\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "the gates leading out of the city.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "...And I see one man leave the procession,\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "running towards me with tears streaming down\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "his face.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "O, Master Haku!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Here, you can wipe your tears with this.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Wait, that's my--",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Oh, thou art too kind... *Pfflfflfflp*",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Egh, it's covered in snot now...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "You better get going again or they're gonna\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "leave you behind.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "F-Faith, I know this, but...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Alas, my crusade taketh me o'er the wide sea,\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "and already doth my heart grow heavy from our\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "parting...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Still, you're their tactician. You gotta keep\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "your chin up.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Aye, perhaps, but... in the heat of the war\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "past, all my efforts were for naught.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "I'faith, I... I am assailed by doubt, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "wracked by fear. Am I unfit to serve as\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "tactician...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Maro...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "I heard that Dekopompo blamed all his own\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "mistakes on Maroro's strategy during the\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "last war...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I feel awful for Maroro, but this time he'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "have Munechika with him. I'm sure things won't\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "get that bad.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "My sire hath ordered the building of yet a\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "further storage-shed, to house more dear-priced\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "antiques...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Methinks a further blow to my wages would mark\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "as more fatal than one from a headsman's axe...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "I dunno what to say... You've got it as tough\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "as ever, don't you?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "You better get going, though. At this rate,\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "you really are gonna get left behind.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "O... Thou speakst true.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Know't, Master Haku... my heart cries out at\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "our farewell.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "See you later, Maro. Don't go doing anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "reckless, OK?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "You can go be a hero and get the glory, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "it's pointless if you don't come back alive.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "M-Master Haku...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "We'll go get a drink when you get home. We can\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "invite Ukon, everyone else--we'll all have a\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "good time.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "O, Master Haku, thou art a friend to surpass\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "the dearest of all friends!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Gah! Get off me! You're getting snot all over\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "me!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Heh, geez... Guy's gonna miss the war at this\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "rate.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "The procession's moved on considerably since\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "we started talking with him.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "This cheering...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "I see. So she was bringing up the rear.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Maybe I'll head over to the front of the palace.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Yo. Looks like ya made it just in time, Boss.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Looks like ya made it!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Munechika is just about to depart.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Oh! Here she comes!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Oho? Well, she definitely looks damn snazzy\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "with that.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Oooh, damn snazzy!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Hey, why don't we go with them?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Like hell!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "That's quite a lot of cheering for her.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "It just goes to show... how much people admire\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Miss Munechika...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Nosuri nods, a proud smile on her face.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "I would expect no less from her...\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "And I am proud to count her as a friend.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "I can count the number of times you've met her\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "on one hand. When the hell did you become\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "friends?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Oh, it's the princess.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "We look up to see Anju out on a balcony,\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "high atop the palace.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "She silently waves to the departing soldiers,\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "a number of retainers subtly flanking her.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "She must be out in public in the Mikado's stead,\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "to send off the soldiers.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "When I see her like this, she really does look\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "like a princess. All pristine, and regal...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Or at least the opposite of when she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "lazing around with us. She looks like a\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "totally different person.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "I would've thought she'd make a fuss about\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Munechika leaving, but I guess not.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Of course she does. She is the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "princess, after all.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Miss Anju... looks a little forlorn...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "I thought I saw Munechika mouth the words\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "\"I have to go now.\"",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "And Anju... slightly nods.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Awww, and there goes Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "...Maybe later I'll buy some of that candy\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "the princess loves so much.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "You may count on us to watch over the princess,\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "I pray for your safety...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Knowing Munechika, there's probably nothing to\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "worry about.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I'm sure she wouldn't do something that would\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "make the princess sad.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "How's it going, kid?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "So Lady Munechika has already left...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Ukon? What're you doing here...?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Isn't this an official send-off ceremony?\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Shouldn't Oshtor be doing his thing here?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Eh, maybe. But Raiko and Dekopompo would hardly\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "want a send-off from Oshtor, even if Munechika\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "might.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "So I'm here instead.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Right. Oshtor's supposed to be against this\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "whole invasion, huh...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "I guess things turned out like this anyway.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "If it's the will of our liege, then it's what\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "we gotta do.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "What he says is truth, and he'll never lead us\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "astray. We just have to follow his orders.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "That's just how it goes?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Yep, that's how it goes.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "The will of our liege... huh.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "The invasion of Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "What can he be thinking...?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Uh... by the way, where's Kuon? Don't see her\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "anywhere around...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Kuon's still sleeping in her room.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Or, well... she's refusing to get up, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Well, nobody'd want to send off an army that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "about to invade your homeland. I feel terrible\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "for her.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "She seemed understanding about it. She knows\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "you're not at fault here, Ukon, so don't worry\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "too much.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Though she can't really hide her bad mood.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Dear sister...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "I'm worried. What if she becomes ill from all\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "this...?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "I dunno. I think she'll be fine.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Indeed, Kuon is no pushover. She and I have\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "acknowledged each other as worthy rivals, after\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "all.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "And when exactly did that happen?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Well, I think she'll be fine too, but that\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "doesn't mean we should just leave her be like\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "that.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "So I'm going to head back now. Gotta try to\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "cheer up our little princess, after all.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "All right. Give her, uh, my regar--you know\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "what, never mind. I'll leave it up to you.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "I-I will go too.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Now... how do I cheer her up?",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "I guess... some good food couldn't hurt.\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "I'll prepare a feast for her, with Rulutieh's\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "help.",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,860 @@
+{
+ "file": "13_02_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "The caravan rolls lazily along the mountain path...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Mm. It's a nice day out.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "The wagon is jostling and my butt hurts from every\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "bump in the road, but I'm getting used to it.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "I've got time to just lay back and leisurely gaze\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "at the sky.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "The wind's calm, too. It really is peaceful\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "weather...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "If only we weren't traveling with extremely valuable\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "bandit-magnet cargo.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Hurk.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Or this guy lying in the corner of the wagon reeking\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "to high heaven, for that matter.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "*Poke-poke*...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "*Poke-poke-poke*...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "*Squish-squish-squish*...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "*Squish-squish-squish--*",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "*Poke-poke-poke--*",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Mysterious duo right",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Mysterious duo left",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "*Squish-poke-squish-poke-squish--*",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Meanwhile, I've been unsuccessfully trying to\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "ignore my more, uh... immediate circumstances.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "What exactly are you guys trying to accomplish,\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "here?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "The Mystery Twins have me sandwiched between them,\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "and have yet to stop poking my cheeks.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I've tried talking to them a few times now, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "never to any avail. They're just gonna do their\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "thing.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "I've given up on getting anything out of them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "This is downright bizarre.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "*Squish, squish*...\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "*Poke, poke*...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Really, I could probably just drive them off, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "I can't... quite bring myself to?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I don't wanna scare them, or make them timid around\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "me or something.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "With my discomfort rising, I glance around the\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "caravan for some kind of help.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Maroro's... not gonna be of much use. Not that he'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "be helpful if he were awake, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "And Ukon's... riding at the head of the caravan.\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Probably best not to bother him.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "I quickly scan the caravan for Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "♪~\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "♪♪♪!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "That ridiculously huge bird is trundling along\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "right next to the caravan.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "On its back, Kuon and Rulutieh chat happily. Seems\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "they're having fun opening up to each other...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "That's nice to see, but they're so wrapped up in\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "their conversation, they probably won't notice m--",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Kuon suddenly glances toward me.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "As she notices my gaze, she smiles at me.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Ku--",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "--and then she immediately turns back to Rulutieh,\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "and resumes chatting.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "♪...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "The enormous bird, however, croons at me in a bid\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "for attention.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "...Gonna pretend I didn't see it.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "...Hold on. Is everyone else just pretending not to\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "notice what's happening to me with these two?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "There are ankuam walking alongside the caravan, of\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "course, but not one of them is looking this way.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "In fact, it seems like they're doing everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "they can to KEEP from looking over here.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Some are cracking lame, forced jokes, or talking\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "about love affairs, or just staring ahead...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "They seem to be keeping a watchful eye on our\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "surroundings, rather than on the caravan itself.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Why exactly do these two get left to their own\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "devices?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "*Squish, squish, squish--*\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "*Poke, poke--*",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Now that I pay attention to it, it seems like\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "everyone's keeping their eyes off them pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "deliberately.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "I give up.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "I give up, already. It's not like they're doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "any harm, and if nobody is gonna call them on it...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "I guess the company doesn't really consider them\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "a problem? Doesn't seem like it, anyway...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "I bet they pull mischief like this all the time,\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "and I'm the only one who doesn't--Huh?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Hurk... Gh--G-Guh...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "As Maroro thrashes in his agonized sleep, he tugs\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "on the cloth that covers the wagon's cargo.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "The corner of a bizarre object peeks out, catching\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "my eye...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Pottery? No... Not quite...?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "It has a smooth surface like fine china, decorated\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "with intricate patterns.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Awkward, forced-together boxes and cylinders make\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "up its shape, strange and irregular.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "No, definitely not pottery.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "It's almost like some kind of...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Mysterious duo",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Suddenly, the poking at my cheeks stops.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Momentarily free and curious to know the cargo's\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "contents, I reach for the barely-clinging cloth...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "*Tug-tug--*",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Something pulls my sleeve back, stopping me.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "The mysterious duo have each stopped poking me to\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "grab hold of my sleeves...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Mysterious duo right",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Mysterious duo left",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Wh-What?",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "They're not pulling too hard, but it's pretty clear\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "they're trying to yank me back from the cargo.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Are you trying to tell me not to touch it?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Mysterious duo right",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Mysterious duo left",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "They seem to give me a subtle nod in quiet unison.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "...All right, then.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "I'm not sure what the issue is, but if they don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "want me to see it, I guess it's not a big deal.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Mysterious duo right",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Mysterious duo left",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "*Stroke, stroke*...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Instead of poking, now they've started stroking my\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "head as if to tell me I'm being a good boy.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "What the hell is going on?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "At least we were able to actually communicate for\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "once. Oh, well. Not gonna dwell on it any more.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "All right, everyone. This is as far as we go today.\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Sentry squad, set up the watch and prepare to camp.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "I sit up and stretch.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Must've drifted off...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "I rouse myself and have a look around, getting my\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "bearings.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Those two... aren't here. I guess they wandered off.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "The caravan is parked in an open space off the side\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "of the road, fenced-off and protected. A camp?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Yeah, looks like we're here for the night. What\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "should I do...?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "...I guess I should just lie low until it's time\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "to eat.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "An unskilled, unseasoned person would just get in\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "everyone's way with chores, after all. Yep.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Here, Haku. As long as you're up, would you mind\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "taking care of this?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Kuon descends on me before I can see her coming,\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "smiling sweetly and holding out a bucket.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "There's a well over there, so get the cookpot filled\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "up, would you?",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Then the washtub after that, and THEN all the jars\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "we've collected. Got it?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Remember, he who doesn't work doesn't eat. Good\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "luck!",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "...Urk.",
+   "pt": ""
+  }
+ ]
+}

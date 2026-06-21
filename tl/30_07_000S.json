@@ -1,0 +1,1650 @@
+{
+ "file": "30_07_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Just a little more. Hang in there.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "The twins' only response to my reassurance\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "is a small nod.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "The two of them usually don't show any emotion,\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "but I can see this is taking its toll.\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "They're sweating from the effort.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "They're turning paler, too. The strain must be\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "incredible if they can't even speak...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Sir Haku...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Rulutieh must be thinking the same thing.\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "She looks towards me worriedly.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "At this rate, we may not even make it to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "princess's room. We might need a backup plan...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Hey, Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "What's our plan of action if we end up running\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "into that Vurai guy?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Vurai...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Oshtor takes a small breath, then speaks,\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "his answer quiet and simple.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "We do not fight him.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Yet I am afraid that may be unavoidable...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Eheh, I suppose that sums it up...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "We all knew it might come to this, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Indeed. How do I prove my loyalty if I do not\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "vanquish those that oppose the throne?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "If that is my sister's decision, I have nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "further to add.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I'll take 'em all down! Oh, but I'll leave some\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "for you, Kiwru.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Shinonon, please don't do anything dangerous...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Thankfully, our banter somewhat lightens the\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "heavy atmosphere that surrounds us.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "But... The only reason we're talking like this\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "is because we all understand the danger ahead.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Isn't there something we can do?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "I'm afraid not.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Without the Akuruka in my possession, we have\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "no sure way of stopping that man.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "In a direct confrontation, we would most likely\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "be consumed by his flames... Reduced to ash.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "...Direct, eh?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "So you're saying if we fight him INDIRECTLY,\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "we might have a shot?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "We may stare death in the face, but we would\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "have... the slimmest of chances.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "There is but one moment in which we may grasp\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "victory--the moment when he calls upon his\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Akuruka.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "If we force him to use his full strength, he will\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "release the power of the Akuruka.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "The power of the Akuruka...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Um... So does that mean...?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Nekone and Rulutieh stop themselves mid-utterance,\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "and everyone goes silent.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Hold on. Release its power...? You mean that\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "giant transformation thing?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "...Our chances are looking pretty grim as it is.\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "I didn't think you could make it sound MORE\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "hopeless.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Imagine the Akuruka as a locked door...\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "behind which, power lies. The lock must first\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "be removed.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "And this process, this unlocking, takes time.\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "It requires that the wielder focus their mind.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "In that moment, he will have to stop and become\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "vulnerable.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "He would be unable to counter us... unable to\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "even defend himself. A golden opportunity.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "...That's when we'd all pile on him, then?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "So how likely do you think it is that we could\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "take him down in that one moment?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "This is the man that even Oshtor calls the\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "strongest in all Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Vulnerable or not, if we can't shut him down\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "in that one moment, what the hell do we do next?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "I would not say that it is... impossible...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Great. Thanks. Very reassuring.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Excuse me, brother...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "What if we aren't able to subdue him in that time?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Ugh, I was deliberately avoiding asking that\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "right out...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "...We will all be vaporized where we stand.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "A silence falls at his words.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Ghh...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Kiwru's shoulders slump as Nekone shoots a\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "cold glare his way.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "So we've gotta take on that thing without your\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "help...? You always did like giving me the\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "crappy jobs.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "...Wait, don't tell me you intend on fighting him\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "like THAT?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "...The key to this plan would be making Vurai\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "use the Akuruka.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "He is a man of pride. Of arrogance.\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "If he deems his opponent unworthy, he will not\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "use the Akuruka's might.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Thus, we need a way to provoke him to use his\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "full strength...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "And you think that's enough of a reason for you\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "to go up against him?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Don't even joke about that! Look at you.\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "All you could do like that is get in the way.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "And besides, they've still got your mask,\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "right?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "If it's all the same to you... I'd prefer not to\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "see my best friend ripped to shreds in front\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "of me.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Brother...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "And yet...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Oshtor, I wouldn't underestimate these guys.\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "We're your agents, after all.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "We just need General Meatloaf to take us\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "seriously. So we'll beat him down 'til\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "he's convinced.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "...I mean, THEY'LL beat him down.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "...Not including yourself, then?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Don't be ridiculous. What could I do against him?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "And here I was almost impressed by your words...\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "How foolish of me...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "It's called sending the right person for the\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "right job. And besides, I don't wanna steal\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "anyone's thunder.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Hee hee, I really get to go all out against Vurai?\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "An Akuruturuka, just like Oshtor...\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I can't wait!",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Ho boy. I gotta fight Yamato's best warrior...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Well, you're the boss, boss. Heh heh heh...\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "This oughta be fun.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Dear sister, I understand your sentiment,\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "but you must remain calm.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "I know, but... it twists me up inside,\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "not knowing if Her Highness is safe.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Your Highness, I shall rescue you, I swear it...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "So that's how it is. You leave the fighting to us.\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Just kick back and watch while you get some rest.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "I mean, isn't this the kind of crap you hired us\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "for in the first place?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Haku's right, I think. And besides, our objective\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "is to save the princess, not eliminate Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "As long as we're able to secure the princess,\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "we win.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Hm... Yes, you are correct.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "And let me remind you that this is the last time\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "any of us are going to pull this dangerous crap!",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "And you'd better have a nice fat reward ready!\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "I don't want this turning into a total bust.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Oh? Mere reward pay...? If you save Her Highness,\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "you could have status, reputation...\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "You could be an owlo, should you wish it.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Yyyyeah, I don't really care about that stuff.\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Sounds like an easy way to get roped into\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "more bullshit.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "All I need is enough money to live the rich life\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "for a little while.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Heh... How very like you.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Very well. I shall accept your offer, and remain\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "in the back this time.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Good. Glad to hear it.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Nghhh...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "...Scared?",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "I-I would be useless... against one of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Eight Pillar Generals...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "I don't blame him. What with the others being so\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "eager, I forgot that this is the normal reaction.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "I know I sound like a coward... but...\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "but I...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "You have no reason to feel shame.\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "It is natural to hold fear for the unknown,\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "and for unmatched power.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "But... I do not have the courage...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Courage...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Kiwru. What is courage?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Courage is a heart that conquers its fears.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "It is not one that denies fear.\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "It is one that accepts fear, and finds its\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "strength within that.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Courage without doubt is mere recklessness.\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "True courage is never born without fear...\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "They are two sides of the same coin.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "What is important is how you face those fears.\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "So feel no shame in cowardice. You must only\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "accept and confront it.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Kiwru... courage is already within your grasp.\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "You need only take the first step...\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "You must believe in yourself.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Believe in myself...?",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Kiwru, if you really think this will be too much\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "for you, you can duck out now.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Nobody's gonna think any less of you for wanting\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "out of something this crazy. Not me, and not\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Are you not afraid, Haku!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "This is--",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "'Course I'm afraid! I'd love to just drop\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "everything and get the hell out of here.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Then why do you...?",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "'Cause if I did, I'd never sleep well at night\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "again. I don't think I've got it in me to run away.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Nobody'll judge me for running now, but if I did,\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "I couldn't live with myself for abandoning\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "everything.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "So I figure... It's a lot easier to face off\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "with this guy then spend the rest of my life\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "hating myself.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "That's all there is to it.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "I... I...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "So, Kiwru, what do you want to do?",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "I'll go...",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "I'm not sure if... I know how to believe in myself.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "But... I agree... If I run now, I...\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "I'll never be able to forgive myself for it.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Kiwru...",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Y-Yes...?",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "You have done well. You have taken that first\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "step forward.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "You choose to move forward, even through the\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "fear. That's courage. That's why he's praising\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "you.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "So take pride in that.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "A-Ah... Th-Thank you!",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Rulutieh, are you all right?\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Not pushing yourself too hard?",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "No... I'm a little scared... but Cocopo's with me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "And... I believe in Sir Haku. I know he can do\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "this...",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "♪♪♪♪♪.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "I see... Mhm. You're right.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Haha... Give it your best shot, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Wait, what are you even talking about?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "...But even if we can make him use the Akuruka's\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "powers, that's where our real problems start.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "If we can't finish him in that one moment when he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "wide open, it's all going to be over.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "I told Oshtor to leave it to us, but I need to\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "think of some kind of plan...",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "*Tug, tug*",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "...Mm?",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "I feel someone pulling at my sleeve, and turn\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "to see the twins staring straight at me.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Master.",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "You may leave that role to us.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "We are the Kamunagi of Chains.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "We have the means to subdue those who bare their\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "fangs against Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "You do?",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "The Kamunagi of Chains...",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Oshtor seems to have noticed something as he\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "mutters this.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "I have heard they are able to seal away any who\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "become a threat to the imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Are the rumors true, then...?",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Hey, a little context would be great, thanks.\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "These two are the Kamunagi of Chains, and?",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "It is said that the imperial capital is\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "equipped with certain countermeasures against\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "calamities.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "And the ones that reign over them... are the\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Kamunagi of Chains.",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "Some say that whoever controls the Kamunagi of\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Chains holds the imperial capital in their\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "palm...",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "It all makes sense now. That's why everyone got\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "so worked up when they were gifted to me...",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Now that you mention it... I believe I have read\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "about that somewhere. If I recall--",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "The Kamunagi of Chains have a way of sealing\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "enemies of the imperial capital...\\n",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "the Ohn Riyaak.",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Ohn Riyaak... Is that...?",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Miss Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "Oh... Uh, I suppose it's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "...How did Yamato get ahold of it...?",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "So you two are saying you can take care of\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Vurai?",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "We shall execute your wish without fail.",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "If they're this confident, it has to be an\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "effective method... But the pair of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "look exhausted.",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "They must have used too much of their powers\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "on the way here... They look ready to\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "collapse.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "...Haku, I'm not sure they can take much more.",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "I've heard overusing spells can kill someone.\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "I don't know how much more they can take...",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "No other way.",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "To put it plainly, the only ones currently\\n",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "capable of subduing an Akuruturuka are the\\n",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "two of us.",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Please. Give us the order.",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "The twins meet my eyes, resolute.\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "Something tells me that even if I say no,\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "they'll still do it.",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "...You guys sure you can pull it off?",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "The two nod curtly.",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "Without fail.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "We shall seal him once and for all.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "...All right. I'll leave it to you, then.",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "Are you sure about this?\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "Those two--",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "I know, but we need to do everything we can\\n",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "to improve our chances of winning right now.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "Even if that means they'll...",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "...Remember, though, you two are our last resort.\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "So don't do anything reckless until then.",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "We have almost reached her room, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Please... save Her Highness...",
+   "pt": ""
+  }
+ ]
+}

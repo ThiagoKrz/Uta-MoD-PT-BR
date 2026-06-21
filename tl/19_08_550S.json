@@ -1,0 +1,3760 @@
+{
+ "file": "19_08_550S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "I wonder how many times I've patrolled the city\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "with Ukon now...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "As usual, he lures me out with \"Drinks on me,\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "and I head out to meet up with him.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Kind of a lonely place for a bar.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Not a single other person in the area. After I\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "wait a little, I see Ukon striding towards me.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Hey. Kept you waiting?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Not really, but... is there actually a bar\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "somewhere like this?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Must be a real hole-in-the-wall kind of place.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Yeah, well, I thought we could go have some fun\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "before we get down to drinking.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Everyone's celebrating the solstice tonight.\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "If we find the right alley, we might find a\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "cockfighting den.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Cock... fighting?\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "What the hell?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "You know, roosters. Pitting them against each\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "other.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "It's pretty popular round these parts. Some folks\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "make a living breeding and raising these birds.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Oh, that's what you meant... Yeah, I know what\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "that is. I'm guessing it's a gambling thing,\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "too?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Yeah. Since it's so popular, it tends to be a\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "big moneymaker for underground gambling dens.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "...Underground gambling dens.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Some assholes start up their own illegal gambling\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "dens. It's shady business--You get frauds,\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "cheaters...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Folks tend to lose not just their shirt, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "their farms, their property... They lose\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "everything.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Sounds rough. Hold on, though... Ukon, weren't\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "you doing some investigation on this before?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Yeah, I've been following some rumors. They all\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "led me to one gambling den.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "It only took a little poking around to see\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "they're completely under-the-table, just like\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "I heard. But...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "But what...? There's some problem?",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Well, busting these guys would be a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "harder.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Well, that's a new one. I'd figure you'd be\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "charging in headfirst no matter what, like\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "usual.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "I would if its clientele wasn't made up of\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "nobles and influential merchants.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Not to mention, after some more digging, I found\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "out that the one behind all of this is...\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Dekopompo.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Dekopompo...? Oh right, him.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "The guy that was busted for owning contraband...\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Looks like he just never learns.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I need hard, solid proof. Otherwise, the moment\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "I try meddling, they'll throw everything they\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "can at me.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Sounds pretty tedious. Can't you just walk\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "right in as Oshtor?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "I'd like nothing more. Believe me, I've come\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "close to doing just that, several times.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Ukon pauses, clearly reluctant to continue--\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "expression souring somewhat.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "But that'd be the worst possible action I could\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "take. I can't risk burning my bridges with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "nobles.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Their connections stretch through the entire\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "capital, like a spider's web. Their reach is\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "inescapable.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "This really doesn't sound like the Ukon I know.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "So harsh! Imperial General of the Right or not,\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "to them I'm just a lucky kid from the boonies.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "They already look down on me for my background.\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "If I force this, it'll tear open an irreparable\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "rift.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Those idiots only care about themselves. They'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "take whatever I say as \"unjust persecution.\"",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "And that'd have an impact on my duties as an\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Imperial Guard. I have to approach this with\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "caution.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "I see. He may be rotten to the core, but he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "still a Pillar General... Hm?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Wait. Stop me if I'm wrong, but are you--",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "You always do catch on quick, kid.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "You remember the storage near the river?\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "The one those folks in the tenant houses\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "were talking about?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Seems Dekopompo's ship is making a stop nearby.\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Word is, there'll be a huge cockfighting arena\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "set up inside.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "This... was the entire reason you invited me\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "out, wasn't it.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Nothing to worry about. Just a little bit of\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "reconnaissance today, eh?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I mean, I invited you to go drinking, didn't I?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "We're just going to slip in as guests. Nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "so dangerous about that. I've even got\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "invitations.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Hmm...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Besides, it's a banquet hosted by Dekopompo.\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "You can at least count on him to have fine\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "food and drink.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Hm... luxurious food and drink...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "I hate to admit it, but when it comes to that\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "kind of thing, Dekopompo's got real taste.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Fine, I give up. I'm here anyways, might as well\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "tag along... But if things go south, I'm out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "there.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Fine by me. Things wouldn't be quite as\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "interesting without you.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "I didn't expect the ship to be this huge...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Guess gaudiness can get you far. If he put all\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "this effort into life, he could even be a decent\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "person.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "All we had to do was show the invitation and we\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "got in. This feels too easy...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Well, if he's fixing the games in favor of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "nobles, we're his prey. Less questions, more\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "money for them.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Now, then... let's find us some evidence.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "We sneak down the staff-only stairs, and enter\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "the ship's storage cabins.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Hey, I thought you said we wouldn't be doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "anything dangerous today.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Just taking a little stroll! Looking around.\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "That's all.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Dammit...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Hold it. These are... way too sturdy for\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "ordinary storage.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Something's fishy here. I know it. Let's peek\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "inside... Watch the door, kid. We don't want\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "any unexpected company.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "What the hell is this...?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Whoa. This is...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "There are giant cages set all around the room...\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "each of them containing vicious-looking bugs.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "This can't be for... cockfighting? Unless it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "completely different from the one I know...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "What do you know. I figured it was just plain old\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "cockfighting, but it looks like we've got\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "bugfighting instead.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Ukon heaves a sigh, then grimly surveys the\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "rows of cages.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "What's wrong? I mean, it sounds pretty self-\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "explanatory, but is there something bad about\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "it?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Yeah. It's generally the same in practice,\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "except instead of birds, it's ferocious beasts\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "like this.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "It's extremely violent, and they don't stop\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "until the opponent is dead. Popular in some\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "parts, but...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "But?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "It's illegal to bring these bugs into the\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "capital. If they escape and breed, they go out\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "of control.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Not gonna lie... This is bad. Real bad.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Back in my dad's time, something similar\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "happened. One of these fighting bugs escaped,\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "and made itself a nest in the sewers.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "A big carnivorous bug like that needs food, and...\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Well. I probably don't have to draw you a\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "picture.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "They managed to exterminate them, but there were\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "still plenty of victims. You can imagine how bad\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "it was.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "They had to put half-eaten kids outta their\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "misery... Dad only talked about it when he was\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "drunk. I can't forget that emptiness in his eyes.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "I... see.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "This is way too heavy. I don't know what I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "say to him...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "I look around and see it's not just bugs. There\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "are all kinds of dangerous creatures in there.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "So I'm assuming this was the contraband you\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "were looking for...",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "I guess there's your solid proof. This should be\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "enough to bust the guy, right?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I... s'pose. No, this still isn't enough.\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "I might need to dig a little deeper.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Are you serious? There's no way he could wriggle\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "out of this... What else would you need?",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Trust me, he's... surprisingly devious.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "No, that's not it. He just flings a load of\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "childish excuses until it hurts to listen\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "to him...",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "In any case, it's going to be hard to pin him\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "down with this alone.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Let's head back up. Probably a bad idea to stay\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "here much longer.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "All right. Guess there's not much we can do here.\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "But bugfighting, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "I'm a little curious, and so I take a peek\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "inside the cages...",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Bug",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "SSSSSSSSSSSSSS!!",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Gah!",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Rgh, that hurt... You... damn bug! All leaping\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "up and scaring me like that...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Nah, just bumped into something...\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "I'll be over in a sec.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Gah!? Y-You spineless little... uh, invertebrate!\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Who do you think you are? I bet I could take\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "you...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Hmph. Whatever. Not like you can do anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "in that cage and all...",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Lucky for you, I'm feeling merciful today, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "I'll let that slide... Enjoy your life while\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "it lasts.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Ey, those bugs still alive?",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Heh. Looks like they're all nice and riled up.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Well, we've only been feeding them enough to\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "keep 'em alive. They must be starving...\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "ready to kill.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Heh heh heh... Well, they can kill each other\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "to their hearts' content soon enough.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Let's get the job done and count how many are\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "left. Some of 'em probably kicked the bucket\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "already.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Gotcha. I'll get the back, so you check this\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "area.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Ugh, what a pain in the ass... one, two, three...\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Huh? They're missing? Where the--\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Hey, we're missing some!",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "H-Hey! Shit, not good...! We're missing a lot!\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "They musta opened the cage and got out somehow!",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "They're missing over here, too! But these cages\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "don't open unless this lever is--Holy shit,\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "it's down!?",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "This is bad... Real bad! That means all the cages\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "on the boat are open! Th-This can't be happening!",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "We need to get out of here and tell the...",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "What's wrong...? Why'd you go all quiet...?",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "B-Behind you. Look...",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Behind me...?",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Caretaker",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "GYAAAAAAAAHHH!",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "I am Dekopompo, your master of ceremonies for\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "the evening! I thank you all for joining me!",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Guests",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Huzzah!",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Splendidly honored guests! I have prepared\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "thrilling entertainment, and delicacies from\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "far and wide.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Ladies and gentlemen, enjoy to your hearts'\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "content! Nyeh peh peh peh peh!",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Guests",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Huzzaaah!",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Holy crap, this really is something else...",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "As the host plays to the crowd, one delicious\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "dish after another is carted out through the\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "hall.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Mountains of savory meat and fish, and massive\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "crystalline glasses filled with drink after\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "drink...",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Well, it's official. This was totally worth it.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "The real question is, what's our first move\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "going to--{W420}Kid, are you even listening?",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "You really seem out of it today, Ukon.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "I don't know if something's up, but it feels\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "like you're rushing into this way too quickly.",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Usually you'd say something like, \"Can't fight\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "on an empty stomach!\" and eat before we get the\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "job done.",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Hrm...",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Ah, my bad. I'm not complaining or anything.\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Just seems odd, is all.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Usually you're relaxed, like you got everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "under control even if you joke around.\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "But tonight...",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "Kinda feels like you've gone all tunnel vision\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "on this. 'Course, maybe it's just me.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "Oh, don't take it too seriously.\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "It just occurred to me.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "No, you have a point. Maybe you're right...\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Guess you do need someone else to point these\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "things out.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Hoboy... gotta get a grip. Remembering everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "my Dad said just got me a little nervous...",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "Well, in any case, let's get some food.\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "They say you don't think as quick when you're\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "hungry.",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "Heh, right you are. Let's fill up first, then...\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "We should have enough time for that.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Can't fight on an empty stomach, after all.",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "Well, if that's our plan...\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Let's dig in!",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "I reach for the giant bird leg I've been eyeing\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "for a while, and get ready to chomp down--",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "Crew",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "ARRRRRRRGH!",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "Crew",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "AHHHHHHHHHHHH!",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "...Wha--",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "But I stop when I hear yelling from below.",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "What the hell are they yelling about down there?",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "Hm. Maybe the main event's about to start.",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "...Main event...? Oh, the bugfighting.\\n",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "Completely forgot that's what we're here for.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "Guest",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "AHHHHHHHHHHHHHH!",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "Guest",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Wh-What the--!? AHHHHHHHHHHHHH!",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "Whoa... Look at all the bugs coming out from\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "below...",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Guest",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "P-Please, help meeeeeeee!",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Guest",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "Someone! Please! Heeeeeeelp!",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Wh-What the hell's going on!?",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "You gotta be kidding!",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "...Oh... I think I get it now.\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "Damn, they almost had me!",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "This must be a little show to get the crowd\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "going. Phew, they really had me going...",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "But those guys are really getting into it.",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "That old guy there seemed like he was really\\n",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "running for his life--Holy shit, a Boro-Gigiri!?",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "A show...?",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "Are they insane...? Why would they bring one of\\n",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "those here, too!?",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "H-Hey, uh, this is getting pretty intense for\\n",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "just a show...",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "I think I see why this stuff is so popular.\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "After this, any plain old entertainment would\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "be pretty dull.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "Y-Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "So... just a show, eh...?",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "I gotta hand it to that fatass.\\n",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "He's got a flair for the dramatic.",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "I had no idea he was this good...\\n",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "I'm actually impressed.",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "A show...",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "Bug tamer",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "Dammit! One of the caretakers must have\\n",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "forgotten to set the lock...",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "Bug tamer",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "What are those shits even good for!? Can't even\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "keep some lousy bugs in a cage...",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "Two strangely clothed men stand before the\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "Boro-Gigiri.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "Who're they?",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "Tamers. They're supposed to be good at handling\\n",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "bugs like these...",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "Oh, so the plan is to calm the bugs down and\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "get the crowd cheering for them. They thought\\n",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "this through!",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "Bug tamer",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "Now, calm yourself... There's nothing to fear.\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "Nothing to fear.",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "Whoa, they're actually calming the bugs down.",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "Yeah. Looks like they might actually fix this...",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "Bug tamer",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "Yes, good. Very good.",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "Bug tamer",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "Now, return to your--",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "Boro-Gigiri",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "*CRUNCH* *SNAP* *Drip*",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "That was... way flashier than I expected...",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "It... clearly bit his head off. And now it's...\\n",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "eating...",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "What the HELL!?",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "What were they even good for!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "They're just getting eaten!",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "This is no show... The bugs have escaped their\\n",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "cages.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "AHHHHH! Get away from me!\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "Get awaaaaaaaaaay!",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "Help! Please, someone!\\n",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "Heeeeeeeelp!",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "They're... attacking the rest of the guests on\\n",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "the ship now.",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "The bugs flooding from belowdecks are starting\\n",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "to rampage. The whole situation is getting out\\n",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "of hand...",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "Wait. Where the hell is Dekopompo!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "How does he plan on fixing this mess?",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Kid, clearly you don't know Dekopompo.\\n",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "He bolted the moment we took our eyes off him.",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "What!? So he's just abandoning all these guests\\n",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "he invited?",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "Well, it's more convenient for us if he's gone.\\n",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "Now he can't get in our way.",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "Well, I did promise. You can run if you want to,\\n",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "kid.",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "Ukon... what are you going to do, then?",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "I'm going to help the survivors escape.\\n",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "If we can get to the deck, there should be\\n",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "emergency boats.",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "*Sigh*... If I run now, the guilt would kill me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "Whatever... I'll stick it out to the end.",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "Thanks. I could use the help. C'mon, let's get\\n",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "folks up top while the bugs are busy fighting\\n",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "each other.",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "Whew... That should be the last of 'em. I think\\n",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "we've gotten all the guests out.",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "How are you so relaxed? We just sent out the\\n",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "last escape boat. How are WE getting out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "this!?",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "What were we supposed to do? That boat was full.\\n",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "If we'd hopped on, we'd sink the damn thing.",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "And besides, I've still got a job to do.",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "Not here either... What about under here...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "Nope...",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "Sorry for dragging you along, kid.",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "No you damn well aren't! Do you have it out\\n",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "for me or something?",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "'Course not. I dunno how I'm ever gonna\\n",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "thank you for all your help, kid.",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "I mean, you even stuck around to help me\\n",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "track down evidence!",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "Never gonna get a better opportunity than this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "I've gotta find it while I still can.",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "And having to search all on my own would've\\n",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "been real rough.",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "Goddammit. I knew I should have just booked it\\n",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "at the beginning of all this... Hm?",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "A ledger of all the guests... and a list of all\\n",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "the bugs on board... This what you're looking\\n",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "for?",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "Jackpot! Nice work, kid! Looks like the wind\\n",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "was at our back today.",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "Hmph... I feel more like I'm flailing around\\n",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "in a tornado...",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "Gah! Shit, looks like they've noticed us here.",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "All righty then. I'd say we're done here. Let's\\n",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "make ourselves scarce.",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Wh--Hey! Don't leave me behind!",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "Just as I'm leaving, I notice a golden statue--\\n",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "garish, half-naked, and about as big as two\\n",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "fists.",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "...Not really my style, but it could be worth\\n",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "a lot. After all I went through, I deserve a\\n",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "souvenir.",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "Hrrngh... Argh, it's heavy...",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "I secure the golden statue in my sash,\\n",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "trying to keep it from falling out.",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "What're you DOING, kid!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "They're coming!",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Oh shit. All right, golden goddess, if you can\\n",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "protect me, now's the time...",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "We need to get out on deck. As long as we get\\n",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "outside, we can--",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "Boro-Gigiri",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "SSSSSSSSSS!",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "When we try to get out onto the deck, a\\n",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "Boro-Gigiri appears, blocking our path.",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "We can also hear scuttling across the wooden\\n",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "floor, a little ways behind us.",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "Dammit, we're surrounded...\\n",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "And we were so close...",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "We won't be able to get out on the deck unless\\n",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "we get past this Boro-Gigiri.",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "But that'll be suicide. There's no way we could\\n",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "get past this thing unscathed...",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "If only we had a way to distract it just long\\n",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "enough...",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "I'll hold them off, kid. You gotta run while\\n",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "you still--",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "Ukon!",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "I point to the lamp stand that was standing\\n",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "near us.",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "Count down from three.\\n",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "You good to go?",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "...Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "Three...",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "Two...",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "One...",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "Haku & Ukon",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "Take this!",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "We grab the lamp, and hurl it at the Boro-\\n",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "Gigiri.",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "Boro-Gigiri",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "SSSSSSSSSSSS!",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "It hits the Boro-Gigiri at just the perfect angle\\n",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "to spill oil all over it--catching fire almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "immediately.",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "Boro-Gigiri",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "SSSSSSSS! SSSSSSSSSSSS!",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "The Boro-Gigiri thrashes and writhes, flames\\n",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "coursing over its body.",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "Yes! We did it!",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "The Boro-Gigiri's thrashing seems to be spreading\\n",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "the fire across the deck. Everything's burning...",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "...Crap.",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "Of COURSE we had to do that while standing on\\n",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "an extremely flammable deck. Well, that's it\\n",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "for the ship.",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "What are you being so nonchalant for!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "We're out of escape boats!",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "Say, kid, you a good swimmer?",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "You aren't seriously--",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "If we don't have any boats, we can just swim.\\n",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "The shore's not THAT far away.",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "Are you kidding!? In this cold!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "...Goddammit. So our choices are freeze to death\\n",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "or burn to death?",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "Bwahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "GODDAMMIT!",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "The two of us run across the deck to the side.",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "Once we reach the side of the boat, both of us\\n",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "leap into the river.",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "...And I sink like a rock, down into the watery\\n",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "depths.",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "Blblblb!? Blb blblbl blb!?",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "As I feel myself slipping away, and the numbness\\n",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "sets in, I see the golden statue smiling from my\\n",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "sash.",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "Or so I thought...",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "Guh, hahh, pfahh...\\n",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "*Cough, cough, cough*",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "Took you a while there, kid. I was getting kinda\\n",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "worried when you weren't coming up.",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "Hahh... hahh... hahh...",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "Hm? What happened to that goddess statue\\n",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "you had?",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "Goddess my ass! If I hadn't thrown that thing\\n",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "away when I did, I would've drowned like a\\n",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "rat!",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "I thought I saw that thing beckoning me into\\n",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "the darkness!",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "Huh... I wouldn't have thought it was real,\\n",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "but maybe the rumors were true.",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "...Rumors?",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "Well, let's see... I heard a rumor that Dekopompo\\n",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "found some goddess statue that brings its owners\\n",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "en": "bad luck.",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "en": "Maybe that goddess was the one you picked up.",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "en": "After all, look at what happened to the boat.",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "en": "Ukon jerks his head in the general direction\\n",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "en": "of the boat.",
+   "pt": ""
+  },
+  {
+   "id": 559,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 560,
+   "en": "That thing's up in blazes.",
+   "pt": ""
+  },
+  {
+   "id": 561,
+   "en": "That gorgeous barge is nothing but a ball of\\n",
+   "pt": ""
+  },
+  {
+   "id": 562,
+   "en": "flame now. The flames paint the night sky in\\n",
+   "pt": ""
+  },
+  {
+   "id": 563,
+   "en": "vivid red.",
+   "pt": ""
+  },
+  {
+   "id": 564,
+   "en": "Good thing you weren't taken in by its beauty.\\n",
+   "pt": ""
+  },
+  {
+   "id": 565,
+   "en": "Knowing you, maybe the goddess took a liking\\n",
+   "pt": ""
+  },
+  {
+   "id": 566,
+   "en": "to you, eh?",
+   "pt": ""
+  },
+  {
+   "id": 567,
+   "en": "A knowing smile crosses his face.",
+   "pt": ""
+  },
+  {
+   "id": 568,
+   "en": "Wait, then that vision I saw...?",
+   "pt": ""
+  },
+  {
+   "id": 569,
+   "en": "Nah... Can't be...",
+   "pt": ""
+  },
+  {
+   "id": 570,
+   "en": "After some effort, we finally make it to shore.\\n",
+   "pt": ""
+  },
+  {
+   "id": 571,
+   "en": "The whole area's in a panic because of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 572,
+   "en": "ship's fire.",
+   "pt": ""
+  },
+  {
+   "id": 573,
+   "en": "Whew, I'm starting to feel alive again...",
+   "pt": ""
+  },
+  {
+   "id": 574,
+   "en": "One of Ukon's subordinates got us a change of\\n",
+   "pt": ""
+  },
+  {
+   "id": 575,
+   "en": "clothes, but the cold night air of the capital\\n",
+   "pt": ""
+  },
+  {
+   "id": 576,
+   "en": "is rough.",
+   "pt": ""
+  },
+  {
+   "id": 577,
+   "en": "I huddle up near a fire close to the riverbank\\n",
+   "pt": ""
+  },
+  {
+   "id": 578,
+   "en": "to warm myself up.",
+   "pt": ""
+  },
+  {
+   "id": 579,
+   "en": "As for Ukon, he's waiting for the capital guards\\n",
+   "pt": ""
+  },
+  {
+   "id": 580,
+   "en": "to arrive on the scene. He said he'd join me\\n",
+   "pt": ""
+  },
+  {
+   "id": 581,
+   "en": "later.",
+   "pt": ""
+  },
+  {
+   "id": 582,
+   "en": "The burning boat is clearly visible in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 583,
+   "en": "moonlight.",
+   "pt": ""
+  },
+  {
+   "id": 584,
+   "en": "I don't have anything else to do, so I just\\n",
+   "pt": ""
+  },
+  {
+   "id": 585,
+   "en": "watch until the ship crumbles and sinks into\\n",
+   "pt": ""
+  },
+  {
+   "id": 586,
+   "en": "the river.",
+   "pt": ""
+  },
+  {
+   "id": 587,
+   "en": "With the show over, the spectators head home,\\n",
+   "pt": ""
+  },
+  {
+   "id": 588,
+   "en": "and the area is totally silent... like nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 589,
+   "en": "ever happened.",
+   "pt": ""
+  },
+  {
+   "id": 590,
+   "en": "After a while, I hear faint footsteps\\n",
+   "pt": ""
+  },
+  {
+   "id": 591,
+   "en": "approaching.",
+   "pt": ""
+  },
+  {
+   "id": 592,
+   "en": "Man, oh man. What a day, huh?\\n",
+   "pt": ""
+  },
+  {
+   "id": 593,
+   "en": "Thanks for all your help, kid.",
+   "pt": ""
+  },
+  {
+   "id": 594,
+   "en": "You all done?",
+   "pt": ""
+  },
+  {
+   "id": 595,
+   "en": "Yeah. Evacuating all the guests saved us a lot\\n",
+   "pt": ""
+  },
+  {
+   "id": 596,
+   "en": "of trouble in the end.",
+   "pt": ""
+  },
+  {
+   "id": 597,
+   "en": "It's the capital guards' job from here on.\\n",
+   "pt": ""
+  },
+  {
+   "id": 598,
+   "en": "I explained the situation and left the rest\\n",
+   "pt": ""
+  },
+  {
+   "id": 599,
+   "en": "to them.",
+   "pt": ""
+  },
+  {
+   "id": 600,
+   "en": "Me, well, I just did what had to be done.",
+   "pt": ""
+  },
+  {
+   "id": 601,
+   "en": "Ukon taps his coat as he says this... The\\n",
+   "pt": ""
+  },
+  {
+   "id": 602,
+   "en": "pocket containing our hard-won evidence.",
+   "pt": ""
+  },
+  {
+   "id": 603,
+   "en": "More importantly, kid, can you tell me what\\n",
+   "pt": ""
+  },
+  {
+   "id": 604,
+   "en": "this is?",
+   "pt": ""
+  },
+  {
+   "id": 605,
+   "en": "With that Ukon raises a rather large bottle.",
+   "pt": ""
+  },
+  {
+   "id": 606,
+   "en": "The bottle itself is white and ceramic, with\\n",
+   "pt": ""
+  },
+  {
+   "id": 607,
+   "en": "a blue overglaze design. Just from that, I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 608,
+   "en": "tell it's expensive stuff.",
+   "pt": ""
+  },
+  {
+   "id": 609,
+   "en": "Where did you--",
+   "pt": ""
+  },
+  {
+   "id": 610,
+   "en": "Eh, found it washed up on shore. Guess not\\n",
+   "pt": ""
+  },
+  {
+   "id": 611,
+   "en": "everything on the ship got caught in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 612,
+   "en": "blaze.",
+   "pt": ""
+  },
+  {
+   "id": 613,
+   "en": "After all that chaos, it managed to land here in\\n",
+   "pt": ""
+  },
+  {
+   "id": 614,
+   "en": "our laps. Only proper that we drink it, eh?",
+   "pt": ""
+  },
+  {
+   "id": 615,
+   "en": "He grins broadly, tossing me a cup.",
+   "pt": ""
+  },
+  {
+   "id": 616,
+   "en": "After all, I promised you drinks, but we didn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 617,
+   "en": "even get a bite of that swanky food.",
+   "pt": ""
+  },
+  {
+   "id": 618,
+   "en": "I got some sides to go with it too.\\n",
+   "pt": ""
+  },
+  {
+   "id": 619,
+   "en": "Nothin' exactly on the level of Dekopompo's\\n",
+   "pt": ""
+  },
+  {
+   "id": 620,
+   "en": "feast, but good stuff.",
+   "pt": ""
+  },
+  {
+   "id": 621,
+   "en": "I know this doesn't really make up for it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 622,
+   "en": "but hey. It's the thought that counts, right?",
+   "pt": ""
+  },
+  {
+   "id": 623,
+   "en": "...I dunno. This is pretty good in its own way.",
+   "pt": ""
+  },
+  {
+   "id": 624,
+   "en": "Glad to hear it.",
+   "pt": ""
+  },
+  {
+   "id": 625,
+   "en": "Ukon offers me the bottle.",
+   "pt": ""
+  },
+  {
+   "id": 626,
+   "en": "I lift my cup in response, and he pours me a\\n",
+   "pt": ""
+  },
+  {
+   "id": 627,
+   "en": "beautiful amber liquid.",
+   "pt": ""
+  },
+  {
+   "id": 628,
+   "en": "Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 629,
+   "en": "I take the bottle next, and offer it to Ukon.",
+   "pt": ""
+  },
+  {
+   "id": 630,
+   "en": "Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 631,
+   "en": "Well, in any case--",
+   "pt": ""
+  },
+  {
+   "id": 632,
+   "en": "Cheers.",
+   "pt": ""
+  },
+  {
+   "id": 633,
+   "en": "The clinking of the two cups echoes with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 634,
+   "en": "strange serenity through the still night.",
+   "pt": ""
+  },
+  {
+   "id": 635,
+   "en": "Haku & Ukon",
+   "pt": ""
+  },
+  {
+   "id": 636,
+   "en": "Phew.",
+   "pt": ""
+  },
+  {
+   "id": 637,
+   "en": "We both finish our drinks, and let out sighs of\\n",
+   "pt": ""
+  },
+  {
+   "id": 638,
+   "en": "satisfaction.",
+   "pt": ""
+  },
+  {
+   "id": 639,
+   "en": "That's some good stuff...",
+   "pt": ""
+  },
+  {
+   "id": 640,
+   "en": "...Yeah. Damn good.",
+   "pt": ""
+  },
+  {
+   "id": 641,
+   "en": "I'm not a fan of his interior decorating, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 642,
+   "en": "you were right about his food and drink.",
+   "pt": ""
+  },
+  {
+   "id": 643,
+   "en": "I have to worry about my wallet when I drink,\\n",
+   "pt": ""
+  },
+  {
+   "id": 644,
+   "en": "while that fatass chugs this quality stuff...",
+   "pt": ""
+  },
+  {
+   "id": 645,
+   "en": "It's a cruel world we live in.",
+   "pt": ""
+  },
+  {
+   "id": 646,
+   "en": "Heh heh... Look at that, kid. The moon's filled\\n",
+   "pt": ""
+  },
+  {
+   "id": 647,
+   "en": "up just right tonight.",
+   "pt": ""
+  },
+  {
+   "id": 648,
+   "en": "Drinking and enjoying the moonlight like this\\n",
+   "pt": ""
+  },
+  {
+   "id": 649,
+   "en": "with a friend... I'd say that's real luxury,\\n",
+   "pt": ""
+  },
+  {
+   "id": 650,
+   "en": "wouldn't you?",
+   "pt": ""
+  },
+  {
+   "id": 651,
+   "en": "Ukon gazes fondly up at a perfect half-moon.\\n",
+   "pt": ""
+  },
+  {
+   "id": 652,
+   "en": "It almost looks like one of our cups.",
+   "pt": ""
+  },
+  {
+   "id": 653,
+   "en": "Shame it's not a full moon, but after a few days\\n",
+   "pt": ""
+  },
+  {
+   "id": 654,
+   "en": "we'll get to see it in all its brilliance...",
+   "pt": ""
+  },
+  {
+   "id": 655,
+   "en": "Hey, a full moon isn't the only kind.\\n",
+   "pt": ""
+  },
+  {
+   "id": 656,
+   "en": "I kinda like being able to see both the light\\n",
+   "pt": ""
+  },
+  {
+   "id": 657,
+   "en": "and the shadow.",
+   "pt": ""
+  },
+  {
+   "id": 658,
+   "en": "And besides, it looks a bit like one of these\\n",
+   "pt": ""
+  },
+  {
+   "id": 659,
+   "en": "cups. Kinda like we're sharing a drink with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 660,
+   "en": "moon, huh?",
+   "pt": ""
+  },
+  {
+   "id": 661,
+   "en": "...Hahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 662,
+   "en": "Never took you for a poet. Yeah, now that you\\n",
+   "pt": ""
+  },
+  {
+   "id": 663,
+   "en": "mention it, it does look like a cup.",
+   "pt": ""
+  },
+  {
+   "id": 664,
+   "en": "Heh... Light and darkness. Kinda like a certain\\n",
+   "pt": ""
+  },
+  {
+   "id": 665,
+   "en": "someone I know.",
+   "pt": ""
+  },
+  {
+   "id": 666,
+   "en": "He's got a face that lights up for the world\\n",
+   "pt": ""
+  },
+  {
+   "id": 667,
+   "en": "to see, but a shadowy one too. Wonder which one\\n",
+   "pt": ""
+  },
+  {
+   "id": 668,
+   "en": "is his real face.",
+   "pt": ""
+  },
+  {
+   "id": 669,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 670,
+   "en": "Who knows...? Oshtor and Ukon...\\n",
+   "pt": ""
+  },
+  {
+   "id": 671,
+   "en": "Neither of them are whole people.\\n",
+   "pt": ""
+  },
+  {
+   "id": 672,
+   "en": "Not on their own.",
+   "pt": ""
+  },
+  {
+   "id": 673,
+   "en": "Ukon mumbles quietly, like he's saying it more\\n",
+   "pt": ""
+  },
+  {
+   "id": 674,
+   "en": "for himself. He's quiet for a while, gazing\\n",
+   "pt": ""
+  },
+  {
+   "id": 675,
+   "en": "skyward.",
+   "pt": ""
+  },
+  {
+   "id": 676,
+   "en": "...Hey, kid. There's something I want to ask you.\\n",
+   "pt": ""
+  },
+  {
+   "id": 677,
+   "en": "You don't have to answer if you don't want to.",
+   "pt": ""
+  },
+  {
+   "id": 678,
+   "en": "Hm? What's this all of a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 679,
+   "en": "How does it feel... to have no memories of your\\n",
+   "pt": ""
+  },
+  {
+   "id": 680,
+   "en": "past? Do you ever want them back?",
+   "pt": ""
+  },
+  {
+   "id": 681,
+   "en": "Oh, that? Well, it feels... You know, it\\n",
+   "pt": ""
+  },
+  {
+   "id": 682,
+   "en": "really hasn't bothered me before.",
+   "pt": ""
+  },
+  {
+   "id": 683,
+   "en": "And wanting my memories back... I mean, I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 684,
+   "en": "pretty satisfied with how my life is going\\n",
+   "pt": ""
+  },
+  {
+   "id": 685,
+   "en": "without them.",
+   "pt": ""
+  },
+  {
+   "id": 686,
+   "en": "Besides, the memories I get back might not\\n",
+   "pt": ""
+  },
+  {
+   "id": 687,
+   "en": "necessarily be good ones, you know?",
+   "pt": ""
+  },
+  {
+   "id": 688,
+   "en": "Haha... Figures I'd get an answer like that\\n",
+   "pt": ""
+  },
+  {
+   "id": 689,
+   "en": "from you, kid.",
+   "pt": ""
+  },
+  {
+   "id": 690,
+   "en": "I may not be whole myself, what with the huge\\n",
+   "pt": ""
+  },
+  {
+   "id": 691,
+   "en": "gap in my past, but I'm alive and I'm doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 692,
+   "en": "fine.",
+   "pt": ""
+  },
+  {
+   "id": 693,
+   "en": "And having no past means I don't have to act out\\n",
+   "pt": ""
+  },
+  {
+   "id": 694,
+   "en": "two different parts, like you do.",
+   "pt": ""
+  },
+  {
+   "id": 695,
+   "en": "True...",
+   "pt": ""
+  },
+  {
+   "id": 696,
+   "en": "Guess we're similar in that way.\\n",
+   "pt": ""
+  },
+  {
+   "id": 697,
+   "en": "Neither of us feel like we're whole people.",
+   "pt": ""
+  },
+  {
+   "id": 698,
+   "en": "'Course, compared to you, I have a family I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 699,
+   "en": "call my own, so maybe I'm a little better off.",
+   "pt": ""
+  },
+  {
+   "id": 700,
+   "en": "Ukon pensively stares into the distance, drinking\\n",
+   "pt": ""
+  },
+  {
+   "id": 701,
+   "en": "from his cup in the silence.",
+   "pt": ""
+  },
+  {
+   "id": 702,
+   "en": "So... do you ever feel afraid about not having\\n",
+   "pt": ""
+  },
+  {
+   "id": 703,
+   "en": "anything to fall back on?",
+   "pt": ""
+  },
+  {
+   "id": 704,
+   "en": "Not really. I got used to it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 705,
+   "en": "I mean, life happens, right?",
+   "pt": ""
+  },
+  {
+   "id": 706,
+   "en": "Heh... I really envy you for that attitude.",
+   "pt": ""
+  },
+  {
+   "id": 707,
+   "en": "Envy?",
+   "pt": ""
+  },
+  {
+   "id": 708,
+   "en": "I may not look it, but I AM from a noble family.\\n",
+   "pt": ""
+  },
+  {
+   "id": 709,
+   "en": "A poor one, anyway, from out in the country.",
+   "pt": ""
+  },
+  {
+   "id": 710,
+   "en": "There was me, my mom, Nekone, and my dad.",
+   "pt": ""
+  },
+  {
+   "id": 711,
+   "en": "My dad was strict, but kind... He spent all his\\n",
+   "pt": ""
+  },
+  {
+   "id": 712,
+   "en": "time with the people. Really understood them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 713,
+   "en": "He was my hero.",
+   "pt": ""
+  },
+  {
+   "id": 714,
+   "en": "I trained myself so I could be like him one day.\\n",
+   "pt": ""
+  },
+  {
+   "id": 715,
+   "en": "Studying, cramming my brains out, working hard...",
+   "pt": ""
+  },
+  {
+   "id": 716,
+   "en": "It never felt tough to me, though.\\n",
+   "pt": ""
+  },
+  {
+   "id": 717,
+   "en": "All I felt was pride.",
+   "pt": ""
+  },
+  {
+   "id": 718,
+   "en": "I chased my dad's legacy all the way to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 719,
+   "en": "imperial capital... and after a bunch of\\n",
+   "pt": ""
+  },
+  {
+   "id": 720,
+   "en": "coincidences, I'm now Imperial Guard of the Right.",
+   "pt": ""
+  },
+  {
+   "id": 721,
+   "en": "But like I told you, I found out there were more\\n",
+   "pt": ""
+  },
+  {
+   "id": 722,
+   "en": "and more things that Oshtor just couldn't do.",
+   "pt": ""
+  },
+  {
+   "id": 723,
+   "en": "And that's why you started to play the part of\\n",
+   "pt": ""
+  },
+  {
+   "id": 724,
+   "en": "Ukon. Yeah, I remember you talking about that.",
+   "pt": ""
+  },
+  {
+   "id": 725,
+   "en": "Heh, yeah. It was embarrassing at first, but I\\n",
+   "pt": ""
+  },
+  {
+   "id": 726,
+   "en": "realized Ukon was a lot closer to my image of\\n",
+   "pt": ""
+  },
+  {
+   "id": 727,
+   "en": "my dad.",
+   "pt": ""
+  },
+  {
+   "id": 728,
+   "en": "It was... Ukon's life that I had been striving\\n",
+   "pt": ""
+  },
+  {
+   "id": 729,
+   "en": "toward all this time. Not Oshtor's.",
+   "pt": ""
+  },
+  {
+   "id": 730,
+   "en": "But I can't just shirk the duties I've taken\\n",
+   "pt": ""
+  },
+  {
+   "id": 731,
+   "en": "on... Ah, I'm just venting now.",
+   "pt": ""
+  },
+  {
+   "id": 732,
+   "en": "The classic rags to riches story. Except you\\n",
+   "pt": ""
+  },
+  {
+   "id": 733,
+   "en": "just see it as a bunch of coincidences...\\n",
+   "pt": ""
+  },
+  {
+   "id": 734,
+   "en": "Kind of ironic.",
+   "pt": ""
+  },
+  {
+   "id": 735,
+   "en": "But with you around, I think I'm actually\\n",
+   "pt": ""
+  },
+  {
+   "id": 736,
+   "en": "enjoying myself more.",
+   "pt": ""
+  },
+  {
+   "id": 737,
+   "en": "Where'd that one come from?",
+   "pt": ""
+  },
+  {
+   "id": 738,
+   "en": "If I'd gone alone, things might've gone public,\\n",
+   "pt": ""
+  },
+  {
+   "id": 739,
+   "en": "and made a huge mess. But thanks to you, it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 740,
+   "en": "all settled, neat and tidy.",
+   "pt": ""
+  },
+  {
+   "id": 741,
+   "en": "So... just got me thinkin'.",
+   "pt": ""
+  },
+  {
+   "id": 742,
+   "en": "Whatever obstacles lie in our path, as long as\\n",
+   "pt": ""
+  },
+  {
+   "id": 743,
+   "en": "you're with me, I'll get over 'em. Somehow.",
+   "pt": ""
+  },
+  {
+   "id": 744,
+   "en": "So... what? You saying you're gonna drag me\\n",
+   "pt": ""
+  },
+  {
+   "id": 745,
+   "en": "along on more crazy plans like today?",
+   "pt": ""
+  },
+  {
+   "id": 746,
+   "en": "Hahaha!",
+   "pt": ""
+  },
+  {
+   "id": 747,
+   "en": "\"Hahaha\" my ass! I asked you a damn question.",
+   "pt": ""
+  },
+  {
+   "id": 748,
+   "en": "Gahahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 749,
+   "en": "And we talk together like this, laughing and\\n",
+   "pt": ""
+  },
+  {
+   "id": 750,
+   "en": "drinking, until sunrise.",
+   "pt": ""
+  }
+ ]
+}

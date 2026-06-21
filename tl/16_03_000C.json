@@ -1,0 +1,1525 @@
+{
+ "file": "16_03_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Don't you worry, Yuuri! I'm here to protect you.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Ah... Th-Thank you...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "But, um, it's hard to walk when you're...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Oh, don't worry about that, silly.\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "I'm just supporting you!",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "No, I mean...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Man, what am I gonna do? Atuy still doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "know about Yuuri's lover, let alone her gender.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "To make matters worse, I thought she was just\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "forming a little crush, but she's head over\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "heels.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "It... kinda feels too late to just tell her\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "the truth and hope for the best.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Yeah, all right. I haven't heard anything,\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "haven't seen anything. Nope. Nothing going on\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "at all.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Urgh... This smell is... rough.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "We happen to be in a sewer, so yes. It is.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Be that as it may, you don't have to be so\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "blunt about it...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "It cannot be helped. Egress via the sewer\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "tunnels is the best method of escaping\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "detection.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Take comfort in the fact that we will not be\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "traversing the sewer canal proper, if nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "else.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "...If I recall... The canal below us is\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "expressly for waste.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Yeah, this is probably better than trudging\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "through that by a mile.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Hey, Yuuri, are you hungry? I made bento, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "we can eat together, if you like.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Huh? N-No, thank you, that's...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Whoa, there, take it down a notch or three.\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "A romantic bento lunch in the sewers is NOT\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "happening.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Watch your step, you two. You don't want\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "to trip down here.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "O-OK--",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "I understand why we're here, but maybe a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "warning next time...?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "I'm sorry for putting you through all this\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "trouble.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Huh? Oh, no, I didn't mean it like that...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Sorry. If you really can't deal with it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "just tell me. I'm not forcing you to do\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "anything, here.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "N-No, not at all, really--",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Really? If that's the case, then don't mind if\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "I do. I'm outta h--",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "*Swish*...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Kuon's tail slips efficiently around the crown\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "of my head.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "*KRRKKKKK KRKK KRK--*",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Ow ow OW OK IT WAS JUST A JOKE--",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Dear sister, perhaps you SHOULD let him go\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "back, if he desires it so much.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "If you throw him into the channel ahead, he\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "should be able to get out by riding the flow.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "By way of the sewer canal, naturally.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "You're right. Let's do that.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Now, hold on, that's not even funn--",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "I'm only kidding, but hopefully you've\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "learned your lesson.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "We aren't throwing him in, then?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Sh-She's not joking...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Nekone is scary. Really scary.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "*Squeak, squeak--*",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Eep!?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Whoa, there--",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Are you OK?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Y-Yes, thank you...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "It's dangerous there. Walk on this side a\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "little more.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "...OK.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Eek, my foot slipped!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Ah!? Hey--",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "It's so scaaary down here. Is it OK if I get\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "closer to you?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "It's like I'm watching a farce...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "It should be this way. Oshtor's map says\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "we should take the next left, then...\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "We're getting close.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Thank God. We'll be free of this smell, at\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "least.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Hey Yuuri, what are you gonna do when all this\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "is over?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "After this? I'm leaving the capital behind.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Eh? Really?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Yes. The plan is to meet with another escort\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "outside the walls, then go on from there.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Oh, crap, she's looking this way.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Did I say something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Huh... That sounds, um... rough.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "I know! Maybe together--",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "--we'll be able to make the handoff without\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "a hitch.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Sorry, Atuy, but I'm not gonna let you say it.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Geez, don't pop a vein making that face.\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "I said it for your sake!",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "I had my doubts, but she's really planning to\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "go with her...?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Naturally, I have calculated the most efficient\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "route to our goal while still considering\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "stealth.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Even if we are pursued, shaking off any tails\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "or shadows should be a matter of course.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "...She says that all matter-of-factly, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "she's still puffing out her chest.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "You really are great at devising these plans\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "for us, Nekone.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "I-I... I am not so great as that.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "You needn't be so modest! You really are\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "incredible, Neko. Give yourself some credit.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "So, uh, what are we gonna do if there's an\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "ambush at the exit? All our sneaking won't\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "mean jack.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "...I, uh.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Say, for instance, if they came advancing out\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "of th--",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Ad... vancing...?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Way to jinx it, love.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Is it that fun bullying Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "N-Now wait a second, how did you get THAT out\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "of what I said? Your logic doesn't make any\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "sense--",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Ahem. I don't know who you are, but I take it\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "you have some business with us, gentlemen?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Weeeell, seems we surprised you. Nah, we're\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "just lookin' for somebody.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Someone called... Yuuri. That ring any bells?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Nope, can't say it does.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Huh. Then I guess it can't be helped. Shame.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Why don't you keep us company for a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "while, huh?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Ruffian",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Eh heh heh...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Ruffian",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Lucky us. They're all lookers, every one of\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "'em.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Bastards...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Wh-Who are you people--",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Weren't you busy looking for someone?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Oh, don't get me wrong, we got that to do.\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "But I ain't gonna look a sexy gift horse in\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "the mouth.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Heh heh. So many beauties in such an obscure\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "place... Can you blame a guy for takin' what\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "life gives?",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Nekone, get behind me!",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "So... the group pursuing Yuuri finally showed\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "up, but they can't see through the disguise.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "...But they're total lowlives, so we're gonna\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "get jumped anyway.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "What's this hazy feeling...?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Whoa, now, don't you move. Resist if that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "your thing, but you don't wanna be damaged\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "goods, now, huh?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "We'll show you a REAL good time if you play\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "along, heh...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Ngh--",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Hey, now, didn't I just tell you not to move?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "We can sell the men to the right buyers, too.\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Don't go givin' us trouble, now.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "We don't mind killin' one of you as a warning,\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "if we hafta.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "How interesting... So there are men like this\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "even in the Mikado's own holy city.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "The capital's become so dense that this kind\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "of thing happens right under the Mikado's nose...",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Sir Haku...",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Hm? Hey, it's gonna be all right.\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "You'll be safe. Promise.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Yee hee. Awful confident, aren't you, big guy?\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Showing off in front of your ladyfriend?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Just how are you gonna protect her, huh?",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "What do you mean \"how\"...?",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Hah, all right. This one's mine--",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "♪... ♪~♪...",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "♪♪♪--!",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "I didn't say it was gonna be ME protecting\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "her.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Like--really, now. Does she even need me to\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "protect her?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Y-You son of a bitch!",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Ahahaaa. You said you didn't mind if we\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "resisted, right?",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Maybe YOU were the one showing off and trying\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "to look tough in front of all the girls?",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Y-You bitch--",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Ah, what a shame. Only unrefined people take\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "the truth so harshly.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Why y--",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Don't just needlessly provoke them, please.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "But... Tch. One, two, three... They almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "outnumber us two to one.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Under normal circumstances, that'd be cause for\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "worry, but they just seem to be local hooligans.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "They're no match for us. Actually, I kinda feel\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "sorry for them.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "What's more, Kuon said Atuy is pretty skilled.\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Kuon, of all people. That's high praise.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "She was so happy about bringing Atuy on that\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "she couldn't stop laughing. Like, what the hell?",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "You chose the wrong people to attack, buddy.\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Not that I'm gonna take pity on you for it.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Urk... Uh...",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Hey, you lot. You're bad guys, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Huh? What kind of idiot are you?\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Don't you get what's goin' on here?",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "BLURGH--",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Then I suppose I don't have to hold back,\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "now, do I~?",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Hurk--",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "What just happened? That was so fast,\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "I couldn't make out what...",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Gyaaaah!!",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Just what are you doing to my dear sister, cur?",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "AAAAAARGH!",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "How DARE you. The sheer audacity, humiliating\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "me in front of her...",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "N-Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Wh-What... What ARE you guys...?",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Oh, right.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "What I said earlier, about not knowing a Yuuri?\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "I'm afraid that was a lie.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "The Yuuri you're looking for is riiight here.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Hey, y-you--",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "I... um...?",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "Why are you deliberately exposing her? Come on--",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "You can run if you like, but... Will your\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "employer let you live, having seen your prize\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "and fled?",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "AAAAAAH!!",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Gah--",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "So.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "What are you going to do?",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "Wait a second. Is she throwing out the option\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "of running away, here? She did that on purpose!",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "She's using Yuuri as bait to draw them all out\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "and eliminate the problem here, but...",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "In a situation like this, the safety of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "person you're guarding should take priority.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "Guh... Kill them!",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "Ruffian",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "RRRAAAHHH!!!",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "Nngh, all right. Let's mop these guys up.",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,850 @@
+{
+ "file": "19_04_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Your days of villainy are over, Moznu!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Grah, gah, *cough*... D-Damn it all...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Yes! Thanks to Kuon's smoke bombs, everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "went off without a hitch.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "We round up all the unconscious bandits\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "and tie them up.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "There's barely any resistance, so we're done\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "in no time.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "...That smoke really was our ace in the hole.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "...Are these people really going to be all right?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Eh, nothing life threatening... I think.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "You think...?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Kuon didn't know how it would turn out, and it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "not like we tested the thing beforehand.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Now all that remains is to serve them up to\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "justice.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "I suggest you use your stay in prison to reflect\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "on your crimes against the Nosuri Bandits' name.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Hold on a sec.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "*Snap*",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "As Nosuri begins striding toward Moznu, I stop\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "her and snap my fingers.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Wh-Wha... Who are all these--\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Wait! What are you...!? S-Stop...\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "STOOOOOOOOOOOOOOOOP!!!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Suddenly, Ougi and the Nosuri Bandits emerge from\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "the shadows... and begin stripping Moznu and his\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "gang of all their clothes.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Eeek!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Wh-What are you...?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "...And what exactly is this?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Oogh... I believe I'm going to be ill.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Everybody looks appalled by the scene taking place.\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "All the girls hastily avert their gazes.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Wh-What is all this?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "The finishing touch. We need to make this as\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "convincing as possible.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Convincing? What's going to be convincing about\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "a horde of naked thugs...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "If we bring them in now, it'll just look like we\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "took down a regular old group of bandits.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "We want it absolutely clear that this guy's been\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "posing as the leader of the Nosuri Bandits...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Which is why--",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "WHAT the FUCK!?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Before I can finish, I hear Moznu wailing in\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "anguish.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Nosuri glances over to see what's going on...\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "and freezes.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Wh-Wh-What the shit are you tryin' to pull,\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "dressin' me up like this!?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Before her is... a whole new Moznu.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "He's dressed in the same clothes as Nosuri,\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "his face slathered in makeup.\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "The sight is... arresting.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "I've fought in a number of wars now... but I've\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "still never seen anything this awful...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Atuy hastily dashes to the far corner of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "area the moment she sees him.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Bleaagghhh...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Wh-What exactly is...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "...This is cruel and unusual.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "The disgust is clear in everyone's voices.\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Nekone and Rulutieh... seem to be at a complete\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "loss.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "...OK, I think we're all ready.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Ready for WHAT!? What the fuck are you plannin'\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "on doin' to me after dressin' me in THIS shit!?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "With all of them disguised like this, it'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "clear they've been masquerading as...\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "uh, Nosuri?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Ignoring Moznu's yells, I glance to my side.\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Nosuri's shaking, like she's on the verge of\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "tears.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "M-My bandit finery...! I-I was saving those for\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "a special occasion!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "G-Gaaah!? Wh-What're yeh doin' to me NOW!?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Hey, come on! We just finished squeezing him\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "into that!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Are you insane!? Th-That came out of MY wardrobe!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "It's a necessary evil. Sorry, but you'll have to\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "just give it up.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "I manage to hold Nosuri back from reclaiming her\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "clothes from Moznu.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "She stares at Moznu with soulless eyes for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "while, then weakly slumps to the ground.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "M-My favorite ensemble... It took almost all\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "my savings to satisfy that merchant...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "A-And now... it's ruined... I'll never be able\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "to wear it again...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Ougi, who appears to have finished his work,\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "places a reassuring hand on her shaking shoulder.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I know how difficult this must be, but you must\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "understand that it was for the greater good.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "But... But...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Huh. I get the feeling she didn't hear a word\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "of my explanation... Ah, well.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "All right, time to wrap this up--",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "W-Wait just a damn second!\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Y-You're not gonna turn me in like this, are yeh!?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "'Course I am.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Not like this... N-No!\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Anythin' but THIS! PLEASE!!",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Take 'em away. And make it flashy when you haul\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "them in. Make sure everyone gets a good look.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "NOOOOOOOOOOOOOO!!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Heh heh heh... And now, time to get a look\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "at this treasure...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "All their stolen goodies belong to me now...\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "and I can finally start living the easy life...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "You're still scheming something, aren't you?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Well, how about we take a quick look in the... Huh?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Just as I drift back to reality, I suddenly smell\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "something burning.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "My stomach sinks, and I turn around to find...\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "the bandits' hideout engulfed in flames.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "The fire dances and rises, casting a warm light\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "over the caves, like a massive, guttering torch.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Wh--!? Fire!? H-How!?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "My, what a magnificent blaze.\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "I daresay the spectacle is a fitting end\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "to a victorious night.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Wh-What are you... How did it catch fire!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "What could possibly have caused this!?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Well, about those smoke bombs...\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "I think I did mention they were a bit unstable.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Why didn't you SAY--W-We need to put it out, NOW!",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "W-We can't. Now that the fire's that big,\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "there's no stopping it...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "It's not too late! Water!\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Where's the water!?",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "U-Um... I think I see a bucket over there...?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Here!",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Ah--",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "That's--",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Take this!",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "WHAAAARGH!?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "The moment I douse the fire, it immediately\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "begins burning even stronger.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Hot, HOT! What's going on!?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "I believe that is oil you just threw on the fire.\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Of course it will burn more fiercely.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "OIL!? Who the hell leaves a bucket of oil\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "lying around!?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "The wooden platforms burn even brighter, before\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "beginning to crumble with a crunch of timber.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "I-It's burning... all burning...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "What are you doing, Haku!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "It's dangerous to go in!",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Let go of me! My life of luxury!\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I could almost taste it...!",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "What are you talking about!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "You're going to kill yourself in there!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Kiwru hurriedly rushes to me, holding me back.\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "The fire burns merrily, spreading across the camp.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Why...? It wasn't supposed to be like this...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "It'll be nothing but ash soon. I fall to my knees,\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "slamming my fist against the ground miserably.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Easy come, easy go, I suppose they say.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "And this is a prime example of it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "How very educational.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "It just goes to show that the best way to make\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "money is through hard, honest work.",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,885 @@
+{
+ "file": "18_03_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "And that is the plan!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "The man Anju loves should be arriving any\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "moment, now...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Be sure not to hurt him. Don't go all-out--\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "we need HIM to be the one to shine here,\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "after all.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Just pretend to lose, go down, and let him rush\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "in to rescue Anju. You all got that?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Thieves",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Yes, ma'am!",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "That's what I like to hear! Good luck, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Thief",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "A fake kidnapping, huh...? Boss sure gets some\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "weird ideas, sometimes...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Thief",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Yeah, she's gettin' to be quite the busy bee.\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "This is elaborate even for her, though.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Thief",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Bah, it'll be fine. What're you complaining for?\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "It's not like we've had a ton of work, lately.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Thief",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "True. And this job actually sounds like it could\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "be fun.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "You. Nosuri, was it?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Hm? What is it?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Your men's lack of passion for this mission\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "concerns me. Their spirit seems... lukewarm,\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "at best.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Ahahaha! Nothing could be further from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "truth.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Fear not! My men are hardly \"lukewarm.\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Each possesses a fiery spirit!",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "A fire burns in the heart of every last one of\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "them, blazing brightly to aid in your quest for\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "love!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Astounding. I suppose I should have expected\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "no less from the followers of a good woman.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Ahahaha! Indeed you should.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Thief",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Boss, we just got word from the lookout. Looks\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "like the guy we've been waiting for is on his\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "way.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Then he's finally come.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "He said to me long ago that he'd fly to me if\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "ever I was in need... Truly, this is the man\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "I love.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "He's here sooner than I expected, but it\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "shouldn't affect the plans...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Thief",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Well, uh. Boss. About that. It looks like he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "got... other people with him. Like, a bunch.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Wh-What!? But I t--I told him to... come...\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "alone...? In my... message...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "...Uh.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Is something amiss?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I-It's nothing. Nothing at all! This is all\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "still w-well within my expectations. Not to\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "worry...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Hurry now, Oshtor. Your Anju awaits you.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Expecting Oshtor? Yeah, sorry to disappoint.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "H-Haku!? What are YOU doing here!?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "...I can't believe it. She actually went through\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "with it.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "I believe it is reasonable to conclude she\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "possesses absolutely no capacity for\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "forethought.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "I can feel that dark aura coming from Nekone\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "even stronger, now...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "A-Ah... I don't think we should be saying that\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "sort of thing to the princess...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "My stomach...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "It can't be helped. A girl in love's got a\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "one-track mind! I'd do the same in her shoes,\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "I bet.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "For the sake of not making all our lives hell,\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "please don't. Ever.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Hm? That man... I've seen him somewhere\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "before...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Wh--!? YOU?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "THIS is the man Anju has such strong affection\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "for? That's some odd taste...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "A-A-Absolutely not! HAKU! What are you doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "here!?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "OSHTOR!! Where is my Oshtor!?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Well, for one thing, I haven't told him a word\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "of what's happening, so he's not coming.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "WHAT!? Why would you withhold information from\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "him? There's no POINT if he knows nothing of\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "this!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Well, the \"ransom letter\" said not to contact\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "the guard, right?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "He's pretty much the head of the ENTIRE guard.\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "I was just following your orders. Can you blame\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "me?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "W-Wait... truly?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "N-Now, uhm. Now that you mention it, I do recall\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "putting something like that into the letter...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "How could this be...?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "At any rate, let's put an end to this whole\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "farce. Quit goofing off and let's get you home.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "There is no \"goofing off!\" This is a deadly\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "serious matter, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "That attitude just makes it even worse.\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Would you stop and consider your position for\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "just a moment?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "You go off and do as you please, never stopping\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "to think of how many people you cause trouble\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "for!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "What false accusations! I have caused trouble\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "for no one.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Yeah, I'm gonna go ahead and say you're the only\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "one who thinks that.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "A single sneeze from you can have repercussions\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "as deep as forcing a family onto the streets.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Don't you understand the responsibilities of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "princess, let alone the IMPERIAL princess?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "What nonsense is this? A sneeze forcing\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "homelessness upon a family? You speak in\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "gibberish.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "D-Dear sister, is something the matter? Are you\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "hurt? Why are your hands over your ears...?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "...A-Ahaha. What... nice weather we're having\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "lately...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "I-I... suppose so?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "I'm getting a little, um, bored? Yeah, bored\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "of this place. Why don't we go hit the...\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "th-theatre?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Ah... I don't think that's...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Let's get you home before this g--Well, it HAS\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "gotten out of hand, but it can still be\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "salvaged.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Tch. I understand your intent, now. You make\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "these claims merely to confuse me!",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "But I will not succumb! Not until my Oshtor\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "arrives, that I may declare my truest feelings\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "to him!",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Osh... tor?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Oshtor... Where have I heard that name...?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Nosuri! This man and his company seek to tear\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "my Oshtor away from me!",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Eh?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Please, you MUST help me! I can only rely upon\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "you, now!",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "What the hell are you talking about?\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Come on. Let's go home.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "I. WILL. NOT!!",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Hold it!",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Not only do you dare to interfere with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "maiden's love, but you seek to separate her\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "from her intended?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "I'll put a stop to your meddling for good.\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "For that is what a good woman would do!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Great. You've gone completely nuts, too.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Change of plans, men! We show these brigands\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "no mercy! Grind them into the ground!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Thief",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Heh, that's more like it!",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Thief",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Sorry, man. Nothing against you, but if the boss\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "wants you to take a nap, time to put you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "sleep!",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Wh--? Damn it, why does it always have to come\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "to this?",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Fine! You wanna play rough? Then let's play!\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "We'll DRAG the princess back if we have to!",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Wh--Drag!? B-But--",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "That's right! We won't tolerate any more of\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "your selfishness!",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Yeah! Time to give it my all!",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Urgh...",
+   "pt": ""
+  }
+ ]
+}

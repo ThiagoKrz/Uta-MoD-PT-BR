@@ -1,0 +1,1395 @@
+{
+ "file": "19_08_500S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Dear sister, it would appear the tea is ready.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Hm. Ah... A lovely scent.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I was recently fortunate enough to acquire these\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "leaves from Nagira... Tea of once-in-a-lifetime\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "rarity. The cost was dear, but worth every coin.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Very well done. It seems you have improved your\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "skills as well.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Your approval is my vindication.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Would you like some as well, Kiwru?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Please, yes...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "...So... what exactly are you two doing here?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "When I get back to the Hakurokaku, I find Nosuri\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "and Ougi lounging around like they own the place.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Oh? You've finally returned! You kept us all\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "waiting.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Don't blame me. I don't recall anyone ever\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "making an appointment. So what do you want?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "What are you talking about? You were the one\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "that told us to come here.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "That's exactly why we came all the way here.\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "To reject us now... What a heartless man!",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Hey, hold on. I don't remember saying anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "like that.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Hahaha! You card, you! By the way, is it\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "lunchtime yet? I'm famished! For today, I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "thinking... poultry.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "...This is hopeless.\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "She's not listening.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Whatever could be the matter, Haku? Your\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "expression bespeaks a sudden... sourness.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Argh... Look, can I have a moment?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "I drag Ougi to a corner of the room.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Your sister's getting me nowhere, so I'm going\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "to ask you...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Why are you two still in the capital? I thought\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "you were going into hiding until things blow\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "over.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Aha... Judging by your reaction, I presume you\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "have not heard the news from Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "He has arranged matters so that we will take\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "residence here as well. You do need more help,\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "do you not?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Oshtor's proposal was particularly favorable\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "to us, as well.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "I think it's a good idea, Haku. With Ougi on our\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "side, we will be able to accomplish a great deal.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "First I've heard of it! We do need more allies,\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "but I wish people would ask me first for these\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "big decisions...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "I do apologize, but had we waited, we would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "forced to leave our displaced comrades on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "streets.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "The decision was mine alone. If you seek someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "to blame, I will gladly assume full\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "responsibility.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Ah, I can't blame him for wanting to keep his\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "crew from being homeless...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "I'm not sure what you're all muttering about...\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "but it is rare to see Ougi so close with others.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Nosuri thinks aloud as she watches us whispering\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "to each other.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "...Er... Rulutieh?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "We did bear a similar burden.\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "I believe we came to an understanding.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "An understanding... right...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Does he mean the Moznu incident...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "I'm not sure there was ever a point I felt\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "CLOSE to this guy...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Well, I'm glad you're getting along. After all,\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "it seems we'll be here for some time.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "...You sure you're OK with that? What about\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "all that \"resurrecting your noble house\" stuff?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "You could be more subtle about wanting them to\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "leave! Have some tact.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "No, think nothing of it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Resurrecting our house, hm...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Nosuri stares off into the middle distance for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "moment... then gives a sad sigh, continuing on.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "These past few incidents have definitely...\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "put that future beyond our reach.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Oh, that's... I'm sorry, I don't know what I\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "can say...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Nekone hesitates, troubled by Nosuri's glum\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "outlook... but the bandit clenches her fist,\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "resolute.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "But! That is no reason for us to lose hope!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "I shall bide my time, and one day reclaim our\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "honor! Until then, I lay low here, and plan my\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "triumph.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Umm, I... I see...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "And this was a request from Oshtor himself!\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Who would be rude enough to decline such earnest\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "pleas?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Nosuri can't hide her prideful grin with that\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "proclamation.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "...You sure we should leave her like that?\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Sounds like she's getting a big head.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "I will continue in my sole duty of supporting\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "my dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Couldn't you at least try to admonish her?\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "This is why she's always messing things up.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "I am sure Brother has carefully thought this\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "through... Was there anything specific he asked\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "of you?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Well, he said all we needed to do was help you\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "all out. And with me here, your troubles are\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "over!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "That's wonderful news! Right, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "...In other words, more trouble for me.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "I can't help but sigh. But then it suddenly\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "hits me.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Wait a minute. Bandits or not, there's a ton of\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "them. If all of them are staying for a while...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "That's a pretty sizable team working for me!\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "I think we can forget about being short-staffed.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Quality over quantity has been our plan so far,\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "but it gets tough. And now I don't have to do\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "night patrols!",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "At the thought of my bright new future, I can't\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "help but grin. Ougi turns, his own smile placid.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "I'm afraid the others won't be accompanying us.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "What are you talking about? You had a whole crew\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "of people working for you.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Precisely. It would hardly be pragmatic to house\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "that many fugitives in secret.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "I... guess you have a point.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Thus, using Oshtor's connections, we have\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "secured them gainful employment in the villages\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "nearby.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Then that means... The only ones here at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Hakurokaku are...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "The two of us, yes.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Urrgh... No, even two people is more than before!\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Getting out of crappy jobs should be a lot\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "easier.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "All right then... I guess we'll have you start\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "off with some paperwork.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Might as well get rid of the most tedious job\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "around here...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "No... I think that kind of job should be left\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "to people who have actual skill in it.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "I'm afraid I don't have much of a head for\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "writing and calculation. Things would... turn\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "out poorly.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Poorly, huh...? You know, you could show some\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "effort before giving up like that.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "To clarify... whenever I try, this dizziness\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "overwhelms me and I fall unconscious.\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "It's futile!",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "So in other words, you just fall asleep on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "job. Great.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Then what about patrol duty? That doesn't take\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "a lot of brains.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "A capital idea! My first patrol route should be\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "around the gambling halls, as security is often\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "poor around--",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "It would behoove us not to make undue appearance\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "in public. Oshtor still wishes for us to lay low\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "for a while.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Hmm... Is that so? Well, I suppose that's that,\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "then.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "I must also ask that you refrain from patronizing\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "gambling parlors. We could be recognized at any\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "time.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "H-Hold on, I don't think we need to go that\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "far...!",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "I'm afraid we must.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Nosuri droops her shoulders in disappointment.\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "I'm doing the same, for different reasons.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Oshtor has also enlisted my help in some matters\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "of espionage, so I may not have time for much\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "else.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "No office work, and no patrol duty... What are\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "these two... even good for...?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Hm! I suppose all we can really help with is\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "arrests. Leave it all to us! Hahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Nosuri concludes with a proud laugh. A sudden\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "dizziness washes over me.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Keep it together, Haku. It's not like they'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "cut into our budget. Just pretend they're not\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "even here...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Oh, and I also heard you'll be paying for our\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "stay here. Your generosity does you credit!",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "...What!?",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Yes, that was what we were told by Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "...Is this true, Kiwru?",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "I believe Brother's words were, \"I am sure\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Lord Haku will be able to manage without any\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "problems.\"",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "That ASSHOLE. He just didn't want to deal with\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "any of this himself.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "I don't even have the will to complain anymore.\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "I'm not sure if Kuon can tell, but she speaks up.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "...We may need to cut down on certain things.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Wait, cut down? Cut down on what? Why is she\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "sighing...? And why is she looking at ME?",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "But to think the day would come that I stay in\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "the Hakurokaku as a proper guest... It's\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "astounding.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Did you have some memories here?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "It's a bit complicated... You just never know\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "where fate will take you, I suppose.",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "...OK, back up. What do you mean by\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "\"proper guest\"?",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Hahaha... Then even you had no idea at all.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "We, the Nosuri bandits, have been using the\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Hakurokaku's basement storage as a hideout\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "for eons!",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "To clarify, she means just us two.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Which would mean these two were angling to live\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "here from the start...",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "...U-Um, I've brought some tea.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "...Oh, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Still stiff from the shock, I gratefully accept\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Rulutieh's tea. Some tea leaves are still\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "floating...",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "...Hm. They say that means good fortune on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "horizon...",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "No, I'm sure. Something good's just around\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "the corner...",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "...Tea.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "We have prepared you tea, Master.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Uh... Huh? Well, I've already got--",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Enjoy.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Uh... Great. Thanks.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Um, I also have some snacks.\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Today I prepared some torayaki.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Oh, thanks! Mm, this looks good.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Snacks.",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Please, have some snacks. We have prepared\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "tamoyaki today.",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Uh, I'm not sure I can eat all thi--",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Enjoy.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "...Mmph.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Please don't tell me this is supposed to be the\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "good fortune...",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "As I mutter, I hear hurried footsteps coming\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "closer, and the sliding door opens with a slam.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Thank you all for the warm welcome!",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Excuse us.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Great. More trouble...",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Everyone's getting used to the princess's visits\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "by now. But she has made an impact on one\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "person...",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Y-Your Highness--",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Nosuri had been reclining, but she bolts up,\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "hurriedly trying to show deference to Anju.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Be at ease! No need for such formalities, Nosuri.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "We are friends, are we not? And there is no need\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "to act so humbly between friends.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Your Highness... I-I am still your friend?\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "I, whose house is disgraced, and who has\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "disrespected you so...?",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "It is I who have caused you so much trouble,\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Nosuri. I must ask for your forgiveness.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "I am not worthy of such kind words,\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Your Highness...!",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Nosuri seems deeply moved by Anju's words.\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "I can see tears welling up in her eyes, too...",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Of course, from my perspective, the two of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "are nothing but trouble...",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Sitting in the corner of the suddenly noisy\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "room, I feel a sudden sinking feeling.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Doesn't this just mean we have more good-for-\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "nothings loafing around the place now...?",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "...Forget it. Not going to think about it.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "I avert my eyes from the chaotic future ahead of\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "me, and focus on enjoying my tea while I still\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "can.",
+   "pt": ""
+  }
+ ]
+}

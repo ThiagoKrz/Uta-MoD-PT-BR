@@ -1,0 +1,1680 @@
+{
+ "file": "18_01_540S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Yawn...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Nngh. It's too early in the morning for this\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "much racket...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Pardon me! Excuse me, sir, coming through--",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Whup.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "The inn's housekeepers and workers dash up and\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "down the hallway with determination...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Are they setting up for a banquet or something?\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "They're working awfully hard, and awfully\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "early...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Something wrong, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Kuon nudges me from behind, looking as puzzled\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "as I am.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Oh, morning, Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Go wash up and get yourself properly awake,\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "huh? Big day today. ",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Big day?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "My confusion only grows. Am I forgetting\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "something obvious?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Uh, were we supposed to do something today?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Haku...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Kuon sounds exasperated.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "The nativity festival? Today? We've talked\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "about this before. Multiple times, actually.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "You can't have missed all the decorations that\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "have been going up recently...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Nativity... festival?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "...Oh. The princess of Yamato's birthday?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "I know you're not from around here, but try to\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "show at least a LITTLE interest in local\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "culture.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "I do show interest in local culture!\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Like... the food. And the booze.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "A-And the princess's birthday above all, of\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "course. What is she like, anyway?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "I mean, I hear a lot about the Mikado, but it\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "doesn't seem like anyone ever talks about his\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "kid.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Well, let's see...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Kuon tilts her head in thought as she conjures\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "a response.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "If the rumors are true, she's quite young, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "she's supposed to be very intelligent and\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "charming.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "\"Intelligent and charming\" is pretty bland,\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "honestly. That just makes her more of an\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "enigma...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Kuon lets out a small sound as she looks at me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "smiling.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Could it be a mysterious imperial flower's\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "caught your eye, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Eh, not particularly. I'm curious, more than\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "anything else.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "No point in chasing after the empire's\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "\"beautiful flower\" if it grows up beyond\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "the clouds.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Honestly, I'm more excited about the vendors\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "at this festival. I bet there'll be loads of\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "food.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Ahaha! Haku, you can really be childlike\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "sometimes.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "What, I'm the childlike one? Then why did your\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "tail start wagging when I mentioned the food\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "carts?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Kuon quickly stills her tail with her hands,\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "going red.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Urk.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "I-In any case, I was going to ask--Would you\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "want to... go see the festival together?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "The talk is that the princess will be paraded\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "through the city atop a mikoshi--a grand,\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "mobile shrine.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Kuon grabs my hand and starts pulling me along,\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "innocent wonder on her face at the prospect.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "If she wants to spend a day having fun,\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "I can hardly object.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "All right, all right. Let me go get dressed,\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "OK? I can't exactly go out looking like this.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "OK, but hurry!",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Yeah, yeah.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "As I turn to go get ready, it suddenly occurs\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "to me...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Where did Rulutieh and Atuy get off to?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Well, they're princesses too, aren't they?\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "They'll have duties of some kind at the palace.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Oh, right.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "It's easy to forget they're here as their\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "fathers' representatives. I'm so familiar with\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "them, now...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Nekone and Kiwru will be with them, too.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Shame we won't all be able to see it together,\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "but it's a festival, isn't it? I'm gonna enjoy\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "myself.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Ugh...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "As Kuon and I reach the main plaza, we find it\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "already packed with people...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Looks like everyone is clamoring to get a\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "glimpse of the imperial princess.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "I should've expected this place would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "packed...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Hey, Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Can I go home? All these people around me are\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "making me claustrophobic...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "At this rate, we're not even gonna get a look\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "at the shrine, let alone the princess.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "I think... I think I may have misjudged the\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "situation.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "A particularly loud cheer in the distance\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "interrupts us.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "It seems as though the princess's palanquin is\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "fast approaching...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "So, what do we do? If we stay here, the only\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "view we're getting is the back of this guy's\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "head.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "And then an idea occurs to me.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Hey, hang on. The parade goes all the way around\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "the capital, right? Does it go to the Mausoleum?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "I would imagine so...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "That's where she's supposed to step off the\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "shrine to greet the cityfolk.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Wouldn't it be better for us to wait over\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "there, then?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Maybe, but the parade travels slowly. It'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "take a while for it to get over there.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Even better. It's a pretty big place, and if\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "it'll be a while yet, it shouldn't be too\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "crowded.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "We came all the way here for this, and I'm gonna\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "be disappointed if we don't actually SEE\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "anything.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "I won't be satisfied until I can marvel at this\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "grand \"imperial flower\" you keep talking up.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Heh, I suppose you're right. We did come all\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "this way.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Oh, but first...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "If it's going to take a while, let's get some\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "food first.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Ultimately, we make our way out of the crowded\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "plaza and on to the Mausoleum.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "It's a much wider area than the plaza, and not\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "nearly as mobbed--at least not yet.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "This ought to be a good spot.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Agreed.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "We manage to find a spot near the front, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "settle in to wait for the parade with our food.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "As I glance over to where the princess is\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "supposed to arrive in front of the Mausoleum...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I spy a row of intimidating figures assembled\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "there, as though waiting for the palanquin.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "They have to be mononofu of some kind--\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "all of them are carrying weapons.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Who're those guys over there?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Kuon follows my gaze to the figures, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "nods knowingly.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "The Eight Pillar Generals.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "I suppose all eight of them have assembled to\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "meet the princess.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "So that's them...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Mhm. Just as their name implies, they're the\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "pillars that uphold the empire's military\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "might...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Vurai the Vanguard...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "He's extremely devoted to the Mikado, even for\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "a general, and is renowned for his raw strength.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Rumor is that his Akuruka was granted to him\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "because he showed astounding battlefield\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "prowess.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "An Akuruka...? You mean like Oshtor's mask?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Yep. They're something of a symbol of power in\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Not even all of the Pillars have them.\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "The Mikado has to recognize you as a peerless\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "warrior, first.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Raiko the Sage...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Word is he's not very skilled with weapons,\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "but he's an unmatched master of tactics and\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "strategy.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Supposedly, he's taken entire strongholds\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "without a fight. Not a single drop of blood\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "spilled, I think.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Capturing a fortress without fighting an actual\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "battle? Is he some kind of wizard?",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "He's also the elder brother of the Imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Guard of the Left, Lord Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "A family of bigwigs, eh...",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Soyankekur the Mariner...",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "He's Shyahoro's ruling owlo, but also commands\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Yamato's seas. All maritime trade goes through\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "him.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Not to mention he's a naval combat expert.\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "There's a reason pirates don't operate in\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Shyahoro waters.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "So that's Atuy's father... She really is a\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "bona fide princess, then.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "...I can see the resemblance, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Ozen the Harvester...",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "He fights well, but more important are the\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "agricultural miracles he works as owlo of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "wastelands.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "And he's also Rulutieh's father.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Who would've thought that a dainty little thing\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "like Rulutieh is this guy's daughter? He's\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "terrifying...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Tokifusa the Attuner...",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "He's not... really renowned for anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "specific, but he adapts easily to all sorts\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "of tactics.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "He's usually sent to put down rebellions, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "holds the line for the more specialized Pillars.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "He must be skilled, to adapt to any role like\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "that--but next to the others, he doesn't stand\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "out.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "He wields a bow that's longer than his own\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "height. Maybe Oshtor could set up a sparring\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "match for you?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Yeah, no thanks.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Woshis the Shadowlight...",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "He acts as a mediator for the other generals,\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "mostly. His serene personality is perfect for\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "it.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Huh... Could be my imagination, but have I seen\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "that guy before?",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "I don't know much about his past, but if he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "a Pillar, he must have the Mikado's utmost\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "trust.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "...Dekopompo.",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Urgh, right. He's one of the Eight Pillars too,\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "isn't he?",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Pretty sure you already know all you NEED to\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "know about him.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Welp. You don't have any other info on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "guy?",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Not a lot. There's not much out there,\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "honestly--I don't know why he's a Pillar to\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "begin with.",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "I totally forgot that windbag is one of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Eight Pillar Generals. Must be a pillar full\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "of bugs and rot...",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "And that leaves... oh, doesn't look like she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "up there, but her name is Munechika the\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Guardian.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Her specialty is defensive strategy, and she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "defended entire nations from barbarians.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "The Mikado bestowed an Akuruka upon her when\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "her extraordinary abilities became apparent.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Munechika must be accompanying the princess,\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "since she bears the duty of acting as her\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "guardian.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Makes sense...",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "I'm surprised you know all this.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "You know their names, matched their faces--\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "you even knew about Raiko and Mikazuchi being\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "related.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Have you been gathering info on them this\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "whole time?",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "I-I just... enjoy learning, I suppose?",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "That so?",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Y-Yes! It pays to know things. You need to\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "stop being so ignorant of all this, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "The Eight Pillar Generals are all household\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "names! Even children know them by heart.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "O...K?",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Yes!",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "...Oh! Look, the parade is coming!",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "A loud cheer goes up around us as I catch a\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "glimpse of the mikoshi--the mobile shrine--\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "not far off.",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "It's hard to make out her face, but that\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "general walking out in front must be\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Munechika...",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "And Oshtor and Mikazuchi have taken up their\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "positions on either side as the Twin Shields.",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "It's easy to forget Oshtor is a proper noble\\n",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "sometimes. But when I see him like this...",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "It makes me think the Oshtor we actually know\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "is just a dream.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "The portable shrine comes to a stop, and the\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "princess descends to meet the Eight Pillar\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Generals.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Here she comes...",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "Now then, let's see what the beloved princess\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "actually looks like.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "I lean forward toward the shrine to get a\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "better look...",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "Whoa...",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "I can't help but exclaim as I lay eyes on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "elegant, glittering clothing she's wearing...",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "...but I can't quite see her face.",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "A decorative cloth covers up most of her face--\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "I can't see a thing, no features, no\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "expression...",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "Her frame is very small, though. She must still\\n",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "be a child.",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "The regal princess stops before the crowd to\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "raise her hand, and the people around me go\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "wild.",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "All eyes are on the princess--not just the\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "crowd's, but the Pillars' and the other\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "authorities', too.",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "Seems she isn't fazed a bit by all the crowds.\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "I guess I should expect as much from an\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "imperial princess...",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "As I jostle to try and get a look at her face,\\n",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "she disappears into the Mausoleum with her\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "retainers.",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "Damn. I was able to see her wave, at least,\\n",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "if not her face... I guess we should head back\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "now.",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "You see something you like?",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "No, it's nothing. Come on, let's get going.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "It was hard to tell with the princess, but the\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "presence those Eight Pillar Generals had...",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "It terrified me, in a way. Makes me glad I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "just a nobody.",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Hope I never get on their bad side.",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "Sorry, yeah, let's head back. Want to hit those\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "food stalls again on the way?",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "That sounds like a great idea, I think.",
+   "pt": ""
+  }
+ ]
+}

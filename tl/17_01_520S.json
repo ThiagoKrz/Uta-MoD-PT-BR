@@ -1,0 +1,665 @@
+{
+ "file": "17_01_520S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Hey, Rulutieh, how about we make a hotpot for\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "tonight?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Ah, there should be some fish in season,\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "actually...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "They have plenty of fat this time of year.\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "They should be delicious.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Fish, huh... Mm. That does sound good.\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "All right! Fish it is.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "If you need a fishmonger, I know of one I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "recommend.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "The one across the street over there makes a\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "point of keeping very fresh catches on offer.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Well, if it's got a glowing review from Nekone,\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I think that seals it.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Oh, yeah. Haku, any requests for food?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "No, I've been wondering about something for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "while. Why has Rulutieh been cooking our meals?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "The inn has kitchen staff. She doesn't have to\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "inconvenience herself like this.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "A-Ah, actually, Sir Haku... I'm doing this at\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "my own request.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Really?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Y-Yes! I... I want to be of help somehow.\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "And I'm... good with cooking, so...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Lady Kuon and the Hakurokaku staff are\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "graciously allowing me to use the kitchens...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Um. Is it... an inconvenience?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "O-Oh, no, not at all. Your cooking is always\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "excellent, Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "I wouldn't mind if you cooked for me every day\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "from here on out, in fact.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "...Dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Yes, he probably doesn't even realize what\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "that just sounded like, I think.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "...What are you two talking about?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Clear the road! Make a path, and make it wide!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "A loud voice suddenly cuts the conversation\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "short.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "The crowd filling the marketplace splits,\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "moving to the sides of the street...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Wh-What's going on?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "If I recall correctly, today should be the day\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "for it.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Today? What's happening today?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Well... Here they come.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "At the far end of the market street, a woptor-\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "mounted group marches forward.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Oh, it's Oshtor...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Or... Huh? Something seems off...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Mm, they're flying a different banner.\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Unless I've missed my guess, that must be...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Before long, the mounted figures draw near\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "enough to be identified more easily.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Each soldier is heavily armed and armored, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "assembled as they are, they project an\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "imposing air.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "One man in particularly fine armor leads his\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "fellows, standing out from the group.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "More than likely, he's the commanding officer.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "The Imperial Guard of the Left, Lord Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Mikazuchi? Then...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "So he's Oshtor's counterpart?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Recalling rumors I'd heard before, I voice my\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "confusion aloud.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Yes. Together with my dear b--with Lord Oshtor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "he is famed as one of the Twin Shields of\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Today is his day to make his symbolic patrol\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "of the city streets.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "An officer equal to Oshtor, huh...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "I guess the pomp and circumstance is\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "understandable, then. Still...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "I take a quick look around.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "The market street, previously bustling, has\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "fallen completely silent.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "When Oshtor showed up on his patrol, the crowd\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "had cheered him. With this guy, though...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Everyone seems to avert their eyes.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Probably because of... that.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "That terrifying aura he gives off.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "While Oshtor's demeanor seems to embrace people,\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "this guy's feels more like a brandished sword.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "It feels like I might cut myself if I get too\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "close... before I even get a chance to say\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "anything.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "The procession continues, and before long,\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "the soldiers pass in front of our group.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Abruptly, Mikazuchi calls a halt and turns to\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "stare directly at us.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Hrk.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "His woptor comes to a stop, and his piercing\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "eyes bore straight through us.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Heh.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "He grins wolfishly, like a hunter finally\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "catching up to its prey.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Nekone hurriedly ducks behind me, hiding.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Wh--Hey!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "The movement attracts his gaze, and inevitably,\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "those awful eyes settle on me.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Wha... What's this terrible sense of... dread...?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Letting his stare linger on me, Mikazuchi's\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "smile widens--",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Heh... Ah heh heh heh.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Then, seemingly satisfied, he sets his woptor\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "moving again.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Heh heh.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "With his unsettling laughter echoing through\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "the silent street, Mikazuchi leads his troops\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "onward.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "The market crowd breathes a collective sigh\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "of relief.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Nekone, too, finally seems to relax and\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "steps out from behind me.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "So that was Mikazuchi, Imperial Guard of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Left...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "He seems like a scary person...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Yeah. It was enough to frighten this little\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "squirt, that's for sure.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Ow!",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Little brat. N-Not the shins...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,1175 @@
+{
+ "file": "20_13_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "What are you doing!? Keep moving.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "P-Please, don't...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "It's impossible... There's no way we can run\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "down a sheer cliffside like this...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "And you know what will happen to your families\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "if you don't go down... don't you?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Nngh...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "You don't have a choice in the matter.\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Now go! Go on!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "A-Ahhhhhhhhhhh!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Wahahahahaha! Look at them!\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "They actually went down.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "An easy battle, to be sure. All we must do\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "is force the nakwan forward, and watch their\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "fight from here.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Yes. The Yamatan army is even powerless to\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "reach us up here. A counteroffensive is\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "impossible.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Hahaha... Now, dance. We have plenty of pawns\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "to toss out.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "We'll slowly whittle you down.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Why is it that you know such prosperity...?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "And why must we be the ones forced to grovel\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "like beggars...?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Why must we scurry around like dirty thieves,\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "merely to survive...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "I will never forget those mocking eyes that you\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "turned on us...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "I shall never forget how you pelted us with\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "rocks and words alike...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "But you were right in one thing. We are thieves.\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "And so shall we take everything from you.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "And you will know our humiliation.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Y-You're...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "H-Hey, what's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "It can't be... Vurai, the Vanguard...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Wha... What is one of the Eight Pillars doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "here...?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Maybe he came to save us...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Please, help us! My wife and son, they've been\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "taken prisoner--",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Please, Lord Vurai, lend us your strength!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "...I have been given imperial orders.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "And I will lay waste to all.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "...Wha...?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "A-Ahhhhh!",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "P-P-P-Please! Wait! Please, save us!\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "We didn't have a choice--",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Th-Th-They... They're forcing us!\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "They've taken our families hostage--",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Please... have mercy--",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "...Begone.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "A-Ahhh...!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "The Mikado's orders are absolute.\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "All who stand in my way will be crushed.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Ah... Aaaaaarrrgh!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Erupt.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "I take it you are the flies responsible for\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "this ceaseless buzzing.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Wh-What...?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Wh-What are you!? How did you...\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "What have you done with the nakw--\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "No... it can't be!",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "He can't have jumped all the way up here...!\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "I-Impossible!",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Argh... I knew those nakwans would be useless\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "in the end!",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "The enemy is before us!\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "To arms! To arms!",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "You are a fool for wandering up here alone!\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "You will pay with your life! Kill him!",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Mere child's play...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "What...!?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Y-You can't be... No...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Whew... I think we've gone far enough to be safe\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "for now. Let's take a break over there.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Cocopo, stop here.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "♪-♪-♪-♪-♪♪♪♪♪♪...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "The carriage stops with Cocopo's shrill chirping.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "We kept going through the night, so we should be\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "pretty far from the barbarian encampment by now.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "It might be a little difficult to return to\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Yamato immediately, in this state.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "You're probably right...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "It'll be hard to keep traveling with so many\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "injured, and with the worn-out nakwans and\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "their families.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "If I recall correctly, there should be a fortress\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "defended by Lady Munechika nearby.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "All right, let's head there first.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "I'm sure Munechika wouldn't treat these nakwans\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "badly.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Looks like I really owe you, boss.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Don't worry about it. We end up doing this kind\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "of thing a lot.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Really?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Before I know it, we're usually wrapped up in\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "some crisis or another... thanks to them.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Seriously. Why does it always end up like this?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Heh... Heh heh heh...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "What's so funny now?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Eh, nothin'. Gotta say, boss, you're a real\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "interesting fella.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Wh-What the hell was that...?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Look! Over there!",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "We all look to where Nosuri is pointing, and see\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "a sight that makes us doubt our own eyes.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Across the canyon, a lone man--massive and\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "muscled--faces down an army of Uzurushan\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "soldiers.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Suddenly, the man is engulfed by flame.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Seconds later, the man has turned into something\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "else altogether.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Wh-What in... the...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "The giant creature in his place gives a\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "deafening roar, and begins to maul the soldiers\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "surrounding it.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "No... \"Maul\" isn't enough to describe what's\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "happening.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "The Uzurushan soldiers can't even touch it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "As soon as they draw close, they burst into\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "flame.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "It's a massacre.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "What the hell is that monster!?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Vurai the Vanguard...",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "One of the Eight Pillar Generals of Yamato,\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "granted an Akuruka like my dear brother and\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Lady Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "I'm not talking about Eight Pillar Generals!\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "What IS that monster!? He transformed and\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "everything!",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "How dare you call him a monster.\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "What are you thinking?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Then what the hell am I supposed to call that\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "thing!?",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Akuruturuka.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "...An Akuruturuka?",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Hold on, Boss. You don't know about the\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Akuruturuka?",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "The Akuruka serves as a gate to the great power.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Only mononofu acknowledged by the Mikado and\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "chosen by the Akuruka may take holy form with\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "its power.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Yes. I've heard rumors before, but this is the\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "first time I've set eyes on one...",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "The power of the Origin, capable of ending any\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "life... An all-consuming domain of destruction...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "I only know this from rumor, but it is said\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "that each Akuruka is blessed with different\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "special abilities.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "But one must be careful not to use their powers\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "overmuch.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "What... happens if they use it too much?",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "I have heard that the Akuruka slowly assimilates\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "its bearer, and eventually will consume their\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "soul.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "And they still use these powers, knowing the\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "risk...?",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "That's terrifying. Is that how the Yamatan\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "generals with these Akurukas have to live...?",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Correct. And it's said that among them,\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Lord Vurai's power is unrivaled.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "So that guy...",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "...is a Yamatan general...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "That thing...?",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Two faces pop up in my mind as I contemplate\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "the Akuruka.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Two people who hide their faces behind masks\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "like Vurai's.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "The Imperial Guard of the Right, Oshtor... and\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "the Imperial Guard of the Left, Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Which means... those two... are the same...",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "...Yes.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "My dear brother, Lord Mikazuchi, and Lady\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Munechika... All chosen by the Mikado to wield\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "the Akuruka.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "All of us just stand there--struck silent by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "sight before us.",
+   "pt": ""
+  }
+ ]
+}

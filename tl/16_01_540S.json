@@ -1,0 +1,935 @@
+{
+ "file": "16_01_540S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "I decided to hit up the dining hall for a snack,\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "but it looks like someone had the same idea.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "What was her name... Atuy, wasn't it?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Oh, hullo. The disappointing guy.\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "I haven't seen you since that one time.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Who's disappointing, now?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "It's the girl I guided to the Hakurokaku Inn\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "the other day... The one with no filter.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "You here to grab lunch?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Oh, it's not for me. I'm just here to feed\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "this little fellow.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Atuy indicates the hat on her head.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Your hat...? Your head?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Hat? Oh, hee hee. Yeah, I guess that's a\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "pretty common mistake.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "This little one is Kurarin.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "...Kurarin?\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "What's a Kurarin?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Kurarin is Kurarin!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Atuy pats the Kurarin(???) on her head fondly...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "...which jiggles enthusiastically, as though\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "responding.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "It's... alive?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Of course! Kurarin's a proud denizen of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "sea, after all.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Now that she mentions it... It does look\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "slimy and lifelike. Not like cloth or leather\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "at all.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "We really don't quite understand Kurarin.\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "They just sort of drift around the beaches,\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "yeah?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "They go where the wind takes them, eat anything,\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "and they're gentle as long as we leave them be.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "I'm surprised you'd wear something that\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "mysterious as, uh... as a hat.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Hee hee. This little guy's no trouble. Seems to\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "like riding up there and wouldn't hurt a fly,\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "so--",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Atuy takes the creature from her head and talks\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "lovingly to it, holding it in front of her\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "chest.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Kurarin, say hullo.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Then, it floats out of Atuy's grip and toward\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "me, waving a tentacle as though in greeting.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Whoa, it floats?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Yeah, I just said, didn't I?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Well, when you said floating, I figured you\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "meant, like--floating in the water. At sea.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "It's really alive, huh...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "You don't get them around here? They're pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "common along the coast...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "No, I've never seen one.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "The sight of this translucent, wobbling mass\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "in the air... It's like I'm watching a magic\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "trick.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "It obeyed Atuy's commands, so it must have a\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "pretty good amount of intelligence.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Hey, isn't it a cutie, though?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "...Yeah, it's not that cute.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "You said you were here to feed it, right?\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "What does it eat?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "You said it eats up anything, but what about,\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "like... people? Does it scavenge for carrion,\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "or...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "I pull back my hand cautiously, asking Atuy\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "about my sudden concerns.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Oh, no, nothing like that. A young one like\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "this? Insects, fish, maybe some fresh meat\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "would do the trick.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "It'll get playful and shock people sometimes,\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "but it doesn't mean any harm.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "...Shock?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Yeah, with this little tentacle here.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Atuy points at one of the dangling appendages\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "hanging from Kurarin's side.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Yikes. I almost touched that.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Oh, don't be so scared! It's just a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "baby shock.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Sure...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Going by what I've experienced so far, taking\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "people at their word for this stuff never ends\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "well.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "*Poke, poke*",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Kurarin pokes Atuy's shoulder.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Hm? Yeah, it IS taking a while.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Yeah, it's just that it's been a while since\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "I asked for Kurarin's food. Maybe there's a\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "problem...?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "No choice, I s'pose. I'll duck in and see if\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "everything's all right.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Look after this little one, won't you, love?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Huh? H-Hey--",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "With that, Atuy leaves the dining hall in a\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "hurry.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "...She asked me to look after it, but what\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "exactly am I... supposed to do?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "As instructed, I watch over Kurarin... which\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "gracefully floats about, distinctly lacking\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "cuteness.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "This is \"cute,\" huh.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "No matter how I look at it, I just can't get\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "\"cute\" out of this. It's not like it has a\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "charming face.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "...Charm, huh.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I take a writing brush from my pocket and set\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "it against the creature's slimy skin.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Let's draw one up, here... There you go.\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Maybe you'll be cuter with a face.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "You never know. You could be more popular with\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "the girls this way. Ladykiller Kurarin.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Two quick circles, a half-moon crescent for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "mouth, and we're golden.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "...Weird. That was supposed to make you cute,\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "not even weirder.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "...Maybe if I add the pupils, too...?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "...OK, now we've crossed the line into\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "\"creepy.\"",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "This thing is gonna haunt my nightmares if\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "I don't erase it.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "I gently take Kurarin and wipe its face(???)\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "with a hand towel.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Ngh, slippery. Hard to wipe--Gah!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "*Slip*",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Ah, Haku. So this is where you got off to.\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Dear sister was--",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "*Stick*",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "EEP!?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Kurarin adheres to Nekone's cheek, and she\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "flings the creature away with all the strength\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "she has.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "I understand how she feels, but c'mon, that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "just cruel.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Wh-Wh-Wh-What is that!?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "It's Kurarin.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "And a Kurarin is WHAT, pray tell?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Kurarin is Kurarin.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Well, uh, how should I put this. I was...\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "trying to make it cuter? But it's hard to\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "wipe off, so--",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "And that is your notion of \"cute\"? I will be\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "seeing that horror in my dreams tonight.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Don't say that. I didn't think it would turn\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "out like this!",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "It would be a disaster if you let the stuff of\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "nightmares out in public.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "\"Disaster\" is stretching it a little...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Anyway. Dear sister is looking for you. And now\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "that I have delivered the message, I will take\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "my leave.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "With that, Nekone quickly exits the dining\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "hall.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "...And as my attention returns to the room,\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I realize I don't see the flung-away Kurarin\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "anywhere.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "GAH!?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "EEK!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Geh!? S-So you've shown yourself, you monster!",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Then--faintly muffled--I can hear the sound of\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "someone falling down stairs, breaking plates,\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "yelling...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Oof. S-Sorry about that.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Oh, for shame, love! I thought I asked you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "keep an eye on it.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Sorry, sorry. I only took my eyes away for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "second...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Oh, but aren't you lucky, Kurarin?\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Getting such pretty makeup done!",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "*Jiggle, jiggle, jiggle*",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Hee. Kurarin's so happy.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Kurarin wraps its tentacles around my face with\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "every indication of eager affection...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "And the nightmarish face begins to emit an\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "eerie light.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "BLRGLRGHLRGLRGH--",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Aw! Hee, you see? So happy! That's a thanks\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "for doing such a good job with the makeover.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "BLGLRGHRLGH--",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "H-How is this a \"tiny little baby shock\"!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Buh--",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "As I slip into unconsciousness, I make a note\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "not to trust anyone else's sense of scale\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "around here.",
+   "pt": ""
+  }
+ ]
+}

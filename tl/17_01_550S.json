@@ -1,0 +1,1460 @@
+{
+ "file": "17_01_550S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "While having a relaxing evening in my room,\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "I'm surprised to see Nekone visiting me alone.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "What's wrong? I don't usually see you around here.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "...I only came to see if dear sister and the others\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "were here. I do not have any business with you.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Kuon and the others? I think they went out to\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "take care of some errands.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "What? Did you want something with them?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "No, I wanted to go to my dear brother's manor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "and...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Ukon's place? Right, OK. Well, be careful\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "out there.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Actually, it's already dark. They say the city's\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "pretty safe, but I can't send her out alone.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Though I'm not wild about going outside right now\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "myself...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "I know, Nekone. It's already dark, so why don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "you have Kiwru take you there?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "It's a good opportunity, and he'll be thrilled\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "for the chance. He'd better appreciate the favor...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Kiwru is out on patrol.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "...And this would have been such a good\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "opportunity... That kid really can't catch\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "a break.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "But today isn't even his shift. Working is fine,\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "but if he won't take breaks, he'll burn out.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Very persuasive, from someone who spares no effort\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "to slack off on his own shift days.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Nice try, but flattery will get you nowhere.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "The wind must be picking up... The screen nearby\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "suddenly shakes and rattles, interrupting us.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Eep!!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Wh-What was that noise?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Hm? It's probably just the windows rattling.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "It looks like they're going to be back late,\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "but do you want to wait until Kuon returns?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "It... It is urgent business.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Um... Can I ask you to take me instead?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Me?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "You... cannot?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Well, it's not like I can't...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Ah, well. It sounds like a lot of effort, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "I can't just abandon her.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "OK, let's go. I was just thinking about\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "inviting Ukon out to drink, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Thank y--{W180}Oh, of course that is your true\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "intention.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "*Gasp*",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Nekone jolts at the sound of the wind blowing\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "forcefully against the window.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "What's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "N-Nothing... is the matter.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "You sure?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Why is she being so weirdly fidgety...?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Hm? Nekone, who's that behind you?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "That person, standing right behind you...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Aaaaah!!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Oop, just a shadow flickering.\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Wait... What was that weird yelp for?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "*Smack*",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Hrgraaah!!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "...Why are you turning on this street?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Why? Because this is a shortcut.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "To get there from the inn, there's a path through\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "the market, or a path past a run-down graveyard.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "If you're going to his place, then this path\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "is faster.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Yes... that is true...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Nekone stops in the street and stands there with\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "downcast eyes, unmoving.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "What's wrong? You said you were in a hurry, right?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "I-I know!",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Whoa! What's with the yelling all of a sudden...?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Fine, let us go. Hurry up.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Raising her voice, she hurriedly walks on ahead\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "to the shortcut.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "...What's up with her?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "As we finally reach the graveyard, I notice a\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "strange chill in the air... not just the\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "temperature.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "A sudden silence falls over us, and we walk down\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "the field path in the eerie quiet.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "The wind blows, and the sound of the rustling\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "leaves breaks the silence.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Nekone suddenly jumps, her eyes darting uncertainly\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "around in the surrounding darkness.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "...No, it is nothing.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Though she's been keeping her distance, she\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "quickly rushes up alongside me as she responds.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "It is hard to hear you over the wind, if you\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "do not come a bit closer.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Really? I could still hear you just fine.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "It IS hard to hear.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Uh... Right.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Nekone insists with a firm voice that brooks no\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "argument... but it sounds like she's shaking\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "slightly.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "I dunno. She's been acting weird... or antsy, or\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "SOMETHING for a while. It's almost as if...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Aha... Is this little squirt scared?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Ukon's talked about when they were young--how she\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "had to wake him up to walk her to the bathroom.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "And... how after the nights when she couldn't wake\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "him up, he'd see parts of the futon would be a\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "bit darker than usual in the morning.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Wh-Why do you have that weird smile on your face?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Oh, nothing. Which reminds me--This area's dark\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "because it's away from the street, so watch\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "your step.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "I already know that.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "And...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "And what?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "As I trail off, Nekone presses me on my\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "\"unintentional murmur.\"",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Well, there's just a rumor that... something\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "appears around here.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Nekone freezes at those words.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Th-Thieves are no match for us! I have learned\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "fine defensive arts from my dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Nekone starts jabbing and throwing some...\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "seriously wimpy punches.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "No, I'm not talking about that.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Not about that?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "They say... ghosts and such appear.\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Or were they called Nugwisomkami\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "around here?",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "...!!",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Th-That is simple superstition.\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "It is just a lie. ",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Well, we can't say that for sure, can we?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Ridiculous! Mere superstition...\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Are you trying to scare me?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Well, normally you'd think that.\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "That it's just superstition, I mean. But, well...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "I used to be a rationalist too, but... I've seen\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "way too many unexplainable things recently.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Hmm. But Kuon was the one who said it, right?\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "She said she saw something like that once.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "It was pretty lighthearted, but she didn't sound\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "like she was joking.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "\"It felt like something was hunting me down...\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "I thought I was going to die.\"",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "She looked pretty troubled by it, and I doubt\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "she was acting. It was probably true...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Would you still say it's only superstition,\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "even if Kuon said it?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Nngh...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "I mean, she said the magic you use is based off\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "that kind of \"superstition\" as well.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Speaking of which, I asked her about the\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Nugwisomkami at the time, and it was pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "interesting.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Monsters that make you sprout mold all over yourself,\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "flying heads that suck your blood, imps that eat\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "rotting flesh...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Nnngh...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "What's this? THE Nekone is grabbing my sleeve\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "and not letting go!",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "I-It is getting a bit cold.\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "I-I am not... getting scared...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "And she's crying, too...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "No, wait a second, I didn't say anything that'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "make her THAT scared...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Actually, I haven't even gotten to the actual\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "scary stories...?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "...Maybe I got a little carried away, seeing her\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "react so dramatically.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Aaah...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Nekone twitches at a sound from the swaying plants\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "in the vacant lot, beginning to silently tremble.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Nngh... Nnnn...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "You don't need to be that scared.\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "It's just a bird.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "I-I just could not hear it properly. That is all.\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "I-I am... I-I am not scared, of course...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Despite her words, Nekone maintains her\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "death grip on my sleeve.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Maybe she doesn't even realize that she's grabbing\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "onto my clothes.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "I'm scared of how things will turn out later.\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Like when she comes back to her senses...",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "...We should probably hurry up, before we run\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "into trouble.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "*Hic* A toast! L'ss make a toast.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "*Hic*... Hokay. What're we toastin' again...?",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Uhh, don' remember. Dunno what it is, or why it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "a good thing... but... probably worth toastin'.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "I know. How 'bout we toast 'cause we're drinkin'\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "the good stuff today, too!",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Heeey, not bad! I don' really get it, but I'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "toast it!",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Haku & Ukon",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Cheers!!",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Gahahah!",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "We make another toast. I have no idea how many\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "we've made now, but it won't be the last.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Nekone pops her head in, while we enjoy being\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "pleasantly drunk.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Mm? You gonna give us a lecture, and tell us\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "we've had too much?",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "After telling you numerous times, I have already\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "concluded that that would be pointless...",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Anyway...",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Um, dear brother...",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Mm? Something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Nekone looks at Ukon with strangely pained, wet\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "eyes.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "I have... a request for you, dear brother.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "A request? Something in the shops catch your eye?\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Maybe on my next day off, we can--",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "N-No, it is nothing like that...",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Oh?",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Y-You see... um... ah...",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "She's squirming uncomfortably, and rubbing her\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "legs together in an odd way. Is she--",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "I see. I got it.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Wha...?",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Hey, don't worry, I get it. It's a hard thing\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "to come right out and say. Basically, Nekone--",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "N-No... You must not say it...",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "--wants to join our party, right?",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "...What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "I see. I didn't realize! Nekone IS getting old\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "enough to start being interested in booze...",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Never thought there'd come a day we'd drink\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "together as siblings. Ngh... I'm gettin' all\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "misty.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "This calls for a celebration!\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "All right, time for me to break out the good stuff!",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Not you as well, dear brother...",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Come on, Nekone. Let's toast together!",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "I will decline. If I drink that, it would make\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "the problem even worse...",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Worse?",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Anyway, I shall pass.",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "H-Hey...",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Nekone leaves the room in an apparently\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "bad temper.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "...What was that about?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Ah, teenage girls are so hard to deal with...",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Well, can't be helped. A woman's mind is forever\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "a mystery for us poor men.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "I know, but it still makes me sad.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Welp. Time for another toast.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Yep, here's to Nekone reaching a difficult age...!",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Haku & Ukon",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Cheers!",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "*Yawn*......",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "That was quite a feast last night. And to think I\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "passed right out, on top of that.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "But after a night of drinking, the air feels nice.\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Even the laundry is fluttering pleasantly in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "wind.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "...Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Hey, morning.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "But Nekone keeps her head bowed in moody silence.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "What's wrong? It's a nice morning, right? Doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "the laundry look nice out there in the yard?",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "*Kick*",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Ow!\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "What the--",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "*Kick*",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "H-Hey--",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "*Kick*, \\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "*Kick*, \\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "*Kick*",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Ow, W-Wait--",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "*Kick*, \\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "*Kick*, \\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "*Kick--*",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Sto--Wai--Hey, why--M-Miss Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "*Kick--*",
+   "pt": ""
+  }
+ ]
+}

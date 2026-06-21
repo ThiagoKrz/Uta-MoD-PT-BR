@@ -1,0 +1,1230 @@
+{
+ "file": "19_01_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "...You have arrived.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Oshtor welcomes us, though his voice is stern.\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Nekone had asked Kuon and me to come to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "manor.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "This time, we were told to leave Rulutieh and Atuy\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "back at headquarters.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "That alone told me this wasn't going to be about\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "a job... It had to be some kind of emergency.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Allow me to explain why I have called upon you\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "today.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "It concerns Her Highness's abduction several\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "days ago, and the fate of the bandits involved.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Regardless of her safe return, the abduction\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "itself cannot be so easily forgiven.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "They have thus been charged with high treason,\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "and will receive due punishment for their\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "actions.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Yeah, I figured something like this might happen.\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Wait, that means...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "If we'd taken any longer, it might have been us\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "up against the wall. Geez... close one.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Her Highness did make all efforts to proclaim their\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "innocence, but her words fell on deaf ears.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Why can't they just admit that she lied?\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "A proper scolding would resolve the whole thing,\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "I'd think.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "The holy imperial princess does not make mistakes.\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Rather... she cannot be seen to make a mistake.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "We were forced to mobilize the soldiers for her\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "sake. It can no longer be passed off lightly.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Her Highness WAS abducted. The offenders are now\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "enemies of the throne, and must face judgement.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "...I see now. So that's what's going on...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Man, I hate politics.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "But if things have gotten this far out of hand,\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Anju must be...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Yes. She has locked herself in her room.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "The punishment for high treason is death.\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Her Highness's naivete has cost their lives...\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "It pains her.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Makes sense... The guilt must be eating her up.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Quite unfair, wouldn't you say?\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "We merely wished to help, and it seems this is\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "our reward.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "A calm voice speaks from behind us.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Surprised, we quickly turn to see Nosuri's brother\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "standing there... Ougi.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "When did you...?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Shortly after you arrived, I believe.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Been here the whole time, huh?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Be at ease--I was the one who summoned him.\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "He will be essential in resolving this matter.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Well, OK then...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "But you knew the princess's identity, right?\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Any reason you didn't stop your partner in crime?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I believe I have mentioned, but I generally refrain\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "from standing in the way of my dear sister's plans.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "And now look what's happened. Do you want your\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "sister to ruin her life or something?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Haha... You underestimate her. A situation such\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "as this is a brief inconvenience; nothing more.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "It's CLEARLY a little more than that.\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Seems more like the two of you are screwed.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "And my presence here, as one of the accused...\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "indicates that you would prefer our heads remain\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "attached?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Ougi smiles meaningfully in Oshtor's direction.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Ougi's attitude seems to elicit a dry chuckle from\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Oshtor... and the general turns to face me.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "And this, Lord Haku, is where you come in.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "I would have you help them in escaping,\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "with stealth and discretion.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Of course, I would not force this upon you.\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "If you fear for your safety, simply forget\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "my proposal.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "I will not judge you for your refusal.\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Having asked you to serve as accomplice in\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "such a scheme, I am in no position to.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Whatever my reasons, I AM asking that you aid\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Her Highness's abductors in escaping the law.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Should this reach the public ear, the crime and\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "consequence of high treason will fall to you.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "I would not hesitate to disavow any association\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "with you. Or I may be forced to silence you myself,\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "to keep matters quiet.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Your thoughts?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Oshtor meets my eyes gravely, awaiting my answer.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "I give it some thought, slap my knee, and give\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "him the verdict.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Sure! Why not.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Are you sure about this? If word ever gets out,\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "it'll be our heads on the chopping block.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "There's no surprise in her voice.\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Just asking for confirmation.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "That's fine. It's partly our fault anyway.\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "I'd feel pretty lousy abandoning them now.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Haha... I knew you were something of an eccentric,\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "but you continue to surprise me. You have my\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "deepest thanks.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "...And my apologies.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Eh, I decided on my own. Even if you didn't ask,\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "I'd go help when I saw their wanted posters.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "I suppose you're just too kindhearted... whatever\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "your usual attitude might suggest.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "In that case, though, Kuon and the others\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "shouldn't--",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "What about us?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Kuon asks with a broad smile, as if there's\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "nothing to worry about.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "I can't finish my sentence after seeing that look\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "on her face. I scratch my head, trailing off.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Eh. Nevermind.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "...Right.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "But even if we succeed, won't they be hunted down?\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "They'd be on the run for the rest of their lives...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "She's got a point. Even if we help them escape\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "now, it's still just a temporary solution.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Judging from Oshtor's face, none of this is news\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "to him. He nods grimly.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Indeed... Steps have already been taken for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "countermeasure.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "This is the current wanted poster we have prepared.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Oshtor takes out a piece of paper and hands it\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "forward.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Th-This...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "...Who the--",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "The person on the poster... is nothing like Nosuri.\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "She's huge, muscular, and glaring daggers.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "This... bears little resemblance to my dear sister,\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "if any.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "The artist responsible is a subordinate of mine.\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "I may have... embellished her description, somewhat.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Doesn't this mean that you're at the highest risk\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "of all this \"high treason\" business? Honestly...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Kuon is clearly exasperated, but Oshtor's only\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "response is a calm smile.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "That'll only make her harder to find. She'll still\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "have to live on the run, won't she?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "She'd have to get out of the country if she ever\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "wanted any peace.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "I might be amenable to such an arrangement, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "I'm afraid my dear sister may be less so...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Well, it'd make things a lot easier if we could\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "convince her...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "For a bandit, she sure seems honest by nature.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "In any case, that rules out the option of running\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "off to somewhere they wouldn't be pursued...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "So the best solution wouldn't be running, but to\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "think of a way to stop the pursuit altogether.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Good thing the picture doesn't look much like her...\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "It's almost a completely different person.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "You can barely tell it's a woman.\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "It may as well be a picture of a man, and if they\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "arrest the wrong--",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "...Now there's a thought.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "It would appear a worthy idea has occurred to you.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "\"Worthy\" is probably pushing it a little...\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "It might be more like \"desperate\"?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Why don't we just frame someone else for the\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "crime?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Frame...? But who? I hardly imagine we could find\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "a woman mad enough to accept such punishment.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "No, not a woman.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "A man.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "A... man?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "I'm afraid that strikes me as... rather impossible.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Under normal circumstances, sure. She's clearly\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "a woman. But how many people actually know that?",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "That--hm...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "And the portrait, too. Nobody's going to know for\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "sure whether that's a man or a woman.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "So if we shift the blame, it can be a man.\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "That would probably be a lot more convenient\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "anyway.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "I see... And who would you have play our scapegoat?\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "I presume you aren't volunteering yourself...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "'Course not. Believe me, that's the last thing\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "I want. But I do have someone in mind...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "There was that other group of bandits making\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "trouble in the capital, right? Moznu's gang.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "You would use them...?",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Yeah. They haven't been caught yet, right?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "They should be in prison to begin with.\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "I kind of feel bad, but we can stick all the\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "blame on them.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Even if they deny the charges, who's going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "believe a bunch of criminals?",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Both Oshtor and Ougi are silent as I finish\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "my explanation.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "I mean, there's a ton that could go wrong...\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Sorry. I'll shut up--just forget I said anything.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "You... have quite the terrifying mind, you know.\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Framing a hapless third party for high treason...?",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "This may well be the first time I've seen true\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "evil devoid of malice. Marvelous indeed.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "To be honest, it's a little appalling.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Look, I wasn't really serious. I mean, even if\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "the picture looks like some buff guy, that\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "doesn't--",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Our good fortune, I suppose, that you did not\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "end up as our enemy. Hmhmhm...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Despite his words, Ougi's nonchalant smile\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "remains.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "O-Osht--",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "There's no way Oshtor would agree to a crazy plan\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "like this...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "I think this scheme of yours should work quite\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "nicely.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "I should have expected as much.\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Such ruthless strategy... It seems Moznu will be\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "our sacrificed pawn.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Oshtor's face is grim, but he sounds like he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "already made up his mind.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Look, that was just--",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Are you serious? You're going to frame a guy\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "for high treason based on this dumb poster?",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "I guess they ARE criminals, and they've been\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "causing trouble for a while now, but...",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "And then I have a wonderful, awful idea.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Wait... But that would mean...",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Y-Yep. Gotta do it for Nosuri. It's kind of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "shame, but someone has to take the fall. Ahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Splendid. Now, as we appear to have a plan of\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "action, I shall report our progress to my dear\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "sister.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "I will begin investigating Moznu and his group's\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "possible location.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Oshtor and Ougi both rise from their seats\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "and head out.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Hmhmhm... Looks like things are about to get busy.",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Kuon eyes me suspiciously as I speak.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Haku... I suppose I should ask what you're\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "scheming now, exactly?",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "S-Scheming? You wound me! I'm doing all this\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "out of the goodness of my heart.\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Hahahaha! Aha. Ha.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

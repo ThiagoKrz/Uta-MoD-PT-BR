@@ -1,0 +1,785 @@
+{
+ "file": "11_06_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "...Just how long have we been walking...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "The sun is dipping toward the horizon, but the\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "village Kuon mentioned is nowhere in sight.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "It feels like we've been walking for miles, but Kuon\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "looks like she hasn't even broken a sweat.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "She's been hiking at quite a clip, too.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Me, on the other hand...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Huff... hah... hah... Nnnngh...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "I don't exactly have much stamina to begin with,\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "but on top of that...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "M-My feet...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "I drag my feet as I walk. They're as heavy as lead.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "But I can't exactly complain when a girl half my size\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "is keeping pace effortlessly.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "I shouldn't whine, but...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "H-Hey, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Kuon glances over her shoulder without stopping.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Uh... How should I put this? We've been walking for\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "a while now, and, um... Is the village close?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Mm, almost. We should be coming up on it soon--just\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "a little further, I think.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "R-Really?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Just a little further.\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "...She really DOES mean just a little, right?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "I'm starting to figure out that my sense of scale\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "is way different from Kuon's.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Hah... haahhh... Finally... We m-made it...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "I fall to the ground as soon as we cross the\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "threshold, my legs sore beyond reason.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "I made it. You go, me. You done good.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "It should be OK to praise myself for making it\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "this far, right? I pushed myself the whole way...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Hey, you didn't push yourself too hard, right?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Kuon looks over at me with concern as I sit on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "ground, exhausted.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Huh? N-No, not at all. I'm good. Totally fine.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "I stand up in a hurry, denying her accusation.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "She's choosing these moments to sound so concerned\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "deliberately, isn't she? Makes it hard to feel good\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "about whining.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Really? Let's keep going, then. Not much further to\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "go, promise.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "With that, Kuon smiles mischievously and turns back\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "to the path, moving onward.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "...She isn't doing this on purpose... right?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "The road is a simple dirt one, probably common in\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "rural villages like this...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Patches of snow still adorn the town. It looks...\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Not rich, honestly, but probably comfortable to\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "live in. Pastoral.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Here we are!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Kuon comes to a stop at an old building, a colorful\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "piece of cloth hanging from its eaves.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "What's this place?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "An inn. Places with this mark are always inns--\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "it'd probably be good for you to remember that.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "She indicates the pattern on the hanging strip of\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "fabric.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Inside is a large, open space, lined with tables--\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "probably meant to serve as a mess hall or tavern.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "It's a lot more colorful in here than I thought\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "it'd be...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "While I glance around, Kuon makes for what looks\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "like a reception desk and pulls on a hanging cord.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "A voice from somewhere else in the building shouts\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "\"coming!\" and soon a woman appears from another\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "room.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Oh, Miss Kuon! Welcome back.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "I'm sorry for not coming more quickly, dear. We've\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "been terribly busy, is all.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Please, don't worry about it. Here--these are the\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "medicinal herbs you asked me to get. ",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Oh! Thank you. You're a lifesaver, you are.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "The innkeeper happily takes the pouch that Kuon\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "offers to her, weighing it with a scale.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Hmm. Looks like it comes out to about 400--but I'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "throw in a bonus and make it 450, for you.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Ah, thank you!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "I should be the one thanking you, dear. Our stock\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "was nearly out. You really came just in time.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Please, don't worry about it. Just hearing you say\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "that makes it all worth it.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Will you stay the night? The room we had for you\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "last time is available.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "That would be fi--Oh, but there's two of us this\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "time. Is that OK?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Two?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Mhm. In the same room, if that's possible.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "The innkeeper only just then seems to notice me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "giving me a puzzled look.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Wait, what was that she just said about being in\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "the same room?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "It's a long story. I picked him up on my way back,\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "basically.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "W-Wait, wait, hold on.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Is something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Sharing a room with a guy? You sure you're OK with\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "that? It's not weird?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "...Why would that be weird?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "She's staring at me with genuine bewilderment.\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Is it really not that big a deal?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "I mean, wouldn't you prefer to be on your own,\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "rather than bunk with a total stranger?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "But you aren't a total stranger. Besides, we slept\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "in the same tent while I was taking care of you.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "So I figure, why make a big deal out of it now?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "...Be that as it may, you aren't, like... worried\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "you'll be watched while changing, or molested, or...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Planning to molest me, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "N-No, I didn't mean--Damn it, you know exactly what\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "I meant and you're just messing with me, aren't you?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Whatever could you be talking about?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "I knew it.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "You don't seem the vulgar type, and I doubt you'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "bite the hand that fed you, so I'm not worried.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "We'll just hang up a piece of fabric or something\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "for privacy.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Or is it that you just don't want to stay with me?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "She's just trying to blindside me, now.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Maybe she does trust me, but I don't have a leg to\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "stand on to respond to a comment like that.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Who do you think is paying for the room, anyway?\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "It'd be wasteful to pay for two.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Just the one room, please.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Sure thing. You must be tired, so why don't you go\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "take advantage of the baths? Relax for a while.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "I'll put my heart into making a good meal for you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "so please look forward to dinner.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "We will! {W110}Before we do, though, do you have any chores\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "around the inn you need taken care of?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Any menial labor or errands you have are fine, just\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "as long as we can get them done before dark.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Don't tell me she's going to WORK after making that\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "grueling hike. I don't get it. What's up with her\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "stamina?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Innkeeper",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Well, let's see... It's getting late, so there's\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "really only the children's chores. Will that do?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Yes, that would be fine.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "But I'm already exhausted! Let me rest. Please.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Kuon speaks with the innkeeper a while longer, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "swishes her tail in my direction, smiling.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "All right, then. Let's get to work.",
+   "pt": ""
+  }
+ ]
+}

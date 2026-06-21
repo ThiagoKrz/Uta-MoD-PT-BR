@@ -1,0 +1,1775 @@
+{
+ "file": "19_02_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Zzz... zzz...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Momma... That's my... food...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "...Worked like a charm. That sleeping incense\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "stuff is pretty powerful.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "They should be asleep for a while now.\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "I'd say they probably won't wake up until morning.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Plenty of time for us.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Wait. I don't think it'd be good to go in just yet.\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "The smoke hasn't dispersed, so if you breathe in...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "...Haku?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Gah!? What? I'm wide awake.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Are you... sure?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "That was close... It smells sweet, but I didn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "expect it to be this potent...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "...It should be safe now, I think.\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Are you all ready?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Yeah, ready.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Haku, this area looks clear.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Let's keep moving, then. We need to round them up\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "before they realize what's going on.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Hm... I'm not used to just casually strolling\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "into my target location like this.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Indeed. Our modus operandi was typically to sneak\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "through in the dead of night, while they slept.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "After seeing this, it makes me wonder what all\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "that effort was for...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "You were a gentlewoman thief who acted with all\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "due tradition, nobility, and decorum, dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Not really sure how much decorum is\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "involved in breaking and entering...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "But tactics like these are almost taboo.\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Just think--what if this gas was a lethal poison\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "instead...?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "He must be well aware of this, yet he doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "bat an eye at such unthinkable methods.\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Terrifying...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Truly. All audacity and atrocity is met with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "same unruffled nonchalance.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "...Why do I get the feeling you guys are\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "bad-mouthing me over there?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Hardly. If anything, it is praise. Little wonder\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "you drew Oshtor's eye, with such artifice.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Now that I think about it, I guess you do have\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "a knack for these jobs, Haku. It's a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "scary.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Scheming and underhanded tactics are just about\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "the only thing he's any good at.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Is this really how these guys see me...?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Um... Sir Haku, I... I think you're amazing!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Uh... th-thanks.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Anyway, let's get this over with, quick.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "All I do is try whatever pops into my mind first.\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I don't think that's anything praiseworthy.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "To think he would dare hide behind my name!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "And stealing from the poor and the helpless...\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "I never imagined he could sink that low.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Mm? Oh, yeah. Right.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Keep it together... Gotta stick to the story.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "I asked Ougi to arrange a meeting with Nosuri,\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "somewhere we wouldn't be seen.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Seems like you're doing OK.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "...What do you want?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "What do you have to gain from chatting with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "wanted criminal? Or have you come to capture me?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "I guess the whole princess abduction is weighing\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "heavy on her...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Well, let's see if I can turn things around.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "About that--There's something I think you should\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "know.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "You have something to tell me?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Yeah. You're being accused of several crimes\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "right now... but do you know what they actually\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "are?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Of course not.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Hey, come on. This stuff specifically involves\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "you. How can you actually not know...?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Tales of my exploits are often exaggerated.\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "I can't be expected to remember every detail.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Wonder how true that is. Well, at least this\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "makes it a little more convenient for me.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "...What if I told you that you're being framed\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "for most of the crimes you're accused of?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "What's that supposed to mean?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Well, just hear me out...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "So Moznu and his cronies are claiming to be the\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Nosuri Thieves whenever he commits a dastardly\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "crime?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Nosuri furrows her brow after hearing my story.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "That's right. We looked into it, and it turns out\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "he was the one who set you up in the first place.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I had no idea...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "So that's where we're at now.\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "At this rate, you'll end up blamed for all\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Moznu's crimes, too.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I understand.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "As head of the Nosuri bandits, I will take down\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Moznu with my own hands, even if it costs me\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "my life.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Hey, hold on. Let's not be hasty here.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "He may be a villain, but he even evaded the\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "capital forces. Ougi and I will be risking our\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "lives.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "And why exactly do you two have to take him on\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "alone?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "That's the right and proper way to do things!\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "This is a righteous battle to reclaim our honor.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Look, hold on a second before you make any\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "decisions. Just hear me out first.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "If you can find a way to capture Moznu instead,\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "then we have a way of clearing your name.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "He's been using the Nosuri Thieves' name, but if\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "YOU'RE the ones who catch him, they might give you\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "a full pardon in return.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "And in order to do that, we need proof that you\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "were the ones that caught him.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Had to lie a little more than I thought, but if\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "that's what it'll take to convince her...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Moznu's really getting screwed here...\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "I kinda feel bad, but it's not like he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "innocent, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I see. You could be right... But how would I prove\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "that I was the one who caught him?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Killing Moznu won't do any good, but we can\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "clear your name if we just turn him over\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "to the guards.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Hm...? I'm a wanted criminal, aren't I?\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "How am I supposed to turn him in?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "We'll tag along as witnesses. That should keep\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "everyone safe from suspicion.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "And as an added bonus, I can get my hands on all\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "the treasure Moznu's stolen...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "I'm serving the public good! Who could blame me\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "for living like a king afterwards...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "NO ONE!",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "What? But that's...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Those are our conditions. Otherwise, we can't\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "take you to their hideout.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "I suppose I'm not in a position to argue...\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "I appreciate the help.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "You can count on us.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Nosuri gives me a nod, and gets up to leave.\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "After I'm sure she's gone, I also get up.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Looks like I got her mind off that whole mess with\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "the princess. She still seemed to be feeling guilty.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Now, I should prepare as well. It IS a bandit\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "hideout... Gotta think of how to carry all that\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "treasure.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Let's see, a carriage, a steed or two, rope for\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "tying things down... Time to get busy...!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I didn't expect this much help from you...\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "I thought you would just put in a good word\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "for us.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Hey, don't worry about it. We're taking down\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "the bad guys here. Justice is on our side.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "I... see... Yes, I suppose you're right.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "I... had no idea you had put so much thought\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "into it, Sir Haku...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Huh? Uh, yeah.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "I mean, it's only natural as a citizen of Yamato,\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "right?",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Yes! An admirable creed to live by.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "When you say such responsible and respectable things,\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "it just makes you seem even more suspicious...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Agreed...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "What kind of guy do you two think I am...?",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Just don't go overboard.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "...What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Wait, does she know I'm going for the bandits'\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "treasure...? Haha, nah... that's ridiculous.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "There are only a few still awake.\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "They seem to be having a drink...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Think you can hit them?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "If I can find a clear shot, then yes, I'm sure.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "It would appear the gentlemen just over there\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "are all still hale and alert.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "We didn't expect the smoke to reach the farthest\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "part of the caves anyway. Now, our next move...",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "...Let's wait and see what they're doing, first.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Gyahaha! Who'da thought I'd have a knack for\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "this shit?",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "We didn't expect it either, boss! Your textiles\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "are sellin' like hotcakes! You're a natural!",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Hey, I'm a bandit! I've seen some quality shit.\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "I can tell the best stuff just as good as any\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "merchant.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Who knows, us bandits might even be better at it\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "than them! Har!",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "But, Boss, we didn't even know how to handle\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "yer idea!",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Nobody else woulda thought to use the stolen cash\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "to start a business! Boss, yer a genius!",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Gah hah hyah! That's it, boys, tell me more\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "'bout how great I am. And let's get more booze\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "out here!",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Got it, Boss.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "...Boys, I been thinkin'. Maybe... This could be\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "our time to give up the ol' bandit life.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Eh? Y-Yeh mean...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Been doin' this shit for ages now, but it ain't\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "any stable kinda life. 'Bout time I straightened up.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "B-But... what about us, Boss!?",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Quit yer whinin'! I ain't gonna leave yeh out in\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "the cold. We're practically family, ain't we?",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "All brigands",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Ohhhhhh!",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "That's great, Boss! I can finally go back home\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "with my head held high!",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "There's... a girl I was sweet on for a long time!\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "I gave up on her, but... I could try askin'\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "her out!",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Maybe now I can finally send some money home to Ma,\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "fer all she's done fer me...",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Damn right yeh can! I'm gonna make all yer wishes\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "come true!",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "All brigands",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Three cheers for the Boss!\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Hip hip hooray! Hip hip hooray!\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Hip hip hooray!",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "They certainly seem to be having a lovely time.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "...Ah... Are we really going through with this...?",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "...We don't have much of a choice anymore.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "But... they're saying they're giving up banditry...",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "That may be, but think about it.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "That money they're using is all thanks to someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "else's sweat, blood, and tears.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "And I don't see any remorse about stealing it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "You think people will be safe with these guys\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "around?",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "I... suppose you're right. All of that does\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "make sense, but...",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "I'm actually starting to wonder if we're doing\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "the right thing... Is justice really on our side?",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "But if we stop here, I'll never get enough treasure\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "to live a life of sweet, sweet hedonism.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Shall we carry out the plan, then?",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "I see. Yes, it seems sound in theory.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "But how to capture him? The man has struck and\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "eluded capture many times... He is prey not easily\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "cornered.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "True. They do have a tendency to get out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "sticky situations... So we're going to set\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "a trap.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "I see. A reasonable enough course.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "First, we make all the lookouts fall asleep.\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "We can use Kuon's sleeping incense for that.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "A soporific incense?",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "One whiff, and even the toughest thug will be\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "sleeping like a baby... right?",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "That's the general idea, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Of course, it's an incense, so I think we'll have\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "to keep in mind the wind, the geography...",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "I'll leave all that to you. An amateur like me\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "would only mess that stuff up.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "After that, we can catch the rest by surprise and\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "force them out. Better than fighting them head-on.",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Elegant in its simplicity, to be sure.\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "However, how do you propose we force them\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "from their base?",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Kuon, did those smoke bombs come out OK?",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Mhm. I've never made one before, so I'm not sure...\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "But it can at least make a thick smokescreen,\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "I think.",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "That should be perfect, then.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Anyone will believe there's a fire if there's\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "smoke. I'm sure they'll panic and make a run\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "for it.",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "When people stop thinking rationally, they tend\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "to react in predictable ways.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "And if all goes according to plan, that's where\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "we take them down.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Yep, exactly.",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "Couldn't we just put the whole lot of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "to sleep?",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "...Well, it'd be nice if we could, but--",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Soporific incense is a little tricky...\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "In a closed space, the smoke won't disperse\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "properly.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "And you probably don't want to take a nap\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "with a pack of bandits, huh?",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "...So we smoke them out of the cave, and eliminate\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "them while they remain in a panic.",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "That's the idea. We can make changes on the fly\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "if we need to.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "...By the way, Ougi...",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "How may I serve?",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "I know it's to save your sister, but you ARE lying\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "to her. You sure you're OK with that?",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "Me? Lie to my dear sister?\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "I have never done such a thing in my life.",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "...Kinda contradicting yourself there, aren't you?",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "Not at all.",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "My dear sister has little choice but to cooperate\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "with this plan for her own good.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "Naturally, it is my duty to ensure the process\\n",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "is as simple and painless for her as possible.",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "Moreover... if you carry a secret to the pits of\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "Denebokshiri, it ceases to be a lie.",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "I was wondering why this guy would be OK with\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "the plan when he's so dedicated to his sister...",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "But I didn't expect him to be this devious about\\n",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "it... Note to self: never insult Nosuri around him.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Haku. I believe it's about time...",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "Guess so. Let's get going, then.",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "*Cough, hack* D-Dammit, what's goin' on!?",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "B-Boss, it's smoke...!",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "W-Wasn't someone s'posed to be watchin' the fire!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "*Cough*",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "Hold it right there. I suggest you come quietly.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "*Cough, cough* Y-YOU...! So all this shit was\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "your idea, huh!? Outta the damn way!",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "I'm afraid we cannot let you escape.",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "I'll make you pay... How dare you tarnish the\\n",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "noble Nosuri Thieves' name with such heinous\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "crimes!",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "Shit! I dunno what you're talking about, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "you're dead meat now! You can't win up against\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "ALL of us!",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "All right, boys! Time to put an end to this,\\n",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "once and for all!",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "U-Uh, Boss...",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "WHAT!? Eh...? Where's the rest of the boys?",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "Sorry, but the guys you had posted out there\\n",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "are taking a little nap at the moment.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "DAMMIT! Well, we can still beat the shit outta you\\n",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "just fine on our own! Tear 'em apart, boys!",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "All brigands",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "On it, Boss!",
+   "pt": ""
+  }
+ ]
+}

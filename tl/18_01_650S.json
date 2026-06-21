@@ -1,0 +1,1245 @@
+{
+ "file": "18_01_650S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "You want me to... go shopping with you?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Yes. Her Highness has requested a certain item,\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "and I would enjoy your help in finding it.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "In truth, this is new territory to me, and I\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "could use the aid of someone more knowledgeable.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Eh. Not like I'm doing anything more productive.\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "I'll come along if you treat me to lunch, fair?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "A fair accord. Let's be on our way, then.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "W-Wait, you mean right now!? H-Hey--!",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "So?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Don't \"hm?\" me. What are we supposed to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "looking for?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I admit I'm not quite certain, myself...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Huh? What do you mean, \"not quite certain\"?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "All Her Highness gave me was a map to a shop and\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "the title of a book she wishes to obtain from it.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "A book?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Yes. Her Highness has long hated studying, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "this new interest in books is quite the welcome\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "change.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "It would seem I'm finally getting through to\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "her. She's begun to express interest in\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "politics, too.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "The imperial princess, studying and participating\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "in the court. The end of the world is upon us.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Regardless, it is unfortunate that the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "markets see new shops open and old ones close\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "so often...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "It's an unfamiliar realm to me. I appreciate your\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "help in locating this particular store, Lord\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Haku.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "It's no big deal, really, but where exactly are\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "we looking for this place..?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "It should be around here.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "We turn down a street with shops all displaying\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "books and paintings, mobbed by groups of young\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "women.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Oh, I've been here before. If I recall, this is\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "where Rulutieh came when I first arrived...",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I only caught a glimpse last time, but now, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "male characters on various wares are plain to\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "see.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "It's a rather... decorated place, isn't it?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Munechika looks around, a little taken aback by\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "the colorful displays.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Many of the titles on display have highly\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "stylized covers. This must be so-called\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "\"popular literature.\"",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "This is what she's looking for...?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Why are there only guys in the illustrations?\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "I'd have thought there'd be female characters,\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "too.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Is that... a print of Oshtor? And that one looks\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "like Mikazuchi...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "They ARE the Twin Shields, I guess. It makes\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "sense they'd be pretty popular in the capital.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "But I'm... not really sure I get why they're\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "gazing into each other's eyes like that...?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "S-Sir Haku? Why are you--",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Hm? That voice sounds like...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Ah, Lady Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "H-Hello...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Fancy finding you here, Rulutieh. You were\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "around here last time, too...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "I, uhm... What... brings you here, Sir Haku?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Oh, I'm just tagging along today.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Munechika promised to treat me if I helped her\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "with some shopping for the princess.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "You out shopping, too, then?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Rulutieh flinches and quickly hides something\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "behind her back, her cheeks reddening.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "I-I wasn't... really, uhm...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "I don't really understand, but if she doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "want me to pry, I'll pretend I didn't see\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "anything.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "I gather you're familiar with this area, Lady\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Rulutieh. Could you perhaps help us locate a\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "shop?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "A... shop?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Rulutieh looks over the map Munechika produces,\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "stiffening upon seeing the circled location.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Y-You're sure it's... THAT shop?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Yes, by Her Highness's command. I am certain.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "P-Princess Anju commanded y--",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Are you well, milady? You look pale...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "N-No, I--It's... nothing.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "I see. In any case, I was instructed to retrieve\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "a particular title...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Rulutieh fearfully looks at the note in\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Munechika's hands as the general holds it up\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "for her.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "\"Clandestine Love! ~ The Cocky General Seeks the\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Prince's Secret Sword!\"",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "That's... a strange title. Is this the kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "stuff that's popular here?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "The name on the note doesn't ring any bells,\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "but Rulutieh...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "What do I do...?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Rulutieh mutters to herself with tears welling\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "up in her eyes, Munechika's gaze on her.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Oh? Ah, could it be...?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "...Of all people to encounter in this place,\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "I hardly expected to find you.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "And here was I, about to express the same.\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Truly rare to find you about the city,\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Lady Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "An auspicious occasion. Come to do some shopping,\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "have we?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Indeed. I've been sent here to handle an affair\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "as part of my duties as Guardian.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Ah, is that so...?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "I remember this guy. Last time I saw him, I...\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "bumped into him and scattered all his papers.\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Right.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "So he's familiar with Munechika? Going by how\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Nekone addressed him last time, he must be\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "important...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Why do I feel like I've seen him somewhere\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "before...?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Ah, hello again, my friend.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Oh, you remember me?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Of course. How could I ever forget a model as\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "perfect as y... Ah, forgive me. Merely thinking\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "aloud.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "...Why am I REALLY uncomfortable all of a sudden?\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "I have chills going down my spine...",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "A-Ah, uhm--pardon me, but could you... possibly\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "be, uhm... Sir Raurau?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Raurau",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Oh, dear, have I been found out already?\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "I really should know better than to hope\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "otherwise...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "He seems strangely happy, despite his words.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "I'm, uhm... q-quite a fan of your work.\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "If it's... not much trouble, would you... mind\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "signing this...?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Rulutieh produces the book she'd hidden behind\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "her back when we bumped into her, holding it\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "out.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Raurau",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Oh... I'm sorry, dear, but I make it a matter of\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "policy not to give autographs in my personal\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "time.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "I-I see. I'm... s-sorry to have bothered you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "then...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Raurau",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "...Ah, but perhaps fate has arranged our meeting\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "today. Could I have the pleasure of your name?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Huh? Uhm... I'm...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Rulutieh tells the man her name, and he takes\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "the book from her, writing on the inside cover.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Raurau",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "To... Miss Rulutieh...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Th-Thank you very much! I'll be sure to treasure\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "this...!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Raurau",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Now, I'm afraid I have to be on my way.\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "If you'll excuse me, please.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "The man bows, then glides away, moving with\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "elegance and grace.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Rulutieh looks on, watching him leave with eyes\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "full of admiration...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "...Rulutieh?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Ah?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Rulutieh snaps out of her stupor, coming back\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "to reality as I call her name.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "U-Uhm... I--y-you misunderstand.\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Sir R-Raurau is, uhm--",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "What are you getting so worked up for? C'mon,\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "let's get out of the street. We're blocking the\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "way.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Ow--owow ow!",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "I don't know why, but Rulutieh turns and pinches\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "my arm as hard as she can, tears in her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "...Here, this--this is the one you're looking\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "for...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Thank you. Your assistance is greatly\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "appreciated, child.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Munechika thanks Rulutieh as she receives the\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "book from her.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Rulutieh ended up saying something about the\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "shop being \"too complex\" and went in alone to\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "get it...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "So this is the volume that Her Highness seeks\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "so earnestly.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Munechika carefully inspects the cover of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "book in her hands.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Oh, wai--",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Rulutieh tries--unsuccessfully--to pull the book\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "back as Munechika opens it to a colorful\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "picture.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Suddenly, my vision goes entirely dark.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Hm? Does something trouble you, Lady Rulutieh?",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "It's hard to tell, but... I think Rulutieh put\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "her hands over my eyes? Why in the world--",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Uh, Rulutieh? I can't really... see anything.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "U-Uhm. Just--uhm. Please, th-there's nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "to w-worry about...",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "This clearly isn't \"nothing.\"",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "For a moment, I thought I caught a glimpse of\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "two figures nestling together without much\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "clothing...",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "...but I think it's better if I keep my mouth\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "shut.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "M-Miss Munechika, uhm... c-could you possibly,\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "ah...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "The only sound I can hear besides the foot\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "traffic nearby is the slow turning of pages...",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "If I had to guess, I'd say they're both intently\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "looking through the book while I can't see it.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Oh...?",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Rulutieh stands behind me as she covers my eyes,\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "and I can feel her breath growing hotter on my\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "neck.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "What... does this mean...?",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "See, that... and then...",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Their whispered conversation escapes me, too\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "many unfamiliar terms passing my ears.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "...Ah! Ahem! Mm.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Munechika, finally, seems to snap out of it and\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "clears her throat.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "One can see quite plainly why this material is\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "so... desired. I had no idea such passion was\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "possible.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Her Highness is far too young to read books\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "like this, so I'll, ah. Hold onto it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Until she is ready.",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "With that, Munechika quickly secrets the book\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "away.",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Several days later...",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Is Lady Rulutieh present?",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Ah, Miss Munechika...! I've been waiting for\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "you.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Shall we be on our way, then?",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Yes, let's...",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "The two of them chat happily as they take their\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "leave of the inn.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "...Is it just me, or have those two been hanging\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "out a lot more?",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,795 @@
+{
+ "file": "15_02_200S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Lying alone in my room, I let my thoughts swirl...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "The \"face,\" huh.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Everyone around me seems oddly excited by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "prospect, but I can't imagine it's gonna be\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "easy.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Doubt I'll even be able to string twenty minutes\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "together for a good rest.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "So I should sleep now while I can, naturally.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "And of course, the door chooses that precise\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "moment to open and admit Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Here you go.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Kuon drops a bundle of papers into my lap.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "What's this?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "From the look of it... They seem to be...\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "books of some sort?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Open it.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "I flip the cover of the top one, and an array\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "of unfamiliar letters and characters greets my\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "eyes.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "...I was napping.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "It's an embarrassment to our group if our face\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "can't read or write, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Nrgh...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Just try to read it.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Even if you command me like that...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "It's not like I'm gonna be able to make head\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "or tail of this at the drop of a hat.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Besides, this looks way too hard for beginners.\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Don't you have anything like a picture book?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "If it's difficult, then that makes it perfect\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "for learning.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Kuon begins to read from the page slowly.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "\"He, is, al, ways, talk, ing, non, sense.\"",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Come on, try reading after me.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "He... is... al... ways...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Reluctantly, I track the letters after her.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Talk... ing... nonsense. There.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Is that good?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "For now. C'mon, let's do the next line.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "\"The king said to his servant.\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "The... king... said to... his... ser... vant.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "See, there you go. You're doing it properly.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Just parsing the letters takes all my\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "concentration, though...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Even so, I find myself getting adjusted to it\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "strangely fast as I continue to read on.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "I've never actually hated reading. Fortunately,\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "the letters aren't complex, and the words are\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "easy.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "\"The king said, 'I am cold and hungry.'\"",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "The king... said. I am... cold. And... hungry.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Hey, try reading this one for me?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Saying that, she indicates a particular line\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "with her finger, but doesn't read it aloud\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "herself.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Doubting that I'm not just repeating her words,\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "huh...?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Uh... \"Is there... some... thing... warm...\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "and deli... cious... somewhere?\"",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "...I didn't get it wrong, did I?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "You really COULD read it on your own...!",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Can you not sound so shocked?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Here, here, try reading from this part!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "You want me to read all that!?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "You can skip over the bits you don't understand.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "With Kuon forcing the book back into my hands,\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "I reluctantly pick up where I left off.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "\"There's... a... most... wonder... ful... smell,\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "coming... from... in here. Servant... what is\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "that?\"",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "\"The ser... vant... said, that... is not...\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "the king's food.\"",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Haltingly and erratically, I manage to stumble\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "through it, Kuon stifling a smirk behind me.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "...What, is this funny to you?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Just parsing each line letter-by-letter is\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "taking all my attention. I can't actually\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "follow the story.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Is all literature here like this...?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "It seems like a narrative of some kind...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Like a fable, but more refined.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "I get the feeling I've read stuff like this\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "before.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Don't think about it too hard.\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Just keep reading.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Uh. \"What... is... that food, the shop...\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "worker... asked.\"",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "\"Nyaa.\"",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Hey, uh, Kuon? Am I reading this right?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Mhm. It's right, don't worry. Just keep going.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "What does it mean by \"nyaa?\"",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "You'll understand as you keep going.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "\"...Then... give me... that... nyaa, the...\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "shop... worker... replied.\"",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "\"All... right... one negima, with... pleasure.\"",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Pfffhaha.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "...Yeah, I'm not sure if I get the punchline,\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Don't worry about that. Just keep reading.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Like, what's up with the negima? Why did that\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "come up all of a sudden? Where did the nyaa go?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "I said don't worry about it! Come on.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I genuinely can't tell if this is actually meant\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "to be funny, or if she's just laughing at me.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "I push forward disconsolately, beginning to\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "run into wording that's... difficult to\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "interpret.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "\"This... is not... a nyaa. This... is... a...\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "chyuu?\"",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "\"What... the king... wants... to eat... is...\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "nyaa... the calico.\"",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Ahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Come on, now. This is just weird, no matter\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "how you slice it.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "No, it's not weird at all, not...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "...Pfffft.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Ahahahaha...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Kuon dissolves into a laughing fit.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "What kind of book is this, anyway?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Ah... Ahem. It's writing passed down from\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "ancient times, but no one can agree on what\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "it means.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Don't make a beginner read something that\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "difficult straight off!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "But you ARE able to read it, aren't you?\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "So it's fine.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "But that's beside the point. I think you'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "understand it a bit more once you reach the\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "end.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Uh huh. If you say so...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "\"Bring... the barrel... of soy sauce.\"",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "\"Every... one... else... is ready.\"",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "The end.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "...That's, uh, really it? That's all there is?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Ahh, that was really funny.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "That didn't make a lick of sense, all the way\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "through to the end!",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "And somehow Kuon found the whole thing\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "hilarious.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "I'm not feeling too satisfied with any of this.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Even if you don't understand the meaning, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "sounds are funny. Too early in the morning for\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "you?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "It's not a matter of whether it's early or late.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Now, which one next...?",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "We're still doing this?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "We'll be practicing every day from now on.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Without hesitation, Kuon begins picking through\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "the pile for another book to read from.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Practice, practice~!",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Hey, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "You're just doing this for a giggle at my\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "expense, aren't you?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Why, whatever could you mean?",
+   "pt": ""
+  }
+ ]
+}

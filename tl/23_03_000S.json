@@ -1,0 +1,840 @@
+{
+ "file": "23_03_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "As the Yamatans set foot on Tuskur soil, they\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "occupy the coast and set up a port as a\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "military foothold.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "A great road leads inland from the shoreline--\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "an essential tool for transporting goods.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "The road leads directly to the very heart of\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "And so Yamato's invasion of the land of Tuskur\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "begins.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Tuskur, caught completely unawares, is forced\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "to take quick defensive action.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Soldiers are stationed at points throughout the\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "road, but they are unable to halt Yamato's\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "advance inland.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Soon, the Yamatan army succeeds in establishing\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "a fort along the road; a headquarters for\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "invasion forces.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "That night, the three commanders--Dekopompo,\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Munechika, and Raiko--hold a meeting within\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "the fortress.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "The only other members present are their\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "retainers, who stand in the back.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "All the other soldiers rejoice in their victory\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "by the large central bonfire with food, drink,\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "and song.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "From time to time, the generals can hear the\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "soldiers' raucous laughter on the wind.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Their easy victories so far have buoyed their\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "spirits.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "We are advancing swiftly, without question!\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "I would expect no less from the Pillar\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Generals.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "It seems we have little to fear from Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Nyuh huh huh huh. So much for this \"land where\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "god sleeps\"... They're just a backwater little\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "island!",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "They pose no more of a threat than those\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Uzurushan barbarians.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Well... P-Perhaps so...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "We shall continue to ride this wave of triumph\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "all the way to the very heart of Tuskur!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Ah! Outstanding, Lord Dekopompo!\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "What great insight you have!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Of course I do. Here, you drink up too!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Ah, thank you so much, sir!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "You treat this with far too much carelessness.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "We still know very little about this land.\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "What is more, they still have the terrain\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "advantage.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "If we rush heedlessly in, we may find the enemy\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "eager to welcome us with heavy casualties.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "It is my opinion that we should proceed with\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "caution.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Well, well, well. Sounds to me like the strategy\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "of a coward.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I hardly believe such words come from one of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "proud Eight Pillar Generals of Yamato,\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Being wary is all fine and good, but we shall\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "never seize victory if we withdraw into our\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "shells!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Anyhow, why don't we ask the opinion of our\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "marshal, Lord Raiko?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Munechika presents a valid point.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "A general must never underestimate their enemy,\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "regardless of the circumstances.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Nyegh...?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Yet allowing caution in excess to slow down\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "our forces would also be a foolish mistake.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Whether it is a trap or not, I am sure that with\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Dekopompo's valor, we may triumph over such\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "obstacles.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Yes! Yes, exactly!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Just as I expected, Raiko, it seems you have a\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "solid grasp of the greater picture!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Even so--",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Munechika, I am the one appointed marshal for\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "this expedition. I am fully aware of my\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "responsibilities.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "No doubt you have your own opinion on this, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "I will have you obey my decisions here.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Nyoo hoo hoo! Then if you will excuse me, I have\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "much to prepare for. Bokoinante, Maroro, we go!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "A-Aye, master.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "I will excuse myself as well, then.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "...Are you certain about this?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "I believe Lady Munechika may be correct in\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "thinking that the enemy is preparing a trap...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "It hardly matters.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "I am getting rather sick and tired of having to\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "see that swine's bloated face.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "If he aims to jump into the flames himself,\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "all the more convenient for me. He is more\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "than welcome to.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Of course, regardless of how well the swine is\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "roasted, I doubt anyone would find him\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "appetizing.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Haha... A cold assessment, milord...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Also...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Also?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "If I play my hand correctly, I may even be able\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "to rid myself of that bothersome guardian.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "In truth, Munechika's fears are well-founded.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "The Yamatan fortress had been set up precisely\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "where the Tuskur army had cleverly guided them\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "to.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Messenger",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Reporting!",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Messenger",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "We have lost contact with units one, three, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "four!",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Nyargh!?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Messenger",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "We've also received reports that unit two has\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "been ambushed from the rear. Major casualties\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "sustained!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "From the rear!? Wh-What is going on!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Bokoinante! Where is the enemy coming from!?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "I-I am not sure what is going on either...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Throughout the mountains is a network of hidden\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "pathways, utterly unknown to the Yamatans.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "The Tuskur soldiers use these paths to go around\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "the Yamatan army, making their fortress useless.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "And, on top of that...",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "O unhappy fortune!",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "The supply units bound from our landing point\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "have been set upon by enemy forces...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "WHAT!?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "There is only one traversable road from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "shore to the fortress.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Every Yamatan supply unit heading by road to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "fortress is soon attacked, and their supplies\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "taken.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "So it has come to this... just as I had\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "expected.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "We can neither take the offensive, nor retreat.\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "We are completely isolated from the rest of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "army.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "We have yet to clash head-on, but if these\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "skirmishes continue, our forces will be whittled\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "down...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "But who could have foreseen such difficulty...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "No... perhaps this is what she meant.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Miss Munechika...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Is there no way that the invasion of Tuskur\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "can be stopped?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "I am afraid it is impossible. If our liege\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "commands it, we are duty-bound to carry out\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "his will.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "But many people will die if this war begins.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Ah, yes... You have relations in Tuskur, if I\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "recall. I am sorry, but I have no power to\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "change this.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "I see... I suppose there's not much left to say,\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "then.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Please be careful.\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Come home safe...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Perhaps... this entire invasion was a mistake...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "No... I cannot afford to let my resolve waver\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "now. I must find a way out of this dire\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "situation...",
+   "pt": ""
+  }
+ ]
+}

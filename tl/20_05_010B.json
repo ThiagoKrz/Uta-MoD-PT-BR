@@ -1,0 +1,330 @@
+{
+ "file": "20_05_010B.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Oh, pits. Is it over already?\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "I was just getting warmed up...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I thought the soldiers of Uzurusha were supposed\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "to be veteran warriors or something...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Well, we know they're lowlifes who force others\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "to fight their wars. I suppose this is all\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "they've got.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Grr... Damn you... Don't think you've won yet!\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "We are our glorious leader's--",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Kokakakakakaw!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Gh-hah!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "C-Cocopo, you can stop now...\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "I-It's all right, you don't need to do that...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Eeeegh!",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "You won't escape!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Arrrgh!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Ahhh!?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "You guys are genuinely terrifying...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Who... Who are you!?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Let's see... I think I'm the one asking the\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "questions.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "...Hmph. Do you really expect me to talk?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Nah. Not really.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "So we don't need him anymore?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Eep...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Well... I guess this is goodbye, then.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "You're...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Rugged man",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Sorry about that, lady, but I can't let you\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "kill this guy, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "You do understand that we went through all this\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "trouble to save you, right?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Rugged man",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "'Fraid I don't recall ever asking the favor.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Wh-What are you just standing there for!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Hurry up and kill them all!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Rugged man",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "What are you doing!? I hope you haven't\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "forgotten your position, have you?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "You know what'll happen to her if you dare defy--",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Eep!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Rugged man",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Pipe down, yeah? I don't need you to remind me\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "where I stand.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "...A hostage, huh.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Looks like you've got your own reasons.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Rugged man",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Yep. That's just how it is.\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "No hard feelings, folks...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Rugged man",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "But I'm gonna have to ask you to die here.",
+   "pt": ""
+  }
+ ]
+}

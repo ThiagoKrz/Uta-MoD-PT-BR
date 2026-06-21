@@ -1,0 +1,1575 @@
+{
+ "file": "16_01_530S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Ukon",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Kid, you around?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "In the middle of a perfectly good afternoon\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "of lazing around at our headquarters, Ukon\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "pops in.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "What, another job already? I'd prefer if you\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "saved that stuff for when Kuon is around.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Nah, that's not it. I've got some business\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "with you, kid. Come tag along with me for\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "awhile, huh?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Y'know, whenever you make a roundabout\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "invitation like that, it typically ends with\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "me in trouble.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Come on, don't be like that. I was just gonna\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "go for a little walk, maybe look into one or\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "two things.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "So, how about it? You coming with?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "I may be putting my work as Ukon in your guys'\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "hands, but I'm not about to stop patrolling\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "the city.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Man, I was gonna take a nap while everyone's\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "out...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Bah, it's nothing big. We'll walk around a bit,\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "grab a drink on the way back. My treat, of\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "course.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "His treat...?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Well, if it's just patrolling the area...\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "I mean, it is JUST patrolling the area, right?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Yeah, that's all. Promise.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Ukon gives his answer with a nonchalant grin.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "All right, all right. How can I say no to you?\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Let's get going.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Knew you'd come around, kid.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Hurry up and get ready. We'll talk on the way.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Got it.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "So, when you say \"contraband,\" you mean...?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Hey, sshh. Not so loud, kid.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "But yeah. Word is they've been sneaking stuff\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "through here, so we're gonna find some answers.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "What? You said we were just gonna be patrolling.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Yeah, and we're doing this while we patrol.\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "See? I didn't lie about anything.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "You jerk.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Anyway!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "To be straight with you, I don't even know\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "what the contraband item actually is.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Heard it was \"live\" and \"fresh,\" but that\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "could mean anything.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Live and fresh... Some kind of food, maybe.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Or pleasure-seekers smuggling in something\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "psychoactive. Herbs or mushrooms of some kind?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "All right, I get the gist. Where do I figure\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "into it?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Nah, you're good. I just want you to get\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "familiar with the faces of folks who run in\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "these circles.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Just act like you're my buddy. Smile, nod, look\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "like you're supposed to be here.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Gotta say, though, I'm glad you were the one\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "at headquarters.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Walking around with one of the princesses...\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "We'd stick out like big, throbbing sore\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "thumbs.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "So you chose me because...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "I'm not trying to say you look like a bum.\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "You've got a good... I dunno, like a friendly\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "attitude.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "And you're not bad-looking. You've got a face\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "people wanna trust.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "I'm not sure if you're insulting me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "complimenting me, or both.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "As requested, I stick close to Ukon and follow\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "him through the city after that.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Ukon's popularity with the city's commonfolk\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "becomes more and more apparent as we walk\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "downtown.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Ah! If it isn't Ukon. Long time no see!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Master Ukon! I haven't thanked you for all you\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "did for me the other day...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Hey, look! Ukon's here!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Ukon, come play with us!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "I've just finished off a fresh batch of mamutu.\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Here, don't be shy--take one.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Oh, have some dango with it, as well!\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Here, this one's fresh.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Really, now? Thanks. I'll help myself, if you\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "insist.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Why don't you rest your heels here awhile?\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I'll put the tea on.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Thanks for the offer, but I'm a little bit\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "busy. This here's my friend from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "countryside, see.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "He just arrived in the capital, so I'm showing\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "him around the place. Can't stop to chat right\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "now.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Ah, that's a shame. Maybe next time.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "I'll drop by for tea later. For right now,\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "though... You guys hear anything lately?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "The kid's been asking if I've got any good\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "stories. Y'know, strange stuff that only\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "happens here.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "That's how he's doing this, huh? Guess I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "play my part...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Yeah, I can't get enough of those. I was hoping\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "for more juicy gossip about the capital, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Ukon's out.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Bahaha! Well, I've been away for a long time\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "now.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "...Heard anything, eh...?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Well, this place's nice and quiet with you\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "around, Ukon. Nothing too out of the ordinary's\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "happened.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Guess I'll try the other neighborhoods.\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "I'm looking for something to really leave\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "an impression.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Now that I think on it... I suppose those\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "folks in the tenant houses HAVE been on-edge.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Oh, yeah. Definitely smells like something\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "fishy is going on down there.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Some pretty wealthy-looking folk going in and\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "out at all hours, talking nonsense...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Oh? Now that's interesting.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "The longer we hang around, the more old women\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "seem to emerge from the woodwork, hearing\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Ukon's name.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Soon enough, they begin to chat up a storm\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "about their husbands' shortcomings, local\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "rumors...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Little girls--undoubtedly their children--\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "flock about Ukon's feet and tug on him,\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "begging to play.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Guess that's Oshtor for you. Charming the\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "ladies no matter their age.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "...So why do I get stuck with the old men\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "giving me snacks?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Thanks. All right, kid, let's get moving along.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Hrmf?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Finally. Listening to old women talk takes\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "forever no matter where you are, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Here, try these. The mamutu and the dango are\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "both pretty good.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Ah, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Was that really OK, back there? All I did\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "was chat them up and eat their food.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Yep, you did perfect. Just keep it up for\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "the next place we hit.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "I guess that's easy enough...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "All right, c'mon. Next stop.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Yo! Anyone home?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Ukon calls into the run-down tenant home...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "...And after a moment, a gaggle of scruffy-\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "looking men emerge, giving off a shady vibe.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Wheh? Who the--Oh! If it ain't Ukon.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Haven't seen you 'round these parts in a while.\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Thought you'd up and died on us.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Everything all right, chief? Been a long time\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "since we saw you.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Yeah, sorry about that. I had some stuff to\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "take care of.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Ukon raises his pinky, then sticks his hand\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "inside his shirt to mimic a bulging, pregnant\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "belly crudely.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "I-I had no idea you had a girl tucked away\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "somewhere, geez!",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Bahahaha! I'm just pulling your leg. I was out\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "of the capital on business, that's all.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Huh. These guys might look a little, uh,\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "questionable... but they don't seem to be bad\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "people.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "My, my. Ukon! Babe. Honey. I've missed you SO\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "much. It's been far too long!",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "...A distressingly muscular man in women's\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "clothing emerges from the house, approaching\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "us.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "What brings you around our little den of\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "iniquity? And who's the cutie you brought\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "with you?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Bwuh!?",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "The man(?) winks at me, and suddenly I feel\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "supremely uncomfortable.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "I-I take it all back. This place is definitely\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "dangerous. Too dangerous.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Ah, this is a friend of mine from out of town.\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "You'll probably be seeing a lot more of him.",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "I'm Haku. It's a pleasure. Yeah, Ukon picked\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "me up on the road and now I'm getting the\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "grand tour.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "He's a countryside kid, so no need to be all\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "stiff and formal with him.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Nah, nah! Wouldn't dream of disrespecting\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "a friend of yours, chief.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "It wouldn't take much to brush up his looks,\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "y'know, Ukon. I could get him looking as cute\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "as you.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Gfrah!?",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Every time that infernal wink is aimed my way,\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "I feel like my throat is sealing itself up.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Oh, babe, relax! Look at you, getting all\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "nervous. You're lucky you're just my type.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Eh? Getting on good terms with the locals\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "already, huh? Good for you, kid.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Wait, wh--How can you even interpret this\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "like that!?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Oh, but back to the serious stuff--You guys been\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "holding up OK? Nothing weird lately?",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Nothing real unusual. You know how it is.\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Brothels and gambling dens are doin' business\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "as ever.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Oh, but... Babe. I'd stay away from that new\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "place that just popped up, if I were you.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "New place? Care to fill me in?",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "That old storehouse by the river. Used to just\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "be for shipping booze by canal boat, but...",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "The old owner's out of the picture now,\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "apparently. Some new crew has been using it\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "as a base.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Pretty aggressive folk. They do as they please\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "over there, and no one is really doin' much\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "about it.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Doesn't seem like anyone we know is running\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "the show, but they walk around here like they\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "own the town.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "They pay well, so we kinda turn a blind eye to\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "the ruckus, but we oughta teach 'em some\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "respect.",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Rumor's that they have some sorta bigwig\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "backing 'em. Nobles! Not a drop of honor in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "lot, pfeh.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "That's... very interesting. Sorry, guys, but I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "gonna have to ask you to leave this one to me.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Huh? A'ight, I guess. If you say so, chief.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Much appreciated. What else do you know about\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "these guys?",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "OK. Leave the rest to me. Don't do anything\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "stupid in the meantime, all right?",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Gotcha. And thanks, chief. We can always count\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "on you for stuff like this.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Come back any time. Door's always open for you.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Tenant",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "You too, young man. If you ever come by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "brothel, I can take GOOD care of a cutie like\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "you.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "I don't know why, but I'm sweating like crazy\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "even though it's not even hot out...",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Seems you're well-liked around here.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Think so? It makes me happy to hear that,\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "thanks.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "This was exactly how my old man used to do\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "things.",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "You oughta be just fine. They're a bunch of\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "moody guys, yeah, but you seemed to get along\\n",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "perfectly.",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Life's full of surprises, I guess.\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "You'll be fast friends soon enough.",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "I might need to reconsider that one...",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Our patrol stretches on, and as we finally\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "start to wrap up, the sun dips low in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "orange sky.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Guess that's good enough for now. I think I've\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "got a general lay of the land.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "You're talking about that storehouse?",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "Yeah. Judging by what we heard today, that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "gotta be our mark.",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "You told those guys to \"leave it to you,\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "but what exactly do you intend to do?",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Can't quite say for certain. Not yet, anyway.\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "I'll look into it a little more before I make\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "plans.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "Well, just... don't do anything reckless over it.",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "You've helped me out a lot. I'd prefer not\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "risking my life, but if you need my help, I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "right here.",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "Glad to hear it. Good to know I can count on\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "you, kid.",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "Kinda strange, don't you think...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "For some reason, it feels right, this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "Just walkin' beside you.",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "Ukon grins widely.",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "It's an energetic, genuine smile--the kind that\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "can charm courtly nobles and commoners alike.",
+   "pt": ""
+  }
+ ]
+}

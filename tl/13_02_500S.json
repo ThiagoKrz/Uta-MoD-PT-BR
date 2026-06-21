@@ -1,0 +1,960 @@
+{
+ "file": "13_02_500S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Ukon calls out to me as I emerge from the tent.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Hey, kid. If you're free, d'you mind tending to\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "the steeds for a bit?",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Tend to the steeds? I don't mind, but... What\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "exactly does that, um, involve?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Nothing big. Just give 'em some feed, groom 'em\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "for a bit.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Groom?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Yeah, you give their skin a good scrubbing with\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "this brush. It's not real complicated.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Ukon holds up a large scrubbing brush, wiggling the\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "bristles in my direction.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "It feels good to them, when you brush with this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Keeps 'em happy.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "They're critical to the caravan. If we treat 'em\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "well, they'll respond in kind and work hard.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Just in exchange for a good scrub, huh.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "You'll understand a little better if you ever start\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "riding steeds, kid. They're special, woptors are.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Yeah, all right. If that's all, then I'll help\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "out. I don't wanna be a freeloader.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "I appreciate it, kid. The steeds are hitched\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "outside of camp over there. I'll leave the rest\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "to you.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Ukon hands me the brush, waves his hand as if to\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "formally confer the duty on me, then turns to go.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "No matter how I look at it, these guys look more\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "like ostriches than what the word \"steed\" conjures\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "in my head.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "As I approach the woptors hitched to the fence,\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "they begin to stir, noticing me.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Easy, there. I'll feed you in a sec, so hold it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "will you?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Mysterious duo",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "As if from nowhere, those two wrapped in their\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "aperyu appear crouching next to the feed bin.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Wh--Geez, you two. Don't scare me like that.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "They both look up at me and tilt their heads in\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "unison, as if to ask \"Did we scare you?\"",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "They must understand what I've been saying to them,\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "to react like that... right?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Anybody'd be surprised if you just appear without\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "a word and stare at them.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "They look at each other, then back to me, their\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "heads tilting as if to ask \"really?\"",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "They're totally synced. That's some coordination...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Their precise, perfectly-matched movements almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "make me want to ask if they're street performers.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "So, what do you want?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "They share another look, then turn back to stare\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "inscrutably at me.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "If you want to watch, do as you please, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Not gonna ruin my day. If I stand here figuring\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "out what they want, the steeds will never get fed.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "I fish what looks like some kind of vegetable from\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "the feed tub, offering it to the nearest woptor.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "*KROMPCH* *KRUNCH-MUNCH-MUNCH--*",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Whoa, geez. Scary...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Maybe it's because they're just hungry, but man,\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "they're really going for it. I could've lost my\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "fingers just now.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Not really something I'm eager to have happen, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "maybe if I just toss their food to them...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "*KRUMPCH, KRONCH, MUNCH--*",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "*CRASH*",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "KWEH! KWEEEHHH!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Settle down, guys, there's plenty to go around...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "KWEEEHHH! KWEEEHHH!!!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "*CRASH--THUNK--WHUMP--*",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "It's hopeless. Their eyes are bloodshot with\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "excitement at being fed. This could get out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "hand quickly.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "I glance down at the twins, still crouching by\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "the tub of feed.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "I guess I have no choice...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Hey, you two ever fed a woptor?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "They slowly turn to stare at me, then shake their\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "heads.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Nngh... That's OK, I guess. Care to help me\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "feed these guys? Just try not to get bitten.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "They each nod, then reach into the feed bin,\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "holding their offerings out for the woptors.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Urk, they're gonna lose their fingers like that--",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "*Crunch, crunch, crunch*...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "...Or so I thought, but the woptors calm down in\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "short order, eating peacefully from their hands.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "As the woptors eat, the duo gently stroke the\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "sides of the steeds' heads, soothing them...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "They said they've never fed woptors, but they seem\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "awfully familiar with--Yikes! Close one.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "With me, they're devouring their food with enough\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "force to pull my fingers off with it. What gives?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "It doesn't seem like they hate me, they're just...\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "oddly eager?",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "That stupid fat bird gets all worked up around me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "too. All the animals around here seem to.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Ah, I know. If you'd like, do you two wanna help\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "me scrub these guys down?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "It'd be hard to do on my own, with the woptors all\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "antsy like this. They'd probably just mob me.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "The cloaked figures nod...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "With short-bristled scrubbing brushes in hand,\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "they begin to brush the woptors' bodies.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Kweh...? Kwuuurrrh...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "As the bristles pull across their skin, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "woptors let out low, contented cries.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "I see. That's how you do it, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "*WHUMP*",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Bwah!",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Suddenly and abruptly, the woptor nearest to me\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "slams my chest with a headbutt.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Wh-What was THAT for? My whole ribcage almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "collapsed!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "KWEH! Kwur-kwur-kwurrr...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "The woptor ignores my complaints, nudging me with\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "a brush clamped in its beak, demanding a scrub.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "What? You want me to hurry up and do it?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Kwurrrr!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Ow, OW--All right, already! Stop pushing it into\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "my face!",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "*Scrub, scrub, scrub*...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Kwurh... Kwurrrh...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Here? Is this the spot you like, big guy?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "As I pull the brush over its body, it starts to\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "breathe harder and stamp its feet in excitement.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Gah! I get that it feels good, but calm down! If\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "you kick me to death, nobody's gonna scrub you at\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "all.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "With those thick, muscled legs, it wouldn't take\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "much for a creature like this to do me in.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Man, why did I get stuck with this guy and not the\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "gentle ones the twins have?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "*THUMP--*\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "*WHUMP--*",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Hrrngh--Bwuh--!!",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "No sooner than the thought crosses my mind, two\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "massive, feathered shapes slam into me.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "KWEH-KWEH!!",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Wh--Y-You guys, too?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "The two woptors the robed pair had been in charge\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "of nudge me with their brushes, just like the\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "first.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Why are y--Where did those two get off to?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "The Mystery Twins have disappeared without so much\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "as a word, as usual.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Steed",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "KWEH!\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "KWEEEEEH!\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "KWEEEEEEEEH!",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "The woptors stomp and strut, worked into a tizzy,\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "thrusting the brushes at me insistently.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "A-Aren't you supposed to be the gentle ones!?",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "*Grnngkk, grngkkkk--*",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Ow! Owowow, quit jabbing me with the brush!\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "I'll do it, OK?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Why me...?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "*Tug, tug*--",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Will you WAIT just a goddamn--Oh.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Mysterious duo",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Where have you guys b--You know what? It's not\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "like you're gonna answer. Can I get some help,\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "here?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "*Tug-tug-tug--*",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "The pair both tug on my sleeve, ignoring what I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "saying as they point at an approaching shape.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "*TUP-TUP-TUP-TUP--*",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "The sound of footsteps that are somehow at once\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "both heavy and bouncy fills my ears...",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "♪~! ♪♪♪!",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "And then that distinctive birdsong.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "No, don't tell me...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "♪♪♪♪♪♪♪!!",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "That troublesome bird bounds into the paddock,\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "chirping with bubbly enthusiasm...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "...and holding a scrubbing brush in its beak.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Et tu, Cocopo...?",
+   "pt": ""
+  }
+ ]
+}

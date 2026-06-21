@@ -1,0 +1,1450 @@
+{
+ "file": "21_05_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Hah... hh... hahh...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "I... I can't... breathe...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I can... run... no farther...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Guard",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "What happened? Why are you all in such a rush?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "As we all scramble out of the ruins, we're\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "greeted by the carefree voice of the guard.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "I shout to the guard, as loud as my raspy throat\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "can manage.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "We need to bury this thing and close the place\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "off!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Guard",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Wha--!? What are you talking about...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Hurry! Maro, don't just stand there!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Bwuh!? R-Right!!",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Summon all able hands! O, haste!\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "We must seal off this accursed tomb without\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "delay!!",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Guard",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "B-But this is all so sudden.\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I don't think we can--",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "This thing's full of Tatari! If we don't hurry,\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "they're going to start flooding out!!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Guard",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "The guard stands dumbfounded, as though he can't\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "comprehend what I'm saying.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Uruuru! Saraana!!",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "The twins seem to catch my drift, and quickly\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "pull out the crested box, holding it over their\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "heads.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Guard",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Th-That is--",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Know your place.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Cease your impertinence. Do you not see this\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "emblem?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Guard",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "M-My utmost apologies!!",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "All the guards and scholars who can see us\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "quickly get on their knees and bow down.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "We've got bigger things to worry about!\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Bring all your picks and shovels! We're closing\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "this thing off!!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Guard",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Y-Yes, sir!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Hurry!!",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "The guards and scholars immediately rise, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "hurriedly help us rebury the ruins.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "When we have the main entrance sealed off, we all\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "crumple to the ground, like puppets whose strings\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "are cut.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Man oh man... But at least this means we're\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "safe for now, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Yes... For a moment there, I thought I was\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "a goner...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "O me... Verily, I was not expecting a Tatari\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "of such vast proportion...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "I confess I was rather surprised myself.\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "It seems your company allows one no time to\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "rest.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "A person... changed into a Tatari...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "No that's impossible... He was probably just\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "eaten by a Tatari, and...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "No, that can't be. He was definitely a person...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "A human being...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Kuon looks over at me from a little ways away,\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "a worried expression on her face.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Hey, Haku...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "What exactly was that?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "I've never heard of a person turning into a\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Tatari... Kuon, do you know anything about it?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Huh!?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Y-Yea, verily! Milady Kuon, thy grimlike\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "reactions bespoke some study of these Tatari.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Of those monsters curse'd we know blessed little.\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "If you've aught to share, speak--'tis surely a\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "boon.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Milady Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "That's... something I can't do.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "...M-Milady Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "When Kuon finally speaks, her voice is\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "uncharacteristically cold. We all stare at her,\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "shocked silent.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "...Uh, I-I just... I can't do it. Talking about\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "the Tatari is taboo, so... I'm not allowed to\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "tell you.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Kuon quickly tries to explain herself, seeing\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "the bewildered gazes of everyone around her.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Taboo? Um, dear sister... I know that not many\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "people wish to study them, but I know of no such\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "taboo...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Aye, 'tis so. Few would brave the ominous depths\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "where such direful malignity dwelleth.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Thus, those who aim to study the fiends are\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "few and far between...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Yet this is most intriguing.\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "I yearn to know more.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Please, dear sister. Is there some reason why\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "you will not tell us?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "It's just that... maybe we witnessed something\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "that we shouldn't have seen.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Something we... shouldn't have seen?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "I think you shouldn't pry any further.\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Otherwise...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Otherwise...?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "You may have to \"disappear.\"",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Eep!? D-Dear sister...?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Well, that sure sounds ominous.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "You do not appear to be speaking in jest.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Hmm? What couldst thou mean?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "The way it sounds, I'm guessin' one day you'll\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "just never be seen again, and nobody'll notice...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Zounds!!",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Hmm... You mentioned it being taboo before.\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Does that have something to do with it?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "So you still want to know?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "It's all very enigmatic, but your words don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "make sense to me. I'd like to know all the facts\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "first.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Ah, the reason she cannot explain it is precisely\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "because it IS taboo...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "...I suppose you have a point.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Dear sister?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "About what we saw today... Have you ever heard\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "of a person melting and changing into a Tatari\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "like that?",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "No, I have never heard of such things...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "I suppose most people would never encounter a\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Tatari, since they live in cavernous lairs...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "But there have been more and more reports of\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "sightings in ruins.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "I mean, I've encountered them numerous times\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "now.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "But there have never been reports of a person\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "changing into a Tatari.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Maybe it's just never been seen, but it's still\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "odd how little information we have on them.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "And why is that?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Why haven't the scholars of Yamato tried to\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "study the ecology, the biology of the Tatari?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "That is...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "In my homeland, all things Tatari are considered\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "taboo.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "We have folktales that those who come in contact\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "with them will fall ill, or be cursed.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "It felt almost as if everyone wanted to avert\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "their eyes from the very existence of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Tatari.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "This is just conjecture, but I believe the\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "people of Yamato avoid Tatari-related matters\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "as well.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "And if there are those who try to find out...\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "or happen to find out something about them...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "So is that what you mean by \"disappear\"?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "That's impossible. Why would they go to such\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "lengths...?",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "I would agree, but what if there's something\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "that we aren't supposed to know about them?",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Aren't they only slime creatures?\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "What about them shouldn't we know?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Just what we saw. The truth about the identity\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "of the Tatari, I suppose.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Identity...? You suppose that the Tatari did not\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "assume that form unnaturally, but that it was\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "once a person?",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "If that is the case, then it does change\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "matters. However, that still wouldn't warrant\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "all this...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "Hm. I still don't understand. It's a chilling\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "idea, but what's so bad about it? Can you be\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "any clearer?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "...Who exactly do you think that person was?\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "The one that came out of that casket?",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Someone who had been frozen in sleep all this\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "time inside a ruin that had remained unexplored...",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "What are you talking about? Isn't that exactly\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "what we'd like to know?",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Ah!? Dear sister... you can't be suggesting--",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "This is just my conjecture, but I don't think\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "I'm wrong. That person that changed into a\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Tatari...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "I believe... he was one from our myths.\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "From the ancient advanced civilization that\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "ruled our world.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "The beings that suddenly vanished from history.\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "The Utawarerumono themselves.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "The Onvitaikayan...",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Gh...!?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "The Onvitaikayan...?",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Disappeared... ancient times...\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Then this ruin... Wait, disappeared?\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "What does she mean...?",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Wait...",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Hold on a second... are you...",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Are you telling me that... that thing was...\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "once a human being...?",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "You're... joking... Why...?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Guh...!? Urgh... dammit... my head...",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Countless images blur through my mind. I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "feel myself slipping away. Everyone suddenly\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "sounds so distant.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Onvitaikayan... I've heard of them in old\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "stories, but that is...",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "I don't know what exactly caused it, but if\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "it's true, a lot of this would make sense.",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "If the truth that... the ones we worship, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Onvitaikayan, are what the Tatari truly are...",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "And that's why I want you all to keep quiet\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "about it. Do you understand now?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "My, my... Yes, this all seems a bit more heavy\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "than I was expecting.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "...We saw nothing here, and we don't know\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "anything about it.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Are we clear?",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Yes. What you say is... most likely correct,\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "dear sister. If word of this ever got out...",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Hmm. Well, if that's how it is, I'll keep quiet.\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Sound good, Ougi?",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Are you sure about this? Such information may\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "prove to be valuable in the future.",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "I am above such methods.\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "That is all.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Very well. If that is your decision, dear\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "sister, I can only follow.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "O lamentable, that I must forgo such rare\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "knowledge in the name of self-preservation...",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "But o'conscience, I promise thee I shall\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "breathe not a word.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "You know, they say that tellin' someone to\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "keep a secret just makes 'em want to spill it...",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Sir Jachdwalt...",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Relax. Kidding. Thinkin' ain't my job anyway.\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "I'll stick to whatever the boss decides on\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "doing.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Well, that's how it is.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Kuon turns to Uruuru and Saraana as she says\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "this.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Uruuru and Saraana stay completely silent as\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "they stare at Kuon with blank, emotionless eyes.",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Um... Sir Haku...?",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "...Oh right. Haku. Can I... ask you something,\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "I suppose?",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "It's about when we entered that room...",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Oh, yes! The lights turned on, and everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "began to move on its own. What happened in\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "there?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Sir Haku...? You're looking somewhat pale...\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Sir Haku?",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Huh...? Haku?",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Oh dear. You're looking a bit under the weather,\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "love.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Haku, are you hurt somewhere?",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Is it something you ate?",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "M-Master Haku, is aught amiss...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Master Haku?",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Boss, what's wrong...!? Hey, boss!",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "...Haku?",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Gh... AAAGGGHHHHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Eep!?",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Master!!",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Boss! What's wrong, boss!?",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Is this the Tatari's curse...?",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "I-It can't be... Maroro, what exactly is\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "happening?",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "I-I-I am true incertain, myself!",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Everyone, remain calm. We must find a place\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "where he can rest.",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "R-Right!",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Kiwi! You hold him on that side.",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Um... I... What do I...",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "Tch. I'll do it. Out of the way.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "S-Sorry...",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Oh... Oh no... Sir Haku!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Sir Haku!?",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Master Haku!!",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "Ha... ku...?",
+   "pt": ""
+  }
+ ]
+}

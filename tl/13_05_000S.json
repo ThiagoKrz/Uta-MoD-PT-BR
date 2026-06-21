@@ -1,0 +1,2455 @@
+{
+ "file": "13_05_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "The caravan continues on its slow, inexorable roll\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "up the mountain path...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I can tell the road here was paved at SOME point,\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "but now, only a scattered few flat stones remain.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Trees have taken root in the days since, roots\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "snaking under the surface and breaking up the\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "path.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "So this is what Ukon meant when he said the road\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "would be rough...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "The snowmelt has sunken into the dirt, too,\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "forcing everyone to trudge through the thick mud.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Mysterious duo right",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Mysterious duo left",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "*Poke-poke-poke*...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "*Squish-squish-squish*...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "As usual, the Mystery Twins are close at hand.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "This is... Ah, forget it.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "No matter what I say, it's not like they're gonna\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "reply. It's pointless to even worry about it.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "...Man, though. It's getting dark.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "The sun SHOULD be at high noon, but the thick\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "canopy growth above us is blocking it out\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "effectively.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Ne'ertofore have I breathed so foul an air as that\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "which chilleth my very bones in this place...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Maroro mutters uneasily as he shoots furtive\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "glances about, peering into the trees.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "It calleth forward a memory most unseemly, of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "darkling scroll that fearful once I read.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "'Twas a tale of a man a-wandering in a wood like\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "this one, whence he met a woman of beauty quite\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "unmatch'd.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "But lo, 'neath this woman's mask of deception lay\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "a nugwisomkami! That which feasteth upon the flesh\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "of wayfarers.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "\"Nugwisomkami?\" So, what, it's some kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "phantom or ghost or something...?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Doth the tale frighten thee not, Master Haku?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Not... really, no.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "I-I see...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Not only is it kind of a generic story, but a\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "short summary isn't exactly gonna strike fear\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "into my heart.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "A figure on the road ahead catches my gaze...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Someone unfamiliar stands at the side of the road,\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "waving both arms in an effort to flag us down.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Next to them, a wagon much like one of our own has\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "tilted and fallen, blocking the road.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Ukon calls a halt, and a nervous vibe ripples through\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "the caravan, the prospect of bandits very real.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I'm so sorry, but could you help me out?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "The young girl next to the wagon approaches us\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "with an apologetic smile.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "What can we do for you, miss?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "My cart's wheels are stuck in a ditch, and I can't\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "get it out on my own.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "My companions went for help, but at this rate, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "sun's going to set before they come back...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "I'm awfully sorry, but could I get your help\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "pushing the cart free?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Quite a bind you're in, huh. All right, men, let's\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "help her out!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Ukon's Cohort",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Sir!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Ukon's Cohort",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Leave it to us!",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Several men quickly gather at Ukon's call.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "They seem a little eager to please because it's a\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "woman--especially one with a pretty face. Figures.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Hey, Maroro. Is that your nugwisomkami?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "How now?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "The story you just told me. She gonna eat us up\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "while our guard is down?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "G-Gadzooks, Master Haku, make not such jests!\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "'Tis no laughing matter!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Oh, come on, I'm not being serious. I just asked\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "if it looks like her.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "I mean--she's cute, but I wouldn't call her a\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "woman of \"beauty unmatch'd\" or whatever you said.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "O-One supposeth as much...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "She possesseth some charm, but no. Milady is not\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "such a beauty as the fell creatures might\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "impersonate.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Forsooth, let us be thankful for thy homeliness...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Hm? Something wrong, miss?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "No, not really...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "You're very kind. If I may, can I make one more\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "request of you?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Sure, let's hear it.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Mm, put down your weapons and leave all your\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "other belongings behind.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "...Eh?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Put down your weapons, and leave your belongings\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "behind.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "*FWOOSH*",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "In the blink of an eye, the dropcloth covering her\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "cart's cargo rips away, revealing armed men.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Ukon's men who had approached the caravan to help\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "lift it are quickly subdued and pinned down...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Ah--!",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Wh--!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Don't move.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Faster than Ukon can reach for his blade, the girl\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "raises her hand...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "At her signal, more men with bows and nocked\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "arrows materialize from the trees, aimed right\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "at us.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Yeek! Wh-Wh-What manner of--",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "We're surrounded!",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Their numbers are only half ours, but every one of\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "them has his bowstring drawn and readied.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "We'll have to play this very, very carefully.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "M-Master Haku...!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Maroro begins visibly trembling at the sudden\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "development.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Both he and the twins are-- Wait, where did the\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "twins go?",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "...Vanished again, of course.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Hm. Not bad.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Ukon remains straight-backed and fearless, but his\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "voice is audibly stiff.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Worry not. We're merely after your cargo. Your\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "lives are only in danger if you decide to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "idiots.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Or... perhaps you'll resist, and put those two on\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "the bird at risk?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Is she talking about... Rulutieh and Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "If they loose those arrows, the girls would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "first to fall. There's nowhere to take cover.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "A-Ah... Uhm...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "I look over to see Kuon protectively wrapping her\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "arms around Rulutieh, who's gone pale with fear.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "...Guess there's no choice, then.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Ukon takes his katana from his waist and tosses it\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "at the woman's feet.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "You guys do the same. Don't do anything rash.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I'm taking her at her word that she won't hurt us\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "if we stay quiet.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Ukon's Cohort",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "The ankuam all share looks, murmuring to each\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "other...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "The reality of their situation sinks in, and one\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "by one, they lay down their arms.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "You there. You too.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Maroro and I are the only ones not moving to put\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "down our weapons... We're drawing undue attention.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Looks like I have no choice...",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "I guess I can only ride out the storm and see what\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "happens, at this point.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "I pull the fan from my sash and gently lay it on\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "the ground.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "And the other one.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "I-I... I-I-I--",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "He doesn't have anything on him.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "As Maroro dissolves into a panic, I step in and\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "speak for him.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "O-Oh, Master Haku...!",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Maroro takes my words as sticking up for him, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "he quivers, moved to tears.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "...Really, I only did it so his flailing wouldn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "unnecessarily provoke them.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Very well. Men!",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Yes, ma'am!",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "At the woman's call, some of her bandits step\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "forward with ropes.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Hands behind your backs. Nice and slow-like.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "There's no real point in resisting. I do as\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "instructed.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Didn't Ukon say no bandit would dare attack us\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "like this...?",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "And here we are. Being attacked. By bandits.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Glancing up the line to Ukon, I can see they've\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "also tied him up and forced him to sit.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "At least these guys don't seem like the types to\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "do anything too rough...",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Ha! Well done, Nosuri. A right impressive show,\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "this.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "The sound of slow clapping fills the clearing...",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "A broad-shouldered, rugged man appears and gives\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "a vulgar smile, clapping as he approaches the\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "girl.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Despite his dramatic entrance, Nosuri only gives\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "him a sidelong glance, hardly paying attention.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "The newcomer shrugs it off, looking over to me...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Or past me, more accurately, to Kuon and Rulutieh--\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "now dismounted and tied up. His smile widens by\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "several teeth.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Heh heh. Now, ain't this one a beauty? Lookers\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "like this are hard to come by, even in the city.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Yeah, that settles that. This girl is mine.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Bastard...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "The woman--Nosuri, apparently--had promised they'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "only touch the cargo, but I guess that was a lie.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Hey, boys. Don't forget to search these idiots\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "while we've got 'em tied up. Take whatever you\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "come up with.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Bandits",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Yeah!",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "At the broad-shouldered man's call, a bunch of\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "ragged ruffians--a new, separate group--approach\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "us...",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "This isn't good. How are we gonna get out of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "one...?",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Sorry, but I'll pass. You aren't my type.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Hmhm.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Oh, you're good. You've got spunk. I'm likin' you\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "even more, now!",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Heh heh. You girls are mine, now, y'understand?\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "I'll be sure to give you plenty of \"attention\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "later.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Brigand",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Hey, boss, you'd better share!",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "You wish! I ain't sharing one little finger of\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "these lovelies.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Miss Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Pale with fear, Rulutieh huddles against Kuon,\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "shaking.",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Hey, hey. Everything's going to be OK. We'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "all right. I promise.",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Well, someone's incredibly confident.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "The situation's looking bleaker by the moment.\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Does Kuon have some kind of secret plan up her\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "sleeve?",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "I'm sure Haku will find us a way out.",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Sir Haku?",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Me!?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Rulutieh follows Kuon's eyes, looking to me for\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "help.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Wh-What does she expect ME to do!?",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Please stop looking at me like that. Those eyes\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "are plaguing me with guilt...",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Moznu, enough. If you're going to be working with\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "the Nosuri Thieves from now on, you abide by our\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "rules, not yours.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "The girl gives the man called Moznu a sharp look,\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "admonishing him.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "We only take the cargo. Everything and everyONE\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "else is to remain unharmed.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "I told you this before. You can't just do as you\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "please.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Ah, come on, don't be such a spoilsport! Live a\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "little.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "You know you can just leave it aaall to me, babe.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Moznu swaggers over to Nosuri and throws an arm\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "around her shoulder, getting a little too close\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "for comfort.",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "I know you're just jealous 'cause I'm giving those\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "two attention. Why don't you come clean, already?",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Be my sweetheart, yeah? It'd be an awful shame if\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "those great tits of yours never got the lovin'\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "they deserve.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "As Moznu points meaningfully at Nosuri's chest,\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "she calmly seizes his finger and twists sharply.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "*KRAK*",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "HRAAAGH!!",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Moznu drops to the ground, clutching the offending\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "finger and writhing in pain.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "D-Did she just--Fingers aren't... supposed to\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "bend that way...",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Heh. Behave, little boy.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Nosuri says that line as though reciting it from\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "a script, then winks awkwardly.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "How was that, Ougi? Did I act with all the style\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "and strength of a good woman?",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Truly most impressive, dearest sister. Your\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "feminine charms dazzle, as ever.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Wh--?",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "A slender man appears next to me.",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "How was he hiding in plain sight? I didn't notice\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "him at all.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "That's right. With this, I'm one step closer to\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "being the very model of a good woman!",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "Gh... guh... g-gah... What'd you do that for!?",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "He looks like he's in serious pain, thrashing\\n",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "about as he howls at Nosuri.",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "How positively boorish. A good MAN simply\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "laughs and shrugs off a woman's jests.",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "How'm I supposed to shrug this off!? This shit\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "HURTS!",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "Oh, dear. This is exactly why you'll never\\n",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "aspire to be a good man, Moznu.",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "There was once a foreign owlo who was thought to\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "be such a man, you know.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "No matter how his jealous wife hit him or stabbed\\n",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "him with her chopsticks, he grinned and bore it.",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "To weather such treatment with a smile and\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "acceptance--such is the duty of a good man!",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "...I'm finding a couple of things wrong with her\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "logic, here...",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "You, on the other hand, are a boor and a pig.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "H-How dare--!?",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "The man grimaces, but just as he moves toward\\n",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "Nosuri menacingly, he freezes in place.",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "Why, my good man. Whatever is the matter? Can't\\n",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "you move?",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "U-Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "The man called Ougi--at my side just a moment ago--\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "reappears behind Moznu, holding a thin blade to\\n",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "his neck.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "What's with this guy? I didn't even see him move...",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "H-Hey now, I'm just joking, yeah? All in g-good\\n",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "fun. Take it easy.",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "It's all right, Ougi. Forgiving a man for his\\n",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "rudeness is what a good woman does, after all.",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "If you insist, dearest sister, then I defer to\\n",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "your judgement.",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "And just like that, Ougi slips his blade back\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "into his sleeve and walks away as if nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "happened at all.",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Ghh... Guh. Geh heh. Heh! Whatever. I never\\n",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "liked huge tits anyway!",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Spitting a weak parting shot over his shoulder\\n",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "like a sore loser, Moznu turns and runs...",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "They're gonna shrivel up and droop when you're an\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "old hag, y'know!",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "--and gives a final insult as he disappears into\\n",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "the thicket.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "Is something the matter, sister?",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "Ah?",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "...It's nothing. Carry on.",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "Ougi waves to the remaining men at her command,\\n",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "who gather around the caravan's unmanned wagons...",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "Anything loaded with cargo--even that strange,\\n",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "covered one--is hauled off in short order.",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "Please forgive the inconvenience. We'll be taking\\n",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "this. Farewell!",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "Do take care on the road, friends. Until we meet\\n",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "again.",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "With bizarrely polite farewells, both of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "disappear with the last of the bandits into the\\n",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "woods.",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "...Good grief. Well, at least we survived...",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "I mean. We're tied up deep in the mountains, sure,\\n",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "but we survived. Now how are we supposed to break\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "out of this!?",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "*Wriggle, wriggle--*",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "No sooner than the thought crosses my mind,\\n",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "I notice Kuon, wiggling her body oddly behind me.",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "There.",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "*Flumph*...",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "The ropes tightly wrapped around her suddenly\\n",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "fall to the ground.",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "A rope escape, huh? You're gonna have to teach me\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "that if this turns into a regular thing.",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "Mm, there's a little trick to it, that's all. You\\n",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "just dislocate your fingers.",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "I'm, uh, reasonably sure that's a pretty big leap\\n",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "from a \"little trick.\"",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "Sure it is. Just hold still and let me untie you.",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "Kuon makes her way down the line, starting with\\n",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "me, then untying everyone in quick succession.",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "A-Ah, thank you...",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Hey, missy. Do mine, too, won't you?",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "Oh? I don't think I need to untie yours.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "What're you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "You're a pretty good actor, Ukon, but enough of\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "the charade. I could tell something was off.",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "You weren't being cautious at all, what with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "suspicious woman approaching us unsolicited.",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "Hm.",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "It's not like you at all. A mercenary captain,\\n",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "letting his guard down? I hardly think so.",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "You're overestimating me, I think, missy.",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "And the way you took her story at face value was\\n",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "unlike you, too. You would've asked for details.",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "Moreover, after they surrounded us, only Rulutieh\\n",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "and Maroro were upset. Everyone else stayed calm.",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "With all of that in mind, that was a strange\\n",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "encounter we just had, wouldn't you agree?",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "...So that's why Kuon was so unflappable. She\\n",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "noticed something was up.",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "Had it been one or two \"off\" notes I might have\\n",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "let it slide, but the whole thing feels too\\n",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "suspicious.",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "Cripes. All right, already. I give. You've got\\n",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "some scary deductive abilities, y'know that?",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "You'll explain, won't you? ",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "Ukon smiles wryly, then stands without issue.",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "The ropes supposedly \"tying him up\" flutter\\n",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "uselessly to the ground at his feet.",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "Wh-What bewitcheth yon ropes!?",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "Ah, but first--How'd it go, you two?",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "Mysterious duo right",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "Mysterious duo left",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "The twins nod, both silently pointing off in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "same direction.",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "Hm? When did they--",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "All right, then. Looks like everything's ready.",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "I guess I should make the big reveal, then...",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "Ukon scratches the back of his head, turning back\\n",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "toward us.",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "Well, first. Remember how I said no bandit would\\n",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "dare attack us? I, uh, might've lied a little bit.",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Hey!",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "See, this area's been plagued by more and more\\n",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "bandits and highway robberies like this recently.",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "Even way out here in Kujyuri, efforts to bring 'em\\n",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "in haven't exactly gone well.",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "Seems the bandits in question have been moving\\n",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "their stronghold regularly, throwing off the hunt.",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "And all the while, they've been raiding and\\n",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "robbing, scaling up, recruiting new members...",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "They can't just be left to their own devices, at\\n",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "this point. We were asked to take care of 'em.",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "Ukon looks over to Rulutieh apologetically.",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "E-Eh?",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "Sorry for putting you through this mess, princess.\\n",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "We thought it'd be better if you didn't know.",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "I-I see... So... that's why...",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "M-Master Ukon! Prithee, speak truth! I knew naught\\n",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "of these plans.",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "Yyyeah, about that. Maroro, you're not exactly the\\n",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "best actor in the world. Had to minimize risks.",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "I... see...",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "C'mon, man, it's not like I made the decision\\n",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "myself. It was a group thing, we a--men? Men,\\n",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "look at me!",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "Well, Maroro's kinda... Yeah. I guess I can see\\n",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "that. But hey, doesn't that mean this was a tr--",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "Urgh--",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "Wow, kid. Rude. But yes, this was a purposeful\\n",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "trap. Faster to track 'em to their base this way.",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "Hold on, hold on. I get that, but what would you\\n",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "have done if they'd actually ATTACKED us?",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "Thankfully nothing happened, but for a second\\n",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "there, things were about to get pretty ugly.",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "The way that Moznu guy was leering at those two...",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Rulutieh must've been scared out of her mind, with\\n",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "her face buried in Cocopo's fluff like that.",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "Hm? Ah, yeah. About that.",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "So that's what was going on...",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "As Ukon tries to talk around her, Kuon cuts to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "heart of things.",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "Either there's a traitor in their ranks, or one of\\n",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "ours infiltrated them. Am I right?",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "No wonder things seemed suspicious.",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "That's about the shape of it. We'll be joining up\\n",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "with a company waiting nearby, then attacking\\n",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "their base.",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "I know you've got more questions, and you deserve\\n",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "answers, but save 'em. Every minute counts, now.",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "Oh, no you don't. How can you suggest that so\\n",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "calmly?",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "Escorting cargo I signed on for, but launching\\n",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "surprise attacks on bandit fortresses? C'mon,\\n",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "give me a break.",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "Yeah, I know. I'm not planning on bringing you\\n",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "along for this. Relax.",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "Saying that, Ukon smiles.",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "Instead... I hate to ask this of you, but I need\\n",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "a tiny favor.",
+   "pt": ""
+  }
+ ]
+}

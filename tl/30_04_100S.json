@@ -1,0 +1,3570 @@
+{
+ "file": "30_04_100S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Woohoo!",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Atuy immediately divebombs the plush couch,\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "sinking into the cushions.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Ahh. It's such a relief to be back here.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "I'll go brew some tea.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Oh, Rulie! Could you bring back something to eat\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "while you're at it?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Of course. I'll fix up something we can all\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "share together...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Hee. That's my Rulie.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Phew. Finally, we can take a breather...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "This place never changes. It's nice to be back\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "here again.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Kuon smiles as Atuy switches into full\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Lounge Mode.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "How can you relax? We can't waste any time...!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "We can spend at least a little while like this,\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "I think.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Yeah, she's right.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Thanks to Atuy's enthusiasm, the heavy, somber\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "air is starting to dissipate somewhat...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Before anyone can speak, tiny footfalls thunder\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "down the hall outside, and the door crashes\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "open.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Welcome back, Dad!",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Hey, Shinonon. Were you a good girl while I was\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "gone?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "'Course I was good! I'm ALWAYS good.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Shinonon, you mustn't run like that!\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "You'll trip and hurt yourself.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Oh, hey. We just got back. Thanks for looking\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "after Shinonon while I was gone.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "The woman who'd brought Shinonon smiles\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "bashfully at being thanked.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Welcome back. Truly, it was no trouble--\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "she's a very well-behaved child.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "She even helped out with chores around the inn.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Yep! I helped.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "That's my Shinonon. You're gonna be quite a\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "woman when you grow up, kid.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "'Course I am.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Jachdwalt runs his fingers through Shinonon's\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "hair fondly, ruffling it.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Welcome back, boss.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Thanks for holding down the fort while we were\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "gone. You didn't get lonely without us, right?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "No, I didn't! I wasn't lonely at all.\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Not even a little bit.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "I... guess I'll leave it at that.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Here, I got you something--a little souvenir.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "I hand Shinonon a doll--something I found in\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Tuskur, a mononofu with posable limbs and\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "joints.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "I'd never seen anything quite like it in Yamato,\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "so I was sure it would make a good present for\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "her.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "O-Oh, that...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Wow, this guy's so cool!",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Awright, buddy, your name's gonna be Goodbadguy.\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Nice to meet you, Goodbadguy!",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Why the hell...?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "And this is from me.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Kuon produces a pristine seashell, glittering\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "in all colors of the rainbow.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Whoooaa! It's so pretty!",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "I found it on the beach over there.\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "I thought you might like it.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "What do you think?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "I really like it!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Dad, look how cool this is! It's all sparkly!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Glad you're happy with it, kid.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "...And I've procured a book for you. It's not\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "a challenging read, but someone could read it\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "to you.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Ooh! Will you read it to me later, little lady?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "You're... not gonna read it?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "...I suppose I will, if you like.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Dad, she said she's gonna read it!\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Little lady's gonna read to me!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Good for you, kid.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "...Uh?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Um... Uh.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Whatcha bring back for me, Kiwru?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Um!? Well, I--",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Did you... Did you forget?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "H-Hahaha... Sorry.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "You're so hopeless, Kiwru...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "This is why no one has anything good to say\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "about you, y'know.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Kiwru slumps to the ground and groans, burying\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "his face in his arms.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Man, I'm exhausted from all that traveling.\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "I wanna take a good, long rest.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "I'm afraid that's a luxury we don't have.\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "The Hakurokaku may not remain a safe haven\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "for very long.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "So, Haku? What's our plan from here?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Everyone focuses their gaze on me.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Our plan from here, huh...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Regardless of what we do, we still don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "have a lot of crucial information.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "My brother, the princess, Oshtor, Honoka...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "There's just too many unknown factors at play,\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "We need to gather as much information as we can.\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "And in order to do that...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Nosuri, I'm going to need you to infiltrate\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "the... No, no, that's too dangerous. Too much\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "security.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "I apologize for the interruption, but a guest\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "is asking after you. Shall I show them in?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Eh?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Are they after us already?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Oh, dear. Have they figured out where we are? ",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "How big a group is it? And what do they look\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "like?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Ah, merely the one woman, it would seem.\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "She appears to be alone.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "I... She would appear to be a noble lady of\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "some sort.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "A lady of the court, alone...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Why would...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "So it's not someone trying to hunt us down\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "after all?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Please forgive the intrusion. I am gravely sorry\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "to disturb you at this hour.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I... I am here on behalf of my mistress, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Lady Honoka, who bade me relay a message.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "A message from Honoka?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "At that, the entire room goes stiff.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "I have been acting as interim caretaker of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "princess under Lady Honoka's orders.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "I know you must harbor your suspicions, but the\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "accusations against milady are false.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Someone seeks to besmirch her good name.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "By now I'm sure you've heard that after the\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Mikado's death, someone tried to assassinate\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "the princess.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Yeah, we've heard the rumors. Is there any\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "truth to them?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Her Highness drank tea tainted with poison,\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "and... a-and collapsed.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "And what's her current condition?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Mercifully, Her Highness survived the ordeal,\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "but... she's yet to regain any kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "consciousness.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Miss Anju...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Truth be told, this is...\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "This is all my fault.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "I-I was... I was the one who served Her Highness\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "the poisoned tea.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "I was told to take a cup of tea to the princess,\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "nothing more.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "I did as instructed, of course, but th-then the\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "princess collapsed, and the palace plunged into\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "chaos.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "I... I let fear rule me, and fled without\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "thinking.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Lady Honoka hid me, thankfully, but...",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "She explained she is suspected of assassinating\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "the Mikado, and remains in hiding, herself.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "She told me I'd been made a pawn of some\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "conspiracy in the court. She said she was...\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "sorry.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Who was the one who told you to take the tea\\n",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "to the princess?",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "L-Lord... Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "That... That's a lie. My brother would never\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "do such a thing.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "It was you...!",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "YOU'RE the one plotting against him!",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Nekone, stop!",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Just as Nekone tries to fling herself at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "woman, I manage to grab hold of her.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Unhand me! It's her! She's the one responsible!",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "...I do not deny what you say.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "The person who told me to take the tea to Her\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Highness... At the time, I was certain it was\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Lord Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "But... Now that I dwell upon it, it's as though\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "the memory is shrouded in thick fog.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "I feel as though I was put in some manner of\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "trance, and merely THOUGHT it was Lord Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Now, I think... I think I was made to believe\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "an illusion. To presume this phantom was\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Oshtor himself.",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Were I to reveal this truth, I feel it would\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "prove his innocence, but Lady Honoka has\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "forbidden it.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "She believes it is past the time for that.\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "The true culprit would kill me to ensure my\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "silence.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Instead, she sends me to beg your aid, Lord\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Haku--and asks that I relay a message to you.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "A message?",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Her Highness is yet in danger.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "In her weakened state, there are those in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "court who will use her as a tool for their own\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "ends.",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Please... Rescue the princess.\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "That is the message milady sends.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Wh--Hold on a second, here.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Save the princess? I'm starting to get a better\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "idea of the whole picture, here, but that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "crazy.",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Where exactly is Honoka right now?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "I know not exactly where. I... I simply arrived\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "there before I was aware of my surroundings.",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "The same is true of the journey to this inn.\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "I was in one place, then in the next moment,\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "I was here.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "The usual, huh...",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Guess I'll just consult the experts, then.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "You two know anything about where she might be?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Unknown.",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "...Our connection with Mother has been severed.\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Either it has become blocked somehow, or she...",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "...Right.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Looks like we can't contact Honoka, then.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "I turn back to the woman and ask another\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "question.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Do you know where Oshtor is?",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "I apologize, but... someone of my station would\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "not be given that information.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "From the rumors I've heard... I imagine Lord\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Vurai is holding him in the underground prison.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "He's likely interrogating milord for information\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "as to Lady Honoka's whereabouts.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Vurai... one of those Eight Pillar Generals.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Dear brother...",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Well, far from good news, that.",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "Ougi whispers beside me, keeping his words out\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "of the others' earshot.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Vurai is known to be a violent man with a short\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "temper, and I've heard similar of his\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "retainers.",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "If such men are leading the interrogation, I\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "cannot speak to how long Lord Oshtor will\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "last...",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Vurai the Vanguard, huh.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "...I'll go.",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Nosuri?",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "I've been gathering intelligence on the security\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "of the palace in case of something like this.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "If my information is correct, an infiltration\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "is... possible. I'll rescue the princess.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "I can't allow that.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "You're not going.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "Kuon, have you no compassion? Aren't you\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "worried for Her Highness!?",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "Of course I'm worried, but I'm not about to let\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "a friend recklessly rush to her death.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "I am not being reckless. I'll rescue Her Highness\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "without fail, then--",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "How can you say that with such confidence?\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "You don't even believe you'll succeed, do you?",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "Nngh...",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "It sounded like you were seriously prepared to\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "throw your life away.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Some things simply must be done, even if it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "in vain. That is what it means to be a good\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "woman!",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "And sometimes you have to tell someone not to\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "be stupid. That's what it means to be a good\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "friend.",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "...Give it to me straight, Ougi. Freakish luck\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "aside, do we stand any chance of actually\\n",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "pulling this off?",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "It would not be easy. Sneaking in is one thing--\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "finding the princess and exfiltrating safely is\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "quite another.",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "Ougi!",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "We don't know where she is. I have some\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "inklings, but searching them WHILE avoiding\\n",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "security? Daunting.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Furthermore, there will be pursuit. If we are\\n",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "to steal a princess, you realize, there will be\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "a search.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "No stone would be left unturned, including this\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "inn. We would have no safe haven whatsoever.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Not to mention the barrier around the palace.",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "It's not just a ward for spells. It has features\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "that protect the grounds from intruders, as well.",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "If we try to penetrate it without some kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "countermeasure, we're likely to walk right into\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "a trap.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "The moment we realize something's wrong, it'd\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "already be too late--like struggling in a\\n",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "spider's web.",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "I--I've never heard of anything like that\\n",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "before.",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "I have it from a reliable source. If it weren't\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "the case, I wouldn't be so adamant about\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "stopping you.",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Well, someone seems to be quite informed on\\n",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Yamato's state secrets, doesn't she?",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "Ah, I just... I heard a rumor about it in\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "passing, that's all.",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "A rumor from your \"reliable source,\" I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "certain. I suppose we'll leave it at that.",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "I appreciate it.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "...Guess that's how things'll shake out.\\n",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "Sorry, Nosuri, but that plan isn't going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "work.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "But--",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "Easy, easy. I'm not saying we're just going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "abandon them both.",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "You... aren't?",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "Whatever our next move is, we only get one shot\\n",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "at it. If we screw it up, it's all over.",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "We can't go all-in on one risky plan. To stretch\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "a metaphor, we can't gamble with their lives.",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "Just hold on and let's formulate a proper plan.\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "Everyone's racking their brains.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "Is that so? You should have said as much sooner,\\n",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "then.",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "You're the one chomping at the bit to rush off\\n",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "before anyone can explain...",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "If that's the case--",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "I know, I know. Just... sit tight until we have\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "a plan. A little patience is all I'm asking.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "That's all I needed to hear.\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "You're as reliable as ever, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "We still need to discern the princess's location\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "and plot an escape route.",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "The person who would know where the princess\\n",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "is...",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "Oh! Hey, it's you! How've you been?",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "I've been well, but we need to stay quiet\\n",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "right now.",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "OK, got it!",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "Shinonon seems to have taken a liking to\\n",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "whoever this courtly lady is.",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "Uruuru, Saraana. Do you think you can use your\\n",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "powers to reach Oshtor's prison undetected?",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "Within parameters.",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "It is possible, if only from within the palace\\n",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "grounds.",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "From within?",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "Our connection with Mother is severed. The\\n",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "barrier bars us from creating a new path into\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "the keep.",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "Within the barrier, however, we would be free\\n",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "to shift between planes and shape our pathways.",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "Simply place us beyond the barrier itself,\\n",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "and we shall move unseen.",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "A \"path,\" huh. Must be that thing they always\\n",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "do.",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "Hey, what does she mean by paths?",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "Not a clue, I'm afraid. Code for something else,\\n",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "maybe?",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "Quiet down.",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Oh, dear...",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "Ngh. My apologies.",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "They can move about within...",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "In other words, as long as we can get the twins\\n",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "to the palace, we'll be able to rescue Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "And then with Oshtor's help, we can pinpoint the\\n",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "princess' exact location and rescue her.",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "...But then we're still hung up on how to\\n",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "infiltrate the palace, so it's the same plan\\n",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "anyway.",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "*FWUMP*",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "Youch!",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "Nekone silently kicks me across the shins.",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "Look, I want to save them. You KNOW I do.\\n",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "It's just impossible with the information\\n",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "we have now.",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "Unless you have any bright ideas?",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "*FWUMP, {W20}FWUMP, {W20}FWUMP*",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "See, you don't know eith--Ow! Ow,\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "OK, stop kicking me!",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "Beside me, Kuon looks at the floor with a somber\\n",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "expression. She's out of ideas, too.",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "If I even mention giving up, she's probably\\n",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "going to start biting me next.",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "...So, correct me if I'm wrong, dears. You can\\n",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "pull this off so long as you reach the palace?",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Suddenly, a voice from behind me cuts through\\n",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "the silence.",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "I turn to find Karulau, smiling confidently,\\n",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "with Touka standing silently beside her.",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "If that's the case, perhaps I can simply arrange\\n",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "to take you there.",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "Mother--",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "...Moth what?",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "I-I, ah... Madame, you shouldn't eavesdrop.",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "Oh? I don't believe I made any effort to hide\\n",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "my presence.",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "Or is it possible you simply didn't notice me?",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "You're very free with your words, you know.\\n",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "It'd spell your end if I tell the authorities\\n",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "what I heard.",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "Oh? Are you going to report us, then?",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "Oh, relax, child. I hardly make a habit of\\n",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "tattling on little girls who play at rescuer.",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "Or have I misread the situation?",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "Hey, why's it so cold in here all of a sudden?\\n",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Is anyone else cold?",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "By taking us to the palace, you mean--",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "Just as it sounds. You seek a way in, don't you?",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "I... don't think she's joking around.",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "But how is she--? No, what's more important is...",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "Why are you helping us?",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "Isn't it the lot of siblings to assist each\\n",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "other in a bind? Dear little Kuon seems to need\\n",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "my help.",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "Everyone immediately turns toward Kuon,\\n",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "who reddens abruptly.",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Help just because of that? Sounds like a load\\n",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "of bull, if you ask me.",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "Karulau's more the type to throw Kuon off a cliff\\n",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "and lecture about how climbing will make her\\n",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "strong.",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "...I doubt we're going to get an explanation.",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "What do you want in return, then?\\n",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "What's your angle?",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "Do I need to repeat myself? I'm lending my sweet\\n",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "little sister a hand. I require no compensation.",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "That's so transparent it hurts. She's doing this\\n",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "on purpose, isn't she?",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "I'm starting to get a pretty good idea of just\\n",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "who she is.",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "We've been on pretty friendly terms, but even\\n",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "considering that, I'm not sure I should accept...",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "Are you... very sure about this?\\n",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "That--",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "It's quite all right. We wouldn't have ever\\n",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "used it except for a situation precisely like\\n",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "this one.",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "I... I guess we don't really have a choice.",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "I peer over Karulau's shoulder at Touka, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "our eyes meet.",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "Touka smiles back awkwardly.",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "...I guess I'll have to trust her as Kuon's\\n",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "sister.",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "All right, everyone. Listen up.",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "What we're about to do is more dangerous than\\n",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "anything else we've been through in the past.",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "I don't have the full picture, and I don't know\\n",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "what the right thing to do is. But I'm doing it\\n",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "anyway.",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "We have to save Oshtor and Anju with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "information we have, because we're not getting\\n",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "any more.",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "We're just going to be winging it. This is\\n",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "insane. We don't even have a plan beyond\\n",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "\"grab them and run.\"",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "And we don't have any time to get more\\n",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "complicated than that, or else we'll be too\\n",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "late.",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "For all the world, we're storming the palace\\n",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "and taking the princess. They'll have a price\\n",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "on our heads before the day's out.",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "A small silence passes. Kuon opens her mouth to\\n",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "speak.",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "What are you trying to say?",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "If anyone wants out, now is your chance.\\n",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "Nobody is going to look down on you or think\\n",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "less of you.",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "In fact, I'd prefer if you all said you're out.\\n",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "The fewer people endangered by this, the better.",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "This is their last chance to throw in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "towel...",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "...But of course, nobody speaks.\\n",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "Everyone's mind is made up.",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "*Sigh*... Yeah, I should have figured.\\n",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "You guys are all insane, y'know that?",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "Just about, I think. That includes you, by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "way.",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "We are yours.",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "At your side, Master, is our true place in this\\n",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "world.",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "Never a dull moment when I'm with you, love.\\n",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "See, Kurarin's all pumped up, too!",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "*Jiggle, jiggle*",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "This is my duty as a noble of Yamato.\\n",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "I'll see my sworn brother safe from harm.",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "I-I'll accompany you, of course, Sir Haku...",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "Save the imperial house from ruin--\\n",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "Did you even need to ask? Ougi, are preparations\\n",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "complete?",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "We're ready any time you like.",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "You saved my life, boss. Even into the depths of\\n",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "Denebokshiri, I'll be right behind you, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "We'll follow you all the way, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "Everyone... Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "So, what will it be?",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "If you'd be so kind.",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "Hm hm hm. As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "Karulau leads us down the stairs to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "Hakurokaku Inn's bottom-most floor...",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "Ultimately, we arrive in a completely barren\\n",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "room, devoid of furniture.",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "A dead end...? Oh, but that pattern--",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "en": "Karulau sets a hand to the wall, manipulating\\n",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "en": "another of those odd, puzzle-like mechanisms.",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "en": "*Whistle*",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "en": "A hidden door... I had no idea the inn held\\n",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "en": "such secrets...!",
+   "pt": ""
+  },
+  {
+   "id": 559,
+   "en": "I hear flowing water in there.",
+   "pt": ""
+  },
+  {
+   "id": 560,
+   "en": "This leads into the city's underground\\n",
+   "pt": ""
+  },
+  {
+   "id": 561,
+   "en": "aqueducts.",
+   "pt": ""
+  },
+  {
+   "id": 562,
+   "en": "Karulau passes me a folded sheet of paper.",
+   "pt": ""
+  },
+  {
+   "id": 563,
+   "en": "When all's said and done, you are to tear this\\n",
+   "pt": ""
+  },
+  {
+   "id": 564,
+   "en": "up and throw it away. Am I understood?",
+   "pt": ""
+  },
+  {
+   "id": 565,
+   "en": "\"This\" being...?",
+   "pt": ""
+  },
+  {
+   "id": 566,
+   "en": "A map of the waterways. Follow the path marked\\n",
+   "pt": ""
+  },
+  {
+   "id": 567,
+   "en": "in red, and you will arrive beneath the palace\\n",
+   "pt": ""
+  },
+  {
+   "id": 568,
+   "en": "grounds.",
+   "pt": ""
+  },
+  {
+   "id": 569,
+   "en": "What!? Are you telling me--",
+   "pt": ""
+  },
+  {
+   "id": 570,
+   "en": "Mm. Impressive.",
+   "pt": ""
+  },
+  {
+   "id": 571,
+   "en": "Wait, what? She already had plans for\\n",
+   "pt": ""
+  },
+  {
+   "id": 572,
+   "en": "infiltrating the palace? That...\\n",
+   "pt": ""
+  },
+  {
+   "id": 573,
+   "en": "That's risky as hell.",
+   "pt": ""
+  },
+  {
+   "id": 574,
+   "en": "What exactly has our landlady been up to...?",
+   "pt": ""
+  },
+  {
+   "id": 575,
+   "en": "Now, hold! I've never heard a WHISPER of a route\\n",
+   "pt": ""
+  },
+  {
+   "id": 576,
+   "en": "into the palace like this--explain yourself!",
+   "pt": ""
+  },
+  {
+   "id": 577,
+   "en": "Tempting, but I believe you're short on time,\\n",
+   "pt": ""
+  },
+  {
+   "id": 578,
+   "en": "are you not? You'd best hurry along, now.",
+   "pt": ""
+  },
+  {
+   "id": 579,
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 580,
+   "en": "Hm hm.",
+   "pt": ""
+  },
+  {
+   "id": 581,
+   "en": "Nekone's shoulders slump, and the mistress of\\n",
+   "pt": ""
+  },
+  {
+   "id": 582,
+   "en": "the inn smiles kindly at her.",
+   "pt": ""
+  },
+  {
+   "id": 583,
+   "en": "She's right, though. We don't have time to\\n",
+   "pt": ""
+  },
+  {
+   "id": 584,
+   "en": "waste.",
+   "pt": ""
+  },
+  {
+   "id": 585,
+   "en": "Hey, uh. You can probably leave this to us.\\n",
+   "pt": ""
+  },
+  {
+   "id": 586,
+   "en": "You might want to lay low here until this is\\n",
+   "pt": ""
+  },
+  {
+   "id": 587,
+   "en": "all over.",
+   "pt": ""
+  },
+  {
+   "id": 588,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 589,
+   "en": "I refuse. Please, allow me to accompany you.",
+   "pt": ""
+  },
+  {
+   "id": 590,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 591,
+   "en": "It is my responsibility to look after Her\\n",
+   "pt": ""
+  },
+  {
+   "id": 592,
+   "en": "Highness. So, please--",
+   "pt": ""
+  },
+  {
+   "id": 593,
+   "en": "All right, all right. You can come.",
+   "pt": ""
+  },
+  {
+   "id": 594,
+   "en": "Please stay safe, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 595,
+   "en": "Th-Thank you for all you've done for us.\\n",
+   "pt": ""
+  },
+  {
+   "id": 596,
+   "en": "I wish you both the best...",
+   "pt": ""
+  },
+  {
+   "id": 597,
+   "en": "♪...",
+   "pt": ""
+  },
+  {
+   "id": 598,
+   "en": "C-Cocopo? I thought I told you to wait outside...\\n",
+   "pt": ""
+  },
+  {
+   "id": 599,
+   "en": "Y-You can't just barge in like this...",
+   "pt": ""
+  },
+  {
+   "id": 600,
+   "en": "♪~!",
+   "pt": ""
+  },
+  {
+   "id": 601,
+   "en": "Oh, dear. He seems to have already made quite\\n",
+   "pt": ""
+  },
+  {
+   "id": 602,
+   "en": "the mess of the interior.",
+   "pt": ""
+  },
+  {
+   "id": 603,
+   "en": "I'm so sorry... I-I'll be sure to scold him for\\n",
+   "pt": ""
+  },
+  {
+   "id": 604,
+   "en": "misbehaving.",
+   "pt": ""
+  },
+  {
+   "id": 605,
+   "en": "You needn't worry. I... I believe I'm beginning\\n",
+   "pt": ""
+  },
+  {
+   "id": 606,
+   "en": "to get used to working here. I will see to it.",
+   "pt": ""
+  },
+  {
+   "id": 607,
+   "en": "Th-Thank you... Cocopo, can you fit...?",
+   "pt": ""
+  },
+  {
+   "id": 608,
+   "en": "♪~?",
+   "pt": ""
+  },
+  {
+   "id": 609,
+   "en": "Don't worry about it, princess. You go on ahead,\\n",
+   "pt": ""
+  },
+  {
+   "id": 610,
+   "en": "and I'll give the big fella a good shove from\\n",
+   "pt": ""
+  },
+  {
+   "id": 611,
+   "en": "behind.",
+   "pt": ""
+  },
+  {
+   "id": 612,
+   "en": "Go on ahead!",
+   "pt": ""
+  },
+  {
+   "id": 613,
+   "en": "S-Sorry to cause so much trouble...\\n",
+   "pt": ""
+  },
+  {
+   "id": 614,
+   "en": "Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 615,
+   "en": "N-Nekone! It's dark inside.\\n",
+   "pt": ""
+  },
+  {
+   "id": 616,
+   "en": "Please, take my han--",
+   "pt": ""
+  },
+  {
+   "id": 617,
+   "en": "That will not be necessary.",
+   "pt": ""
+  },
+  {
+   "id": 618,
+   "en": "Master, your hand...",
+   "pt": ""
+  },
+  {
+   "id": 619,
+   "en": "Touch your skin to ours.",
+   "pt": ""
+  },
+  {
+   "id": 620,
+   "en": "Our bodies shall embrace yours wholly.",
+   "pt": ""
+  },
+  {
+   "id": 621,
+   "en": "I, uh. I'll decline, thank you.\\n",
+   "pt": ""
+  },
+  {
+   "id": 622,
+   "en": "I'd like to keep using both my hands.",
+   "pt": ""
+  },
+  {
+   "id": 623,
+   "en": "I had so much fun here. I'm gonna treasure all\\n",
+   "pt": ""
+  },
+  {
+   "id": 624,
+   "en": "the memories I made here forever. Right,\\n",
+   "pt": ""
+  },
+  {
+   "id": 625,
+   "en": "Kurarin?",
+   "pt": ""
+  },
+  {
+   "id": 626,
+   "en": "*Jiggle, jiggle*...",
+   "pt": ""
+  },
+  {
+   "id": 627,
+   "en": "Shall we get going?",
+   "pt": ""
+  },
+  {
+   "id": 628,
+   "en": "I'll never forget the kindness you have shown\\n",
+   "pt": ""
+  },
+  {
+   "id": 629,
+   "en": "me. May we meet again some day...",
+   "pt": ""
+  },
+  {
+   "id": 630,
+   "en": "Thanks for taking care of Shinonon.",
+   "pt": ""
+  },
+  {
+   "id": 631,
+   "en": "It was no trouble, but... are you sure you wish\\n",
+   "pt": ""
+  },
+  {
+   "id": 632,
+   "en": "not to leave her here, considering th--?",
+   "pt": ""
+  },
+  {
+   "id": 633,
+   "en": "Nah. I might not be back here for a long time.\\n",
+   "pt": ""
+  },
+  {
+   "id": 634,
+   "en": "She sticks with me this time around.",
+   "pt": ""
+  },
+  {
+   "id": 635,
+   "en": "I see. Shinonon, dear, you can come back any\\n",
+   "pt": ""
+  },
+  {
+   "id": 636,
+   "en": "time you'd like to play, all right?",
+   "pt": ""
+  },
+  {
+   "id": 637,
+   "en": "I look forward to seeing you again, Shinonon.\\n",
+   "pt": ""
+  },
+  {
+   "id": 638,
+   "en": "Please, ah, be sure to cover up for bed.\\n",
+   "pt": ""
+  },
+  {
+   "id": 639,
+   "en": "Walk, don't run!",
+   "pt": ""
+  },
+  {
+   "id": 640,
+   "en": "Gotcha. See ya later, Touka.",
+   "pt": ""
+  },
+  {
+   "id": 641,
+   "en": "Yes, I will see you later.",
+   "pt": ""
+  },
+  {
+   "id": 642,
+   "en": "Thank you for taking care of my dear sister.\\n",
+   "pt": ""
+  },
+  {
+   "id": 643,
+   "en": "Someday, I shall repay the debt.",
+   "pt": ""
+  },
+  {
+   "id": 644,
+   "en": "Lady Touka, I'm sorry I can't do anything to\\n",
+   "pt": ""
+  },
+  {
+   "id": 645,
+   "en": "thank you for all you've done for us.",
+   "pt": ""
+  },
+  {
+   "id": 646,
+   "en": "Oh, no need to tr--I mean, ah...\\n",
+   "pt": ""
+  },
+  {
+   "id": 647,
+   "en": "Truly, it's no trouble.",
+   "pt": ""
+  },
+  {
+   "id": 648,
+   "en": "Never did I expect to meet kinfolk abroad like\\n",
+   "pt": ""
+  },
+  {
+   "id": 649,
+   "en": "this, much less those who uphold the honor we\\n",
+   "pt": ""
+  },
+  {
+   "id": 650,
+   "en": "so cherish.",
+   "pt": ""
+  },
+  {
+   "id": 651,
+   "en": "I won't forget the kindness you've shown me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 652,
+   "en": "Until we meet again...",
+   "pt": ""
+  },
+  {
+   "id": 653,
+   "en": "Yes, I look forward to it. Until then,\\n",
+   "pt": ""
+  },
+  {
+   "id": 654,
+   "en": "remember--even when the path seems lost,\\n",
+   "pt": ""
+  },
+  {
+   "id": 655,
+   "en": "justice reveals all.",
+   "pt": ""
+  },
+  {
+   "id": 656,
+   "en": "Yes, ma'am.",
+   "pt": ""
+  },
+  {
+   "id": 657,
+   "en": "Nosuri & Touka",
+   "pt": ""
+  },
+  {
+   "id": 658,
+   "en": "Upon the name of the Evenkuruga.",
+   "pt": ""
+  },
+  {
+   "id": 659,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 660,
+   "en": "What's wrong, Kuon? Aren't you gonna say\\n",
+   "pt": ""
+  },
+  {
+   "id": 661,
+   "en": "goodbye?",
+   "pt": ""
+  },
+  {
+   "id": 662,
+   "en": "You exaggerate, Haku. We'll be right back.\\n",
+   "pt": ""
+  },
+  {
+   "id": 663,
+   "en": "We're just going out for a stroll.",
+   "pt": ""
+  },
+  {
+   "id": 664,
+   "en": "Kuon, what are you--",
+   "pt": ""
+  },
+  {
+   "id": 665,
+   "en": "We're probably never coming back here.\\n",
+   "pt": ""
+  },
+  {
+   "id": 666,
+   "en": "Kuon knows that much.",
+   "pt": ""
+  },
+  {
+   "id": 667,
+   "en": "Let's go, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 668,
+   "en": "Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 669,
+   "en": "Still angry at us for leaving for our travels?\\n",
+   "pt": ""
+  },
+  {
+   "id": 670,
+   "en": "So stubborn. I can only wonder whom you took\\n",
+   "pt": ""
+  },
+  {
+   "id": 671,
+   "en": "after.",
+   "pt": ""
+  },
+  {
+   "id": 672,
+   "en": "I think it's clear enough. I took after you...\\n",
+   "pt": ""
+  },
+  {
+   "id": 673,
+   "en": "Mother.",
+   "pt": ""
+  },
+  {
+   "id": 674,
+   "en": "Lord Haku.",
+   "pt": ""
+  },
+  {
+   "id": 675,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 676,
+   "en": "Please watch over her for me.",
+   "pt": ""
+  },
+  {
+   "id": 677,
+   "en": "...I will.",
+   "pt": ""
+  },
+  {
+   "id": 678,
+   "en": "We'll be back soon, so have a feast prepared,\\n",
+   "pt": ""
+  },
+  {
+   "id": 679,
+   "en": "all right?",
+   "pt": ""
+  },
+  {
+   "id": 680,
+   "en": "Of course. I'll prepare all your favorites, so\\n",
+   "pt": ""
+  },
+  {
+   "id": 681,
+   "en": "come home straight away, young lady. No detours.",
+   "pt": ""
+  },
+  {
+   "id": 682,
+   "en": "...OK.",
+   "pt": ""
+  },
+  {
+   "id": 683,
+   "en": "Whether we succeed or not, it's... likely that\\n",
+   "pt": ""
+  },
+  {
+   "id": 684,
+   "en": "we'll never be able to come back here.",
+   "pt": ""
+  },
+  {
+   "id": 685,
+   "en": "Even so... I might not have lived here long,\\n",
+   "pt": ""
+  },
+  {
+   "id": 686,
+   "en": "but... it feels like home.",
+   "pt": ""
+  },
+  {
+   "id": 687,
+   "en": "So...",
+   "pt": ""
+  },
+  {
+   "id": 688,
+   "en": "We'll be back.",
+   "pt": ""
+  },
+  {
+   "id": 689,
+   "en": "And off they go.",
+   "pt": ""
+  },
+  {
+   "id": 690,
+   "en": "Mm. Things around here will be awfully quiet\\n",
+   "pt": ""
+  },
+  {
+   "id": 691,
+   "en": "without them.",
+   "pt": ""
+  },
+  {
+   "id": 692,
+   "en": "Are you certain you don't wish to go with them?",
+   "pt": ""
+  },
+  {
+   "id": 693,
+   "en": "To be sure, that was my intent in the beginning,\\n",
+   "pt": ""
+  },
+  {
+   "id": 694,
+   "en": "but...",
+   "pt": ""
+  },
+  {
+   "id": 695,
+   "en": "I believe Kuon no longer requires my protection.",
+   "pt": ""
+  },
+  {
+   "id": 696,
+   "en": "True. She's grown up into quite the young lady\\n",
+   "pt": ""
+  },
+  {
+   "id": 697,
+   "en": "without us.",
+   "pt": ""
+  },
+  {
+   "id": 698,
+   "en": "Thanks to Lord Haku and the others, no doubt.",
+   "pt": ""
+  },
+  {
+   "id": 699,
+   "en": "You're likely right.",
+   "pt": ""
+  },
+  {
+   "id": 700,
+   "en": "Such a strange man. He almost reminds me of...",
+   "pt": ""
+  },
+  {
+   "id": 701,
+   "en": "Of what?",
+   "pt": ""
+  },
+  {
+   "id": 702,
+   "en": "Ah, think nothing of it. Merely reminiscing\\n",
+   "pt": ""
+  },
+  {
+   "id": 703,
+   "en": "over a bygone time.",
+   "pt": ""
+  },
+  {
+   "id": 704,
+   "en": "Nostalgic, faraway days...",
+   "pt": ""
+  },
+  {
+   "id": 705,
+   "en": "I see.",
+   "pt": ""
+  },
+  {
+   "id": 706,
+   "en": "Time truly does slip us by.",
+   "pt": ""
+  },
+  {
+   "id": 707,
+   "en": "Yes. Kuon has grown so much...",
+   "pt": ""
+  },
+  {
+   "id": 708,
+   "en": "I suppose this is a feeling all mothers must\\n",
+   "pt": ""
+  },
+  {
+   "id": 709,
+   "en": "experience, watching their children brave the\\n",
+   "pt": ""
+  },
+  {
+   "id": 710,
+   "en": "world.",
+   "pt": ""
+  },
+  {
+   "id": 711,
+   "en": "Yes...\\n",
+   "pt": ""
+  },
+  {
+   "id": 712,
+   "en": "You may be right.",
+   "pt": ""
+  }
+ ]
+}

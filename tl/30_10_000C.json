@@ -1,0 +1,2650 @@
+{
+ "file": "30_10_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "I say?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Lord Dekopompo, look!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Ah, the gates... The gates are opening!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Well, they certainly took their sweet time!\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Bokoinante, Maroro! We march inside! Follow\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "my lead!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "At once, my lord!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Ah, Master Dekopompo, we are yet unawares of\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "what hath transpired. Let our steps remain\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "light, wary--",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "W-Wait! Please! Wait for meeee!!",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "The gates... have been opened?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Raiko's eyes narrow, observing the events\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "unfolding.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Yes, my lord. By the account of the guards\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "at the gate, it was a direct order from\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Lord Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Oh? It would seem that there are others scheming\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "in the shadows, then...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Hmhm. Intriguing. Let us see, then, how far\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "they can get.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Shichirya chuckles wryly, seeing Raiko's face\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "light up like a child with a new toy to play\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "with.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "As usual, your ruthlessness knows no bounds.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "I advise waiting and analyzing the situation\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "further before we act, but... What are your\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "orders?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "With the gates open, we have little choice.\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Follow Dekopompo's soldiers inside once they\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "have advanced.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "As you command.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "I can confirm that the gates have been opened...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "About a thousand footsteps running through the\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "gate and heading to the palace via the main\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "street...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Nosuri grins, lifting her ear from the ground\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "and rising to her feet.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "...Impressive as always. All according to plan.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Guess it's time to make our move, then.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "We slowly push the carriage forward as the\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "guards at the side gate rush over to us.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "You there, with the carriage! Stop right there!",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Where do you intend on going this late at night?\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Don't you know the main gate has been closed\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "off?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "We are here to fulfill the final wish of our\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "liege before his passing! Now, let us through!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "O-Our liege's...?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Let this serve as my proof.\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Behold.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "I take out the small box with the Mikado's\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "crest, and hold it aloft. The guards freeze,\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "eyes wide.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "That is... That is unmistakably our liege's\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "seal...!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "P-Please, forgive our rudeness!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "They immediately kneel down to the ground,\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "bowing their heads.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "The guards behind them also hastily follow\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "suit.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Holy crap, this thing is way too convenient...",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "I wanted to get through without causing a scene,\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "but they'll definitely remember this now...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "C-Captain...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Yes, I know. Messenger of the throne, may I have\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "a word?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Speak.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Regrettably, I must inform you that we must\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "inspect the carriage. My orders compel me, not\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "disrespect.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Hm... That is something I cannot allow. I was\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "specifically ordered not to open the seals\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "upon them.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "I say again: these are the direct orders of our\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "liege. You will let us through.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "We attempt to proceed with our carriage, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "as we move, one of the guards notices Nekone\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "atop it.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "You... seem rather small for a soldier...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Uh... um...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Hmmm...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "I am sorry, but we must check the contents\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "regardless. Such is our duty as guards of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "gate.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Tch, guess I'm out of options...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "...Very well. If you insist so, then I suppose\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "I do not have much of a choice in the matter.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Kuon makes eye contact with everyone, and they\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "all silently move into position.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Very well. Then--",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "However! I will have to report this to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "current guardian of Her Highness, Lord Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "If you are unlucky, you may incur not only\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "the anger of Lord Vurai, but Yamato's heir.\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "You are sure?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Just as you must carry out your duty as guards\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "of the gate, I must uphold my own imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "command.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "A-Ah...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "The gate guard hesitates for a moment, his eyes\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "on me... and he eventually nods, backing down.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "...Understood. Open the gates.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Gate guard",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Y-Yes sir... Open the gates!\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Open the gates!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "As we finally pass through the gate, Atuy pokes\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "her head out from the carriage.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Hee hee, looks like it went off without a\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "hitch.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I suppose we somehow managed it.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "For now, anyway. God, I thought I was going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "have a heart attack.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "I'm sure if Ougi were here, he would've pulled\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "this off a lot smoother...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "So how do the main gates look?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Just as we expected. It looks like total chaos\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "over there.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Judging by how things are going, I doubt anyone\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "would notice us.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Rulie, now's our chance.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Yes. Cocopo?",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "♪♪♪♪♪♪~",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "At Rulutieh's word, the carriage speeds up,\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "trundling across the road into the night.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Phew...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "I rest my back against the edge of the carriage,\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "a huge sigh escaping me.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Yeah, I know.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Still too early to celebrate just yet.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Ngh... Guhhhh...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Why...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Why... do I yet live...?",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Why... did you not end my life when you had\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "the chance...?",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Was it pity...?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Was it mercy...?",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "You would spare my life...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Why...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Why do you mock me so... Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "WRRRRAAAAAAAAGGHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "OSHTOOOOOOOOOORRRRRR!!",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Vurai leaps upward, soaring into the pitch-black\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "sky. His eyes can no longer see anything but\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "WHERE!? WHERE ARE YOU...!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "OSHTOOOOOOOORRRRR!!",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "With his powerful body, he bounds over\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "unbelievable distances, easily leaping over\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "the palace rooftops.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "And finally... he hits the ground with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "terrible impact born of immense speed.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "H-Halt! All of you, halt!",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Wh-What was that noise!?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "It was... something huge!\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "It came from the sky!",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "The soldiers heading toward the palace cannot\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "hide their unease at the sudden descent.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "As the dust begins to clear... they slowly see\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "the outline of Vurai's gargantuan body.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "L-Lord Vurai?",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Th-That form... You mustn't!\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "We are within the palace...",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "STAND ASIDE...",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "With one swing of his arm, the heads of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "surrounding soldiers burst like overripe fruit.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "WHERE ARE YOU...? WHERE ARE YOU, OSHTOR!?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "A little ways off, on a nearby mansion's\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "rooftop...",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Two small figures are looking down upon the\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "chaos surrounding the palace.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "One of the figures chuckles mildly at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "sight.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "That is... General Vurai!?",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "My. I didn't expect that he would still be\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "alive.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Wh-What do we do? The others have barely left\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "the gates...",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Let's see. Perhaps it would be best to have\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "him linger where he is, for a time.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Oh noooo! 'Tis rebellion! General Vurai has\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "turned against the throne!",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "O-Oh. Ah...",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "V-Vurai intends on claiming the throne for\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "himself!",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "That's what I heard too! They say he's keeping\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Her Highness locked up somewhere inside the\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "palace!!",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "I-I say!?",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "WHAT IS GOING ON!?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "A rebellion!? How dare he devise such\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "treachery...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "W-We have not yet ensured the veracity of--",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Still, I would not put it past him to go so far.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Yes, absolutely right. This has to be a\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "rebellion!",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Curse you, Vurai... How dare you commit such\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "savage crime during my absence from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "capital!",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Nyargh!?",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Soldiers",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Arrrrrrrgh!!",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Th-Th-This is...",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "O-O unhappy fortune!",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Master Dekopompo! Please, recall the troops\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "thou sent forward! The danger is far too\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "great!",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Call them back!? What are you talking about,\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "you moron!?",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "If we let this--this TRAITOR off like this,\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "we shame the name of the Eight Pillar Generals!",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Do you hear!? He is a traitor, and no longer\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "one of us! Bokoinante, take the soldiers and\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "find Vurai!",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Yes sir!",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "N-No! Please, desist! Such a course will only\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "bring greater casualties upon us!",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "P-Please, Lord Vurai, you must calm yourself!",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "We are within the palace grounds!\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "You must not do this!",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "YOU STAND IN MY WAY... BEGONE!",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Ahhhh!",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Suddenly, a loud crack of thunder interrupts\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "the roaring flames.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "When the blinding lightning fades, an even\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "blacker darkness and a silence fills the area...\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Then--",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "RRGH!?",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Vurai's glare falls upon a figure holding a\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "giant sword, crackling clouds sparking behind\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "his back.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "I rush back, hearing that Yamato is going\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "through a crisis... and what do I stumble\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "across?",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Oh...! It's Lord Mikazuchi!\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "He has come to save us all!",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Yes... If anyone could stop him, it must be\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Lord Mikazuchi...!",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "What!? Mikazuchi!? Curses... Is he here to steal\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "away my glory once again!?",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Ah. Just in time for the festival, my unworthy\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "brother. Such a swift return from the western\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "front...",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "You have my praise. A pleasant surprise indeed,\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "to see you hurry back into the palm of my hand.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Have you gone mad, Vurai? Pillar General or not,\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "such a crime... demands cold retribution.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "SO YOU TOO WOULD STAND IN MY WAY...\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "MIKAZUCHI.",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "Indeed, for strange rumors have reached my ears.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Vurai... do they speak the truth when they say\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "you have imprisoned Her Highness?",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "WHAT...?",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "I will have your answer.\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Speak with care--",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "For your answer... may force me to shred that\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "fearsome body of yours into ribbons!!",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "THE SUN I HAD LIVED UNDER FOR SO LONG HAS\\n",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "SET...",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "THE SUN THAT BATHED ME IN LIGHT, AND\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "ILLUMINATED MY PATH...",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "THE SUN WE CALLED THE MIKADO...",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "...A SUN MUST SHINE DOWN UPON YAMATO.",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "THE HEAVENS CALL! THEY DESIRE A NEW SUN!",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "The sun may sink, but it will ever rise again.\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "And this new sun will be Her Highness.",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "HA... HAHAHA...",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "SUCH A WEAK CHILD IS TO BECOME MY SUN?",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "ABSURD!!",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "...Hah. If our liege is the radiant sun, Her\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "Highness is the Timanonna, the sun's flower\\n",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "that brings joy to all. ",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "I know her brilliant light will bring peace and\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "prosperity to this land.",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "RRRRGH...",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "And you tell me that you have not come to see\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "this? How blind can your eyes be?",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "And what is more, you dare to tread upon this\\n",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "precious flower...",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "Hmhmhm...",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "...Heh heh heh heh...",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "AHAHAHAHAHAHAHAHAHAHAHAHA!!",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "YOU WILL NEVER,{W90} EVER REPLACE THE MIKADO,{W105}\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "YOU SICK SON OF A BITCH!!",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "Abuh-buh-buh-buh-buh-buh...",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "H-H-H-How hath such dire course befallen us...!?",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "What are you idiots just standing there for!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "We need to get out of here, fast!",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "Aye, master!",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "B-But were you not just saying that you would\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "be the one to capture Vurai, my lord...?",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Now is NOT the time! Hurry up, fool!\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "If those two monsters want to duke it out,\\n",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "I intend to be far away!",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "Y-Yes, a point well made... Of course.",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Nyargh!",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "A-A moment, Master Dekopompo!",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "What!? What are you blathering about now!?",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "W-W-Well... by such testimony overheard, Her\\n",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "Highness may yet be imprison'd in the palace...",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "Nyah!?",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "Now that you mention it, I do recall them\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "saying something of the sort.",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "N-Nyergh...",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "If such oaths be true, then 'tis our duty to\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "fly to her aid at once!",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "D-Don't be an idiot! If we even try to get\\n",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "close to the palace now, we'll be caught in\\n",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "their battle!",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Please wait a moment, Lord Dekopompo.\\n",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "I believe that Maroro has the right of things!",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "Y-Yea?",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "Nyuh?",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "Think of it this way. This is a golden\\n",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "opportunity!",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "While everyone scrambles in this chaos, you can\\n",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "be the one to rescue Her Highness with your own\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "hands!",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "M-Me, rescue Her Highness!?",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "Indeed! Her Highness will swoon at your bravery!\\n",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "You shall be as a charming prince, riding to her\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "aid!",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "N-Nyeh heh!",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "And having won the Princess's heart, it is only\\n",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "a matter of time until you become the next\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "Mikado!",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "M-Mikado...? Me, the... Mikado...",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "And being his right hand man... Oho!\\n",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "What a promotion for me!",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "Nyeh... Nyeh heh hyeh heh heh...",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "Oho, ohoo hoo hoo...",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "W-Wait, the both of you! That was not the thrust\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "of my--",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "Bokoinante, Maroro, we head forward.",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "Follow my lead! We shall rescue Her Highness\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "at any cost!!",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "Yes, milord! With pleasure!",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "Waugh!? N-No! I meant not such outrageous\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "schemes! Oh, how hath it come to this!?",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "...What will you do next, my lord?",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "All within expectations. Leave them be.\\n",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "Declare martial law at once, and evacuate the\\n",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "surrounding districts.",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "HYAAAH!!",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "HRRRRAAAAAGH!!",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "Mikazuchi's slashes are vicious blurs of\\n",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "lightning, and Vurai's fists turn to crimson\\n",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "flames.",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "GRRRAAAAAGGHH!!",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "Nghh!!",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "Vurai puts all his force into each punch, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Mikazuchi's blade clashes against it. Neither\\n",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "one falters.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "But as they battle... their flames and lightning\\n",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "lash out, setting homes ablaze and damaging the\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "city.",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "Raiko watches their duel raging, a cold look\\n",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "in his eyes.",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "Yes, that's it... Fight to your heart's content,\\n",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "Vurai... and you as well, Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "Your flames and lightning shall be the balefire\\n",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "that lights the new Yamato, rebuilt atop the\\n",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "old...",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "Hah... phew... hahh... P-Please wait a moment,\\n",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "Lord Dekopompo!",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Please, master, calm thyself!!",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "Argh, shut it! And get your hands off me!",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "Tch... damnable swine. It seems he has made a\\n",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "habit of getting in my way...",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "You! Vurai! Where have you hidden Her Highness!?",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "HRNGH...?",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "Eep!",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "The two warriors pause, glaring at Dekopompo,\\n",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "who hastily grabs Bokoinante as a shield.",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "Eek!?",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "Bokoinante, in turn, quickly grabs Maroro as\\n",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "a shield-shield.",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "Gah! Wha--P-Please--Zounds!",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "Dekopompo's gut bulges from behind his\\n",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "subordinates as he points a trembling finger\\n",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "at Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "I-I-I-I-I am asking where you have hidden Her\\n",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "Highness! H-Her sleeping quarters were\\n",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "completely empty!",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "...Completely empty?",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "Shichirya. Our sources said that Oshtor had\\n",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "been imprisoned and was being interrogated,\\n",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "correct?",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "Yes. I have received reports that he had\\n",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "sustained heavy injuries as a result.",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "The princess's dog still had fangs to bite\\n",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "back... Quite impressive.",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Yet all things have their consequences,\\n",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "The winds had been blowing still for this long,\\n",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "but it was your spark that drove them to\\n",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "ignite...",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "...the fires of war.",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "Meanwhile, Vurai continues to stare down\\n",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "Dekopompo, eyes filled with burning rage.",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "Nyeh, nyah-ha-ha-ha... ha...",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "O-O-Ooogh...",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "E-E-Eeegh...",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "But Vurai suddenly turns his back on them,\\n",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "heading instead toward the gates.",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "Where do you think you're going?",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "Answer me. Where is Her Highness?\\n",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "If you refuse to answer me--",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "...THERE IS A MAN I MUST SETTLE THINGS WITH,\\n",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "FIRST.",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "...STAND ASIDE.",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "Mm?",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "We do not have time to waste on the likes of\\n",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "him. We must confirm the safety of Her Highness\\n",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "ourselves.",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "Let him go. He matters little.",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "Mikazuchi faces towards Vurai once more, eyes\\n",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "locked on his back with a venomous glare.",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "After a long silence, he sheathes his sword\\n",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "brusquely, as if to sever the rage burning\\n",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "within him.",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Leave this place.",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "Vurai remains silent, and begins striding\\n",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "forward without looking back at Mikazuchi.",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "Once beyond the main gate, he takes a great leap\\n",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "and disappears into the dark expanse of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "night sky.",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "With that last murmur, Mikazuchi turns and\\n",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "walks into the palace alone.",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "Continue your mad dash, Vurai. From the chaos\\n",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "you sow in your wake, a new era will be born.",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "How could this be...? General Vurai was still...",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "Entua stands there in awe, having witnessed the\\n",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "fierce battle between Mikazuchi and Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "Her Highness and the others... They are still\\n",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "unaware...",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "I must warn them immediately! Lord Oshtor would\\n",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "be no match in the state he is in...",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "She quickly leaps astride a steed that had lost\\n",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "its rider in the preceding chaos, swiftly\\n",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "riding out.",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "Please forgive me, Lady Honoka...\\n",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "I pray for your safety.",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "Reporting, Lord Raiko. On the local damage\\n",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "sustained during the battle between Generals\\n",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "Vurai and Mikazuchi--",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "Many structures took heavy damage, but the\\n",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "swift evacuation kept civilian casualties to\\n",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "a minimum.",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "...Noted.",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "Now, what will it be, Oshtor? Will you be\\n",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "incinerated by Vurai's fire? Or will you again\\n",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "stand before me...?",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "Whatever the result, it seems we must readjust\\n",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "our schedule accordingly.",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "You mean...?",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "It is time to make our next move. Shichirya,\\n",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "you are prepared in mind and body?",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "As you wish, my lord...",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "I see. So Oshtor has taken Her Highness...",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "Yes, sir...",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "I understand your feelings, Lord Woshis.",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "We have already made arrangements to send out\\n",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "messengers to the surrounding areas.",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "We shall find Her Highness without fail.\\n",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "No stone shall be left unturned.",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "Yes... Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "Woshis continues to gaze at the ground until he\\n",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "rises slowly, his eyes bleak as he looks around.",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "Within the room destroyed by Vurai's wrath,\\n",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "nothing remains but the low howl of the cold\\n",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "night's wind.",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "A storm is brewing...",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "A great storm is coming. One that will engulf\\n",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "all of Yamato, one that will drive its people\\n",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "apart...",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "One that is now beyond our control.",
+   "pt": ""
+  }
+ ]
+}

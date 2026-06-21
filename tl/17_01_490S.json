@@ -1,0 +1,965 @@
+{
+ "file": "17_01_490S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "....Whew. That about does it for all my errands.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "It's already past noon. No point in overworking\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "myself... Guess I'll take a little break.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "I walk out into the hallway, patting my empty\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "stomach.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Guess I'll get something for lunch--Whoa!?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Just as I take a step forward, I step on\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "something round, and I slip.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Geez, that was close. Almost broke my head open\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "there. What is this...? A potato?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "♪~",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Is that...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I look around to see one of the workers\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "walking away, holding a basket full of these\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "tubers.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Did she accidentally drop it...?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "As I stand there, thinking, the worker makes\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "her way to the back door and goes outside.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "...And there she goes.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Guess I can just give it to her later.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "What exactly is this, though...? I don't think\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "I've seen any crop like this around here.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "I wonder how you're supposed to eat it.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "I turn the potatoey thing over and over in my\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "hands as I continue to think.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Oh, I know--Maybe Kuon knows what this might\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "be.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "She is an apothecary, after all. Edible plants\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "should be right up her alley... I'll head\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "over now.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "...I place my hand on the door to Kuon's room.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Kuon, you got a moment?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "But Kuon is staring straight at her mortar,\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "fully focused on the task at hand.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "...Making some medicine there?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Her face intent and focused, she continues mixing\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "the contents of the mortar.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Ah, well. Guess I'll wait until she's finished.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "...Whew.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "All done?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Mhm, that should be good for now.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Sorry about that. I just couldn't let my\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "attention wander for a moment.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Don't worry about it. What were you so absorbed\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "in making, anyway?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "This? It's for my flash bombs. I'm running low,\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "so I thought I'd make more. You'd recognize it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "I think?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Oh, huh... I remember now. Didn't know you\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "made these by hand. You saved my life with\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "these back then...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Mhm. It's made with a secret recipe of my\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "very own.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "A secret recipe, eh?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Mhm. Just as it sounds, it's a secret,\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "so I can't really explain in detail.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Kuon closes up the canister and puts it at her\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "side. I peek in... She has several more bombs\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "now.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "You sure made a lot of them. Do you really\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "need this many?",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Well, I didn't have much of the ingredients\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "left. I decided I might as well use the last\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "of it.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "At any rate, was there something you needed\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "from me, Haku?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Well, I finished all my work, so I thought\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "I'd come by to chat for a little break.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Oh, by the way, you have any clue what this is?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "I take out the potato-like vegetable that the\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "worker dropped earlier.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Oh... A mororo. Now that's some unexpected\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "nostalgia... Where did you find it?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "I picked it up along the way. A mororo, huh?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Mhm. It's a staple food in my homeland.\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "I didn't think anyone around here ate these...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Kuon smiles, her expression distant and soft,\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "as though she's remembering her homeland.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Wonder why she had this if it's so rare, then.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Oh, Haku, why don't you stay for a cup of... hm?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Looks like I'm out at the moment. Hold on,\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "I'll go get some more tea.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "She doesn't really have to go to all that\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "trouble...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Hmm hmm, hmhmmmm...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "I look outside the window, hearing humming\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "coming from the garden.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "There, I see the worker from before piling\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "fallen leaves in the center. She seems to be in\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "high spirits.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "She seems pretty happy about something...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "I look closer to see several mororo sticking\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "out of the leaves.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Mhm. This should do just fine. All that's left\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "is to kindle the fire...",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Hm? A little damp...? Ah, such carelessness is\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "inexcusable... I should have aired them out.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Looks like she's trying to start a fire there.\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Is she going to heat the mororos with it?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "A sudden idea comes to mind, and my gaze turns\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "toward the middle of the room.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "She wants a... fire, huh? If she's having\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "trouble lighting it, I guess I could help.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Kuon's secret mixture, and the fire in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "garden... Out of boredom, I come up with a plan.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "...This'll be perfect to kill some time.\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "I'll just borrow some of this, Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "I take a pinch of the mixture from the mortar\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "and mix it with the clay that was used for its\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "base.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "This much should be enough to just light the\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "fire... I think? Could be dangerous if I use\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "too much.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "I'll just roll it up like this...\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Perfect.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Satisfied, I look again to the window that\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "faces the garden.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Gotta aim for the center of the leaves...\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "There!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Just as I throw it down, she seems to finish\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "her preparations to light the pile.",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "That should do. Now all that remains is to\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "blow some air on it...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "She takes a deep breath.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Fwooooooooo!!",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "As the air hits it, flames begin to ripple\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "across the leaves. And that's when the clay\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "hits--",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Hm? It looked as though something strange\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "fell in...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "*CRACK*",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "!!!!!!!!!",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "A blinding light fills the garden, far beyond\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "what I had expected.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Holy crap, that stuff's powerful... I didn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "expect such a small amount to be this potent.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Wait, is she OK!?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "She didn't fall into the fire, did she...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "I quickly look back at the garden.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "...S-Such carelessness is... inexcusable...\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "I had no idea mororos these days emit such\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "light...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "...Oh, but I must put out the fire!\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "I cannot allow it to spread further!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Yet I cannot see right now... In that case...!",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "She holds the bamboo pipe--the one she was\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "blowing air through--like a sword, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "lowers her stance, listening.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "A sudden tension fills the air in the garden...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Whoa, this air she gives off...\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "She's no ordinary servant...!",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "...Found it. There!",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "With a swift slash, the bamboo pipe blows apart\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "the fire and puts it out... but...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Uh...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "*Whoooooosh!*",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "The bamboo pipe knocks one of the mororo into\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "a miraculous arc straight up into the air.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Hm. That should have extingui--\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "...Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "*Thunk*",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "And somehow, the airborne mororo comes crashing\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "inexorably down on the worker's head, as if\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "drawn to her.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Worker",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "...S-Such carelessness... inexcusable...\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "What a blunder...",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "The garden is empty, except for the worker\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "collapsed on the ground, and what remains\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "of the fire.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "...I'll just... pretend I never saw any of that.",
+   "pt": ""
+  }
+ ]
+}

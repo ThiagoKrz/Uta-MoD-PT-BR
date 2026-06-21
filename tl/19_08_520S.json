@@ -1,0 +1,995 @@
+{
+ "file": "19_08_520S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "*Tug* *rustle*...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Please wake up.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "We are sorry for having disturbed you at this\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "hour, Master.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Late at night, I feel someone shaking me awake.\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "My head's still pretty muddled as I'm waking up.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Master.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Please wake up.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "So sleepy... What time is it? What's so important\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "that I've gotta be up now...?",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "I push through the sleepy haze, and open my eyes.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "...Mm...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Gah!",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "I dodge as best I can, seeing the twins' lips\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "heading straight for me.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Wh-What the hell are you two trying to pull!?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "A kiss to wake you up?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "We were trying to awaken you, Master.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Couldn't you have tried something normal first?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "God. Can't let my guard down for a damn SECOND\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "around these two.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "I've gotten used to them sleeping in my bed,\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "but the nakedness thing, not so much.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "The last thing I want is to do something stupid\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "while I'm still half-asleep...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "So why are you waking me up this late?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Master Mito calls for you.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "He has invited you once again to his domain.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Master Mito... Oh, that old guy?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "...*Nod*",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Always has to do it in the middle of the night.\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "It was the same last time, too...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Master Mito is a very busy man.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "It is only in such hours that he is available.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "How can a retired crepe merchant be that busy?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Well, whatever. The old coot's clearly got a lot\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "of secrets anyway.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "And as for his identity... well, I think I've\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "got a pretty good guess.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "It's probably best I don't pry even if I know\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "what's going on, right...?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "I mean, I do like talking to him.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "And that mysterious woman with him... Honoka.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "All right. Let me get changed.\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Wait here for a sec.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "We have already prepared it.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Here is your change of clothes.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Oh, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "We will help.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Allow us to undress you.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Wha--? I can change clothes by myself!",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "And you can quit that slinking closer! I see you!",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Not... a damn... second.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "I head into the moonlit street, led by the twins.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Just like the night before, a mist rises around\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "us, and I lose track of what direction we're\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "going.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "After a long walk through the mist, Uruuru and\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Saraana stop before a large door.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Well met, dear guest.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "I pass through to find him... Mito... sitting\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "there, smiling as he welcomes me in.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "I apologize for having called upon you at such\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "an hour. It must have been quite the\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "inconvenience.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Honoka stands there next to him, smiling\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "apologetically at me.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Well, it's not like... Anyway, was there\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "something you wanted from me?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "...I can't do it. I was all set to snark at them\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "for waking me up, but not after an apology like\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "that.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Hm. I've no business with you in particular, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "I have recently acquired some fine drink and food.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "So I thought I would invite you to join me, as\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "thanks for last time.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "With that, the twins reemerge with a large tray,\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "and begin lining the table with gorgeous\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "delicacies.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Please, have a seat.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "S-Sure...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "I take the offered seat, and sit across from the\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "old man.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Please, no need to be modest. We have enough\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "drink to quench the thirst of any man.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Enjoy.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Help yourself to whatever you desire, Master.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "When those two say it, it sounds a lot more\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "sultry than it should...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Ah, whatever. Might as well accept their\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "hospitality and dig in.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "...Probably shouldn't think about it too much\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "if they're offering me free drinks.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "The old man's banquet didn't just\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "look gorgeous.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "It felt like... They had chosen only the best of\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "the best, and served that exclusively.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I see. What extraordinary circumstances...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "The old man listens contentedly as I chat about\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "mundane things that happened since we last met.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "That must have been quite an ordeal for you...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Honoka also chimes in from time to time.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "It's not really as bad as it sounds, but yeah.\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Things were pretty rough.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "I drink a little more than usual, since the twins\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "are refilling my cup whenever it gets too low.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "As I talk on and on, I can feel the drink\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "starting to go to my head.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Water.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Something to sober you up.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Oh, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Crap. Got a little too carried away with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "open bar. Might've drank too much...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "The old man smiles, satisfied, and drinks the\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "hot tea that Honoka's poured for him.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "...I am glad to see those two being of use\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "to you.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Uh... Yeah. They help me a lot by taking care of\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "the everyday stuff.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "...Seems like they've got some screws loose,\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "of course, but they are pretty helpful.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Hm. That is good to hear. Then I was right in\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "assigning them to you.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "...Mm?",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "...Glad that they are of use?\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Assigning them to me?",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "...Well, they do follow my every order, but it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "pretty clear they obey the old man, at least\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "for now.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Guess he's not trying to hide his identity any\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "more.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "And that means I've been roped up into this\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "old man's little secret now...",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "I look into the old man's knowing expression.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "I think I may have said some things I shouldn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "have.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Is something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "...No. Not really.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Better that I just keep things the way they are,\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "and pretend I'm still in the dark.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Hmhm...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Ho ho ho...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "With a cheerful expression, the old man continues\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "watching me.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Incidentally, my dear guest...",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Oh... Yes?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Have you partaken of those two yet?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "The old man's gaze drifts to the twins, standing\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "on either side of me.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "I merely ask whether you have enjoyed their\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "company to its full extent yet.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "...uh...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "It takes a second for his meaning to sink in.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "*Splash*",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Whoa--gah, hot!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Oh dear... Allow me to help.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "I accidentally knock over my tea, and Honoka\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "walks over to dab at the spillage.",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Uh, sorry about that.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "I take it, then, you have not lain with them yet?",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Wh...\"Lain?\" Seriously?",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Lord Haku... Are you dissatisfied with these\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "girls?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "No, that's not what--Hang on, what are you\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "saying!?",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Look, I know I accepted them, but I don't think\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "that gives me the right to... DO... stuff to them.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "I mean, you have to respect their feelings, and...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Oh, come now. It is as clear as day what these\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "two want from you.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Always ready.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "We are ready to accept any request, anytime,\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "anywhere.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Right... I forgot...",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "It is no exaggeration to say that these girls\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "were born for you. It would not do to treat them\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "coldly.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "What do you mean by that...?",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "So lonely...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "If you ignore us so, Master... death may come.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "W-Wait, really...?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "For you.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Why me!?",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Ho ho ho... your company is always such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "delight.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Look, this is no laughing matter!",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "He said something kind of worrying back there...\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Eh, whatever. It's probably not important.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "It doesn't matter who this old man really is.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "What's important is that here and now, we're\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "having a good time drinking together.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "I'm sure that's what they want, too...",
+   "pt": ""
+  }
+ ]
+}

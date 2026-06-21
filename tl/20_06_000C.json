@@ -1,0 +1,750 @@
+{
+ "file": "20_06_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Rugged man",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "...Not bad.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Same to you.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "What are you doing!? Hurry and kill them all!\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Whatever it takes! Or will you let the hostages\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "die!?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Rugged man",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "...I'm not gonna ask you folks for forgiveness.\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Curse my name all you like, if it helps.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "So that's how it's going to be...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "That's right. Kill them!",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "My name is Kuon. Do you mind...\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "telling me your name?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Rugged man",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "...It's Jachdwalt.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "I see. Figures. So you're the master swordsman\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Jachdwalt...",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Kuon, you know this man!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Indirectly. I've heard he's quite famous among\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "students of swordplay.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "The Mikado held a tournament three years ago.\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "A foreign swordsman beat the guards and forced\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "his way in...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "He defeated all his opponents with style and\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "ease, and became the undisputed champion.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "The Mikado was very pleased by his mastery of\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "the sword, and wanted to bestow a reward upon\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "him...",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "But the man refused. He said the entire\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "tournament was nothing but child's play.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Whoa, he said that to the Mikado?\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "I'm surprised he walked out of there in one\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "piece.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "I have heard my dear brother speak of this man.\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "The Mikado went so far as to praise his\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "brazenness.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "His fame grew, and many skilled swordsmen\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "challenged him to duels, but he still remains\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "undefeated.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "That's the master swordsman Jachdwalt I know.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Gotta say, lady, I didn't expect I'd bump into\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "someone who knew me here.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "If I could... No, I don't regret my decisions.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "So be it, Jachdwalt. I hereby present you\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "with a choice.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "This will be your final chance.\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Take this hand, or refuse it.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Now, choose.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "D-Dear sister...?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Tch! What are you doing, you worthless piece\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "of shit!? Hurry up an--",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Whoa, he's fast...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "That, I presume, is why they call him\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Jachdwalt the Mirage Blade...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "W-Wait... why is... everything...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "...He cuts with incomparable speed.\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "One can only glimpse the glint of his sword...\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "like a fading mirage.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Oooh, I just knew it. You WERE holding back\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "on us.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "What have you done, Jachdwalt!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "What of the hostages!?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "I'm willing to bet it all on the bosslady here.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Y-You can't be serious! You're going to trust\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "these guys!? They were our enemy just a second\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "ago!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Now there I gotta stop you, friend.\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "The real enemies are the Uzurushans.\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Ain't that right?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "You really think those slimeballs will release\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "the hostages once this is all over?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "That's...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "And haven't you noticed? These guys haven't been\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "tryin' to seriously injure us.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "And they sound like they're willing to lend us\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "a hand.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Ain't that right?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Yeah, that about sums it up.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "In any case, we would like a detailed explanation\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "of the situation.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Well, let's see... Everyone here, including me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "we're connected to hostages taken by the\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Uzurushans.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Our price for their release was to fight against\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Yamato, but you probably figured that out already.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Jachdwalt takes a knee, holding up his blade\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "in both hands, and bows his head.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I beg of you. Please, help us take the hostages\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "back from them. They got my girl in there, too.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Nakwan",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Jachdwalt...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "The others follow Jachdwalt's example, holding\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "out their weapons with both hands and kneeling.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Nakwans",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Please!",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Oh, how lovely! Putting your life on the line\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "for your darling! Hee hee, and that means more\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "fighting.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "We intended to do so from the start.\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "You're all OK with that, right?",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Y-Yes...",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Yes. I have no objections.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Indeed. It would ill suit a good woman to\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "abandon them here!",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "If my dear sister wishes it, then I naturally\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "have no objections.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "As a fellow citizen of Yamato, I cannot let such\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "atrocities pass unpunished.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Yeah. I'm with you there.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "So do you know exactly where the hostages are\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "being held?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Yeah. It's a ways into Uzurushan territory, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "it's away from the battlefield. Not too many\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "guards posted.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Then we can just cut them to bits in one\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "fell swoop!",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Yes. Simple indeed.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "...You're still freaking me out.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "If we go around the battlefield, we won't be\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "discovered. Our plan to save the hostages is\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "unanimous.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Well, that settles that. No reason for us to\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "loiter around here, then... Let's get to it.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Thanks for the help, bosslady!",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "I knew this was going to happen, but man,\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "what a pain...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "I'll be counting on your help too, boss.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Please don't call me that...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Seems you're the leader around here, though.\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Gotta have a proper name. How 'bout Big Man?\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Or Chief?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "...You know what? Boss is fine.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "You got it, boss. Let's head out then, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "*Sigh*... Ah, well. At least it's better than\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "actually fighting in the war...",
+   "pt": ""
+  }
+ ]
+}

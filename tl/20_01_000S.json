@@ -1,0 +1,845 @@
+{
+ "file": "20_01_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "From what information we have, it may be safe\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "to assume that Maruruha has fallen...\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Most regrettable.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "That concludes our report on the situation as it\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "stands. Now, we begin the emergency council.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "My liege, we could not gather all Eight Pillar\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Generals on such short notice. I beg your\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "forgiveness...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "You have my pardon. Thank you all for your\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "haste and understanding.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "The Mikado looks down from his throne,\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "surveying all those before him.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "So... Maruruha has fallen to Uzurusha.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "If all proceeds as predicted, Uzurusha will\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "doubtlessly progress onward with their invasion.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "They are extremely well-supplied. I am led to\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "believe that they have a vast army at their\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "command.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "It seems we have been ensnared by the very roads\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "we built...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Yamato's roads are its veins, its lifeblood, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "its prosperity... My liege, you must not despair.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Indeed...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "The Mikado answers with curious detachment,\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "looking off into the distance as though\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "distracted.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Uzurusha... Formerly a loose territory of around\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "a hundred tribes; not truly a nation.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "This was because the majority of the tribes were\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "nomads, traveling in search of arable land.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "However, the arid climate of Uzurusha did not\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "provide for much fertile soil.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "The tribes often warred among themselves,\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "battling to control what little land could be\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "cultivated.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Burdened with famine and poverty, they longed for\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "the lush soils of Yamato--soil they needed in\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "order to survive.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "At times, raiding parties would pillage the people\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "of Yamato, who grew to see them as barbarians.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Despite the raids... There were very few instances\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "in which the Uzurushans clashed with Yamato's\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "military.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Their primary goal was to obtain resources.\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "They would only raid storehouses, or take the\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Yamatans' harvested crops.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "The Uzurushans knew they would stand little\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "chance if they drew the full brunt of Yamato's\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "ire.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "However, with the appearance of one man,\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "the situation changed completely.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Gundhurua... a man who united over one hundred\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "tribes to create a mighty nation in one\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "generation.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "After unifying the Uzurushans, he set his gaze on\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "invading surrounding nations... And now, Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Though not as prosperous, with an army of veteran\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "warriors, their forces vastly outnumber Yamato's.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Because most of Uzurusha's bordering nations\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "were not expecting a full-on invasion...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "...they fell one by one, unable to muster a\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "retaliation in time.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Although Yamato drove them back, the Uzurushans\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "savored their brief victory. Their assaults\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "continued, their ferocity renewed.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "And the lands they took became wastelands, with\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "no hope of restoration...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Gundhurua... The so-called 'great man' who\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "unified the barbarians and raised Uzurusha to\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "nationhood.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "But... he is a fool.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "To bare fangs against Yamato... Such audacity.\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Does he truly think he stands a chance at\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "victory?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "If he aims to be our jester, then let us indulge\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "him and laugh.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Such disregard is unlike you, Lord Raiko.\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Underestimation of their ability may be your\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "downfall.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Humbling indeed, that I should be admonished by\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "you. Perhaps I must reconsider my expectations...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Your words of caution are, I assure you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "duly noted.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Ha... Hahaha.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "The Uzurushan army is showing signs of\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "organization, as is their chain of command.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Rather than relying on sheer force of numbers,\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "it would seem they are employing sophisticated\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "tactics and strategy.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Strategy, you say...?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "The Mikado faintly smiles, as though he has\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "just heard something amusing.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "...What a cold smile.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Through every defense of the capital, I have\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "taken control of countless battles...",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "And for my merits, I am now one of the Eight\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Pillar Generals, known as Guardian of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Imperial Capital.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Yet not once before have I seen my liege smile so\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "when facing war...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "The plight of his suffering people must fill him\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "with rage.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "The fault is mine, for letting the situation\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "escalate to push my liege to such emotion.\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Such shame...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Reporting!",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "What is the meaning of this disruption!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "You are in the presence of our liege!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Messenger",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "This is an urgent matter! The Uzurushans have\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "crossed the border and begun their invasion!",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "What? Where was the defense force?\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "I thought we stationed enough troops to handle\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "them!",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Messenger",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Sir, the defenders could not counter an assault\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "from all major roads! They remain under siege!",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "They're coming from all major roads...?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "I have heard they take hostages, and force their\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "families to fight for them... as expendable\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "soldiers.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "I had thought that they had learned to behave\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "themselves...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "But it appears... they have yet to learn their\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "place.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "The Mikado mutters, pity in his voice.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "It seems this owlo of barbarians does not know\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Yamato's true power. Perhaps pride can drive a\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "man mad.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Ah, my liege. Please, give me your orders!",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I promise you, your graciousness, the barbarians\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "will crumple before my genius and might.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Be silent.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Nyeh...?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Wha--Wh--Wh--Wh... How dare you talk to me like\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "that! Who do you think I--",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "I will not repeat myself.\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Close your foul mouth.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Nyeh... p-peh...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Great Mikado, we await your orders.\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "You need but give the word, and we will\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "eliminate all opposition.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "That will not be necessary.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Tell the owlo of the barbarians this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "If he offers me his own head, I shall show mercy\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "to his people.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "And if he should refuse your benevolent proposal,\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "my liege?",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "I am not a ruler without mercy. But I am not so\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "indulgent as to let such folly go unpunished.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Those that refuse to learn must be made to learn.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "I give you permission to unleash your power.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Destroy them. Let all witness the price of their\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "ignorance.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "All in the room bow their head at the Mikado's\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "cold proclamation.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Outright extermination... I confess, the prospect\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "brings me unease...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "That is the will of our liege. We must destroy\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "all who bring harm to our nation.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Well, at least this should keep me entertained\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "for a while...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "With permission to release their powers, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "other Eight Pillar Generals seem keen for battle.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "I will need Haku and the others' help to keep us\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "from suffering innocent casualties...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,2085 @@
+{
+ "file": "11_01_100C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "She's... waiting... for...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Ah...hah...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "HA-CHOO!",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Urgh... S-So cold...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "I blink at the unfamiliar sight.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Wh-Where... am I?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "I glance around. Trees, trees, and more trees.\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "It's a forest, and a pretty dense one at that.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "It feels like the endless trees are swallowing\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "everything else up... even sound.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Where... exactly am I...?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "How did I end up in a place like this...?",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Why...? Why...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "I frantically search my memories.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Ngh... It's no use. Can't remember. What was\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "I doing up until now...?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Gah!",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "A sudden pain in my foot interrupts my thoughts.\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I look down and realize... I'm barefoot.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Why...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Ha-choo!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Gah, it's freezing...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Why am I... No, hold on.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Why am I dressed like this...?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Out in this cold, in just a flimsy gown...?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Not even any underpants...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "H-Hurgh... \"Chilly\"... d-doesn't even begin\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "to describe it.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "I look around, desperate for some way to get out\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "of this cold.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Not a single house or a signpost anywhere...  ",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Gah... Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "My head is splitting, too... Probably related\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "to the empty stomach.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Ah, right. This is all just a dream...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "...Dammit, it's no use. I can't fool myself here.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Somehow, I pull myself together and get back\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "to my feet.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "No matter how I look at it, this is no dream.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "...Ha-choo! Bwa-CHOO!",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Hurgh... Stuck out in this cold with nothing\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "but a robe, and totally naked underneath it.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "I'm still holding up, but once the sun goes down,\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "I'll catch cold for sure. Worst-case scenario,\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "I'll freeze to death.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "If this isn't a dream, then that tent where I was\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "resting has to be out here somewhere.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "All things considered, that's probably my best\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "shot here...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "I want to go back the way I came, but I've got\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "no idea which way that even is.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "What do I do? Should I just... follow some road\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "and hope for the best? Or wait here for help?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "If you get lost, rule one is to stay still and\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "wait for help. But the thing is...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I don't even know if anyone's coming for me... ",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Can't really expect a search party when I don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "even know what the hell I'm doing here myself.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "I guess I'll have to risk it if I want to\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "get out of here.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "I should get moving before it gets any darker.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "I feel a shiver run down my spine... but this\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "time it's not the cold.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "What...? Something felt... weird...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "...Whoa! Wh-What the--",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Oh... just a bird... Phew. Geez, almost gave me\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "a heart attack.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Nothing serious. What a relief...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Overhead, the birds are still screeching.\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "They seem pretty worked up about something...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "...These birds just won't shut up. What's got\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "them so freaked out...?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "*Shiver*",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "...There it is again.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "It feels like... something's watching me.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Urgh... I... feel sick...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "My vision blurs, and I lose my balance.\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "I trip on my own feet, and stumble forward. ",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "And in that instant--",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Whoa--",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "*Slash!*",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "I hear it just above my head.\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "A jarring, violent sound, like metal on metal.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Wh... Wh-Wha...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Fallen to one knee, I shift around cautiously\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "to look back.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "What... is... this...?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "A row of sharp jags and points, like honed\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "blades, gleams in the cold air.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "They're like scissors... or maybe a saw?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "But saws and scissors can't compare to THAT.\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "It's bigger than a human arm...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "What the...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "What... is THAT!?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Whatever it is, it's definitely insectoid.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "But... this thing doesn't look like any bug\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "I've ever seen.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "It's at least ten times... no, a hundred\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "times bigger.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "What is... going on...?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Revulsion wells up inside me, and my skin crawls.\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "I just want to look away from this thing.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "What do I do...? What should I do...?",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Hh... Ah... Aaah--",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Without looking away, I jump off the cliffside\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "in front of me.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "I feel that unnatural sharpness cut through\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "the air just behind me as I leap.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Aaaaah!",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "I'm... flying!?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "For a moment, I'm soaring through the air.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "I feel myself hit the slope, and tumble down\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "the snowy cliffside.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Guh--",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "My back hits the ground hard. The impact knocks\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "the wind out of me, and I choke.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Urgh... Ghh...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Ghh!",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "My body's screaming in agony, but I don't have\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "time. I stagger to my feet and start running.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "What was that, what was that, what was that...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "WHAT THE HELL WAS THAT!?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "An insect that massive doesn't exist...\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "There's no way it COULD exist!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "So this has to be a dream! That was all just\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "some illusion!",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "I just have to turn and look... and I'll see\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "everyone smiling, waiting for me--",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "And I look back.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Aaaaaargh! I-I-I-It's gonna...\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "It's gonna EAT me!!",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "I start zigzagging right and left, serpentine,\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "trying to keep it guessing.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Hh... hh... H-How far do I have to run!?",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "I-I can't... keep this up...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "I keep running straight ahead. \\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Something gives way under my heel.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Aaaaaaaaagghh!",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Ghh...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Agh... Did I fall again...? Everything... hurts...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "I shade my eyes with my hand, peering up at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "light shining from above. Looks like a hole...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "If that's where I fell from... Must've been\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "a bush or something hiding it...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "It'll be tough, but if I climb the wall here,\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "maybe I can get back above ground...?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "But even if I could get back up, that thing's\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "just going to eat me. So...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Strangely enough, the walls are giving off\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "a faint glow. It's dim, but it's helping me\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "see the place.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "It looks like some kind of cavern. There's a\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "tunnel that seems like it goes on for a while.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Well, if I can't go up, then I might as well\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "go forward...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Still, even with this dim glow, I can't really\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "tell what it's like further inside.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Maybe it'd be safer to just wait here quietly\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "after all...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Ah...!",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "...That noise... It's getting closer.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "If I hang around here, it'll only hunt me down...\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "I can't stop now.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "With my decision made, I step forth into\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "the tunnel.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Rrrgh... Why is this happening to me!?",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Ngh, hah... phew... hah...\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "I don't feel it... chasing after me...",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "I finally let myself sit, exhaustion and relief\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "settling in.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Hahh... I'm safe now... Th-This... should be\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "far... enough... ",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "*Shudder*",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I cringe instinctively. A sudden chill,\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "unpleasantly familiar, runs down my spine.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "My body freezes. I can't move, confronted\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "with something beyond understanding.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Wh... Wh-Wh-Why...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Why is it HERE!?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "The colossal insect is right in front of me.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Did this thing set me up!?",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "But the specifics... don't really matter\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "anymore.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Urgh--",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "It happens in an instant. My back's to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "wall, and any escape is blocked by its\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "sinuous body.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "I... can't escape.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "It creeps forward warily, as if it's learned\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "its lesson from its failed attempts earlier.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "It leans in, close enough to pull me in with\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "a single snap of its jaws... and stops.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "*Drip*",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Something like saliva is dripping from its jaws.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Is this... where I die...?",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Like this... in this senseless situation...\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "eaten by whatever the hell this thing is...",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "The insect's jaws finally click open, gaping\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "to devour me. ",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "I'm dead--",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "*Drip*... *Drip*... *Drip*...",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "The insect suddenly darts aside without biting\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "me, like it's trying to escape something...",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "...and something descends from far above,\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "translucent and massive, as if to crush\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "whatever's below.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "It engulfs the massive insect effortlessly.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "What... the...",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "What is that...? Wh-What's... going on now...?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "I can see the insect writhing and thrashing,\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "trapped inside its slick, gelatinous body.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "The insect was already beyond comprehension,\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "but this thing... defies all reason. And...",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "It's melting...?",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "This enormous insect's shell, hard as metal,\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "is bubbling like it's being dissolved.\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "It's coming apart inside the slime.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Is it... eating the...?",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "The insect struggles desperately inside this\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "amorphous creature, but its body is almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "completely digested.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "All I can do is stare blankly, still in shock.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "The insect's face surfaces for an instant,\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "but it has no power left. The viscous red\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "swallows it up.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "...Am I... safe?",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "I whisper, in sheer gratitude for still being\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "alive.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "I... surviv--!",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "I can't keep myself from letting out a cheer\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "of relief... until I realize. ",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "The amorphous creature swells and heaves,\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "a short distance away.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "If it's somehow still hungry after that huge\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "insect, there's no reason it won't go for me\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "next.",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "I need to get out of here, before--",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "...Ah!",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "The amorphous creature begins oozing forward...\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "towards me.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "It stops. Just waiting... like it's curious\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "to see what I do next.",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Can it hear me? Is it going off vibrations in\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "the ground? Any sudden movements, and I'm dead.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "No motion. I keep perfectly still, holding\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "my breath.",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Its viscous surface begins rippling...",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "...and little by little, reforms into a\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "familiar shape.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Wha--?",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "My voice dies in my throat.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "The face that appears before me is misshapen, glutinous,\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "horrifying... but unmistakably human.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Unfocused eyes fixate on me. Its mouth gasps\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "and gapes soundlessly, like a fish drowning\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "in air.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "What... are... you...?",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "...hh... yh...",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Is it... trying to talk...? It just sounds\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "like air escaping--I can't make out what\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "it's saying.",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "...khh... yh...",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "By reflex or by curiosity, I move closer to\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "hear what it's saying... and another voice\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "rings out.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Cover your eyes and ears!",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "The sharp command is followed by a cylindrical\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "object bouncing on the stone between us.\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Looks like--",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "A grenade...? Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "I instinctively shut my eyes, and clap my hands\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "over my ears.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "------------------gghhh------!",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "It's too bright to make anything out, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "I feel the ground shake as if the creature's\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "writhing.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Is... Is this...?",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "A sudden grasp.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Someone grabs my hand with an incredible force,\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "and when I try to pull away, I get yelled at.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "You can freeze up later!",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "My body's floating in the air...\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "It feels like I'm flying again.",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "I nervously open my eyes, and see someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "bounding forward, my hand in theirs.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "It's so fast...\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "It's like we're the wind.",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "We cut through the air, and the wind roars\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "past my ears.",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "My rescuer glances back to me, as if checking\\n",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "on me. ",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "A... woman?",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "No... more like a young lady?",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Her face is beautiful, though oddly childish.\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "Oversized ears... And a fluffy tail.",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "There's something... ethereal about her.\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "I can't look away.",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "Even in this incredible situation, it feels\\n",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "like time's stopped.",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "Then, suddenly, her brow furrows.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "I glance back, unsure of what she's looking at...",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "Aaagh--",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "That amorphous creature surges forward, closing\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "in on us like some kind of predatory wave.",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "In this linear cavern, there's nowhere else\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "to run.",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "It's gonna catch up--!",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "But the girl's already seen it. She whips\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "another cylinder from her waist, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "throws it behind us.",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "The blinding flash and the explosion follow\\n",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "almost instantly.",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "------------------rngghh------!",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Gyaaaagh!",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "Now's our chance!",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Hahh... hh... hahh...",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "We're outside... I-I'm finally safe...",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "My legs give out. I collapse onto the snowy\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "ground.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "I can barely even believe I was able to run\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "as much as I did.",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "I guess humans really can do anything when\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "their lives are on the line...",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "The girl's exhausted too--can't blame her--\\n",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "and she takes a seat, catching her breath.",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "...She saved my life... I should at least\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "thank her properly.",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Th-Thank you so much for saving me...",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Did she even hear me? My throat is raspy and\\n",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "raw, and I can't speak up that well.",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "She notices, and turns towards me.",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "She has a strange look on her face, like she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "seen something she wasn't expecting to.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "Ah... Seeing her face again like this...\\n",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "There really is something beautiful about her.",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "That slightly confused expression, too...\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "Wow, she's cute.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "Is there something wrong with my face?",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "O-Oh, no, not really... ",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "Still, though.",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "I take my eyes off you for just a moment and\\n",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "you disappear, but I never imagined something\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "like this.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "I'm glad I made it in time, but in the future...\\n",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "I think I'd prefer you don't cause me so much\\n",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "trouble. ",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "Urgh... I'm sorry.",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "Wait, take her eyes off me...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "And I disappeared?",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "What does she mean by that? She seems somehow...\\n",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "familiar, too...",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "Does that mean you know who I am...?",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "If you know who I am, where I'm from, please--\\n",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "tell me.",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "Huh...? Oh...",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "Who am I? Where am I? What was that thing\\n",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "that attacked me? What was--I mean, how--",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "Ngh... I'm trying to ask all my questions\\n",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "at once, and none of them are coming out\\n",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "right.",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "I'm--",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "The girl stands with a troubled smile on her\\n",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "face, and extends her hand to me.",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "We should head back for now.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "If you stay out here dressed like that,\\n",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "you're going to end up with a cold.",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "Dressed...?",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "The cold air hits me all at once again, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "I finally remember the state I'm in.",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "Come to think of it, have I really been\\n",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "flailing around this whole forest in this\\n",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "flimsy thing...?",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "Hah... Ha-CHOO!",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "...Hee hee.",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "She lets out a laugh, clear as a bell, at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "sound of my sneeze echoing through the forest.",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "Here.",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "She takes my hand with her pale, delicate fingers,\\n",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "and pulls me to my feet. ",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "Let's go.",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "H-Hey...",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "I shift my hand slightly, squeezing back at her\\n",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "grip. That lone touch of warmth...",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "...I couldn't have known what lay ahead of us.\\n",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "That this was only the beginning.",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,570 @@
+{
+ "file": "11_07_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Kuon leads me to a squat stone building near the\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "edge of town...",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "It seems to be a storehouse--multiple bags are\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "stacked high inside.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "A few lie open, seemingly full of tiny, seed-like\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "grains...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "The innkeeper wants eight of these bags carried\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "over to the mill.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "I see. These, huh?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "That's right.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "She says that like it's nothing, but each sack looks\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "like it weighs a ton...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "I'm surprised she wants to work after walking all\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "day. I wouldn't be able to even if I tried.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Yep. Eight of these. Over to the mill.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Urgh, she wants me to help her? I'm exhausted. I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "barely move, for crying out loud.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "But I AM indebted to her, and it'd be bad form to\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "just stand and watch... She's taking care of me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "after all.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "All right, let me help you out a bit, then.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Kuon has an astonished look on her face. Was she not\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "expecting me to offer to help?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "I said, let me help you out a bit.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Kuon just stares in amazement for a moment, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "smiles and nods.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Mm, thanks. I appreciate it. Could you take eight\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "of these bags over to the mill, then?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Sure. Just eight?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "If you'd please.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Eight... That's... actually quite a few.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "...Wait a sec. Eight?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Wait... You mean all of them!?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Best of luck.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Wait, wait, hold up. Don't give me a \"best of luck\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "and bail. You're making me do all the work?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Don't \"huh?\" me! I said I'd help, not do all the\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "work for you!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Um... Haku, I accepted this job for your sake.\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "I'm not too keen on taking that away from you.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "\"For my sake?\" What does she mean by THAT?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "I thought that being taken care of all the time\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "might be weighing on you, so I wanted to help.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "If you had some work to do and earn your keep with,\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "you wouldn't have to feel that way. Right?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "That was... completely unnecessary.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "It's not like I feel emasculated or guilty or\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "anything like that.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Either way, there's no way I'm going to be able to\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "do this on my own. I'm gonna need her help.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "The only jobs the innkeeper had left were children's\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "chores, but it's better than nothing...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Children's... chores?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "I look over at the huge, heavy bags, each sack an\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "armful, filled to the brim.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Something wrong?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "KIDS carry these?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Huh? Yeah, when they want to work for a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "pocket money, sure.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "I... I don't mean anything by it. I just wanted you\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "to know why it's the only job left.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Kuon adds that last part pretty quickly. I get the\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "feeling she thinks she's hurt my masculinity.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Come on, though. If this is just a kids' chore, the\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "bags must be way lighter than they look.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "It can't be that bad. I guess I'd better just get\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "it over with.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Urgh... HURGH--!!",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "*WHUMP*",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "I stand corrected. They are not light.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "The mill isn't far from here, but it's not close,\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "either. And I have to make the trip eight times?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "With bags this heavy, that doesn't seem like work a\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "child could help with, let alone do on their own.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Kuon, how exactly is this a chore for children?\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Are you pulling my leg?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Kuon gives an ambiguous reply and averts her eyes.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Why, y--I knew it.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "...He's probably still recovering, yeah... doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "have his full strength back. That must be it.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Hey, don't avoid the question.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "We can't have you overexerting yourself, so sit\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "there while I carry them, OK?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Hey, I'm talking to y--",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "And she's already gone. Geez. I won't say no to a\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "sit-down, but I can't say I'm not annoyed.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I manage to rouse myself and chase after her.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "*WHUMP*",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "The sight of Kuon stacking multiple enormous bags\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "onto her shoulders greets me inside the storehouse.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Hup.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "*WHUMP, WHUMP, WHUMP*",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "She tosses sack after sack onto a pile on her\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "shoulders, as though they were as light as beanbags.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Coming through.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Kuon, the remaining seven bags piled high on her\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "shoulders, bounces effortlessly past me and out the\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "door.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "...What?",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "A children's... chore...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "OK. Right. I'm just... I'm gonna act like I didn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "see that.",
+   "pt": ""
+  }
+ ]
+}

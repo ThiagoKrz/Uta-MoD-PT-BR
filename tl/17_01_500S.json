@@ -1,0 +1,1750 @@
+{
+ "file": "17_01_500S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Together with Kuon and the others, our patrol\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "takes us across the main street to the vendors.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Peaceful as always...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "The hustle and bustle of the crowds is the same\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "as usual, but there's no arguing or grumbling.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Oh... It's Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "I follow Nekone's gaze. It's hard to see through\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "all the people, but I notice Atuy in high\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "spirits.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "...Didn't she say she was going to stay in her\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "room because she had a stomach ache?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "What is she doing...? It looks like she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "talking to that guy sitting in the street.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Could that man... be ill, perhaps?",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "I... wonder if something's happened.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Are you all right? Here, have some water.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Thank you so much... My body simply fails me\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "sometimes... and I have these sudden attacks...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "The man brushes his hair up as he accepts the\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "water from Atuy, apparently to take his\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "medicine.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "That sounds awfully tough...\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Is your home close by?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Yes, it is only a short walk from here.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "I'll walk you back, then.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "No, I--I would dare not impose so on someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I have only just met, milady fair...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "The man tries to stand, but he staggers as his\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "leg gives way, forced to lean against Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "H-Here. Come on, pet, you can't even stand.\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "It'd be dangerous for you to walk home all\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "by yourself.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "My apologies... I do not wish to be a burden,\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "but may I rely on you to see me safely home...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Of course I don't mind.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Atuy lends the man a hand, propping him up gently.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Whew... Thank you... Kind miss, may I have the\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "honor of knowing your name?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "My name's Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Atuy... Ah, such a wonderful name. There is\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "something so resonant to it... like a vast\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "flowing ocean.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "So kind... beautiful, and accepting of all\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "things, like the mother ocean...\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "A truly fitting name.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "The man smiles softly, gazing at Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "I-I don't think... anybody's ever said\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "something like that... to me...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "What? That seems... unthinkable.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "That even in the renowned imperial capital,\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "there are still lowborn who do not recognize\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "true beauty...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Ooh, my... That's far too much praise,\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "really...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Atuy seems rather pleased with this, blushing\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "madly.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Ah... Perhaps it was fate that I had fallen\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "ill here... for it allowed me to meet you.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Yes, it must be... It was destiny that the two\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "of us were able to find each other here.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Seems like an anemic noble boy or something.\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "How can he say such embarrassing crap like\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "that with a straight face?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Man, this is awful. What kind of woman would\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "ever fall for these ridiculous pick-up lines...?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "...Wait a minute. Why is Atuy blushing like that?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "...Don't tell me she goes for pretentious guys\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "like him?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Uh... Erm, well, to each their own, as they say.\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "We don't have the right to judge others.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "...That is correct.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Eh, guess you're right.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Well, I'm getting hungry. Let's get moving.\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Once patrol's done, we should get some dinner.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "I begin walking away, but the other three remain\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "still, continuing to watch Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "What's the matter?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Well, as a friend, I feel it's my responsibility\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "to see this through to the end.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Yes. It is our duty.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Um, I... I think so... as well...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Are you guys serious...?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Is your house this way?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Yes. It is not far from here.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Atuy keeps supporting the man as the two of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "make their way down the road.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "...And a ways behind them, the girls shuffle\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "along, paragons of stealth.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "You know...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Shh... They'll notice us.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Why are we even doing this...?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Kuon and the others seem awfully interested\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "in this, but their faces are all pretty serious.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "It doesn't look like they're doing this just\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "for kicks. Guess they're all worried about Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "That said...",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "After getting to know Atuy, there's some things\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "I've come to realize.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "She may seem carefree and air-headed, but like\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Kuon, she's, uh... Nope. Not going to think\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "about it.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "...Suffice it to say, I highly doubt a skinny\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "guy like that could do anything to Atuy...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Oh... beautiful... flatter me...",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Of... not... your... know no bounds...",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "We catch bits and pieces of their conversation\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "at our distance. The man's spouting more\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "sweet nothings.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Is he really that sick? He sure talks a lot\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "for how he was acting before. It seems weird...\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Wait a minute. Is that why Kuon's...?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "As I think, Atuy turns to the right, and stops\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "in front of a vast mansion.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "This is my manor. Thank you so much for\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "walking me here, Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "It's only natural to help out if you see\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "someone in trouble!",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "But not many take such ideology beyond empty\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "words. Truly, you must have a kind heart indeed.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Attendant-like man",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Young Master, welcome home.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Yes, I have just now returned.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Attendant-like man",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Oh? And who might this be?",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "She helped me when I suffered an attack in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "market. I owe her my life. Please treat her\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "with the utmost respect.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Miss Atuy, if you don't mind, would you care\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "to stop in? I dearly wish to convey my full\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "thanks.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Oh, no, I really ought to be going now.\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Please don't mind me.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "I see. Well then, Atuy?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "The man takes Atuy's hand in his.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Wh, ah, yes!?",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Would you meet with me again soon?\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "I believe destiny brought us to each other.\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Fate cannot be denied.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Or am I... being a bother to you?",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "N-No, of course not!",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Then...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Mhm...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Well, if you insist so much, I'll be happy\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "to oblige.",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "Sick man",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Ah, what joy you have given humble Chalafun!\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "I have not felt such happiness in years.\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "May I ask where I can find you?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I'm staying over at a place called the Hakurokaku\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "on the outskirts of the capital.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Ah, I know of it. If it allows me to see you\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "again, I will happily visit. Until then...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Oh, uh, yes. I'll... be waiting.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Atuy...",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "...Something is not right here.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "If memory serves me correctly, this manor is\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "currently listed as vacant.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Nekone looks at the other two with a puzzled\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "expression.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "...I'd like you to elaborate a bit, I think.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "The other day, my dear brother received orders\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "to conduct a census survey of this area.",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "At that time, this manor was completely empty.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Um, Miss Atuy is heading this way...",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "We quickly hide in the shadows as Atuy walks\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "towards our direction.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Nekone, what are the chances that someone moved in\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "between that survey and now?",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "It was mere days ago, so I believe it incredibly\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "unlikely.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Which means those people over there are most\\n",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "likely up to no good, I'd assume.",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Hold it, Kuon. Where do you think you're going?",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "I was considering beating the truth out of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "right now, actually.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Or are you going to try to stop me?",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Holy crap, what!? Yeesh, she's terrifying when\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "she gets like this. I know how you feel, but...",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "You need to calm down, Kuon. It's not like you\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "to charge in blindly.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "We still don't know who these guys are.\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "For stuff like this, we need more information\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "first.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "It's hard to remember because of how she acts,\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "but Atuy is the daughter of a fancy noble family.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "I don't know if we should just crash in before\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "finding out WHY these guys are after her.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Anyway, I just think we should find out more first.\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Investigate the mansion, tail them, all that.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "...You might be right, I think.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Whew, looks like she's calmed down a bit...",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Let's split up for now. Nekone, you know tons\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "about the capital--you and Kuon scout the area.",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Rulutieh and I will watch the manor from here.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "As the sun sets, and lights glow within houses\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "across the city, the young man and the valet\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "emerge.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Kuon and Nekone aren't back yet... Guess there's\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "nothing for it. We'd better follow them.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Rulutieh and I tail the two until they go into\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "a pub on the city's outskirts.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "This pub seems a little shady for some rich boy\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "to be visiting...",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "I'll pretend to be a customer and head in.\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "Rulutieh, I want you to head back to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Hakurokaku.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Um, may I... not accompany you... inside,\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Sir Haku?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "I know she wants to help Atuy, but she'll stick\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "out like a sore thumb in a hole-in-the-wall place\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "like this...",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Well, if I go in a place like this with a girl,\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "we might get unwanted attention. It sucks, but...",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Oh... I'm sorry. I suppose that was a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "selfish of me... Please, be careful...",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Rulutieh smiles sadly, but she quickly hides it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "murmuring only a word of caution for me.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "It'll be a walk in the park. All I have to do is\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "buy a drink and listen in. Nothing to worry about.",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Yes, but still... Please, be careful...",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "The \"young master\" seems to have joined a bunch of\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "ruffians. They sit in the back, ordering drinks.",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "So, how'd it go, boss?",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Heh, easy. She melted like butter. Fell for it\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "immediately, she did.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "The slim man laughs crudely, his tone confident.\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "He explains what happened to his apparent\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "companions.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "And so, off comes his pretty little mask.\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Just like that...",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "...So I even got her to promise to meet up with\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "me again.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Attendant",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "So wha'bout this girl? Think we'll be able to\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "squeeze any cash outta her?",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "And of course, that one's no valet.",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Yeah. She's dressed fancy, and if she's staying\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "at the Hakurokaku, she must be loaded, right?",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Must be from some rich family from the boonies.\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "Who else talks in that hick Miyako dialect\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "these days?",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Heheheh, seriously. Well, that just means she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "gonna be all the easier to rope in.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Attendant",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "So what happens next?",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Our strategy all comes down to whatever they're\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "planning. Go on, let's hear it all.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Biggest catch we've ever had. With all that cash,\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "I'll marry in and live like a king for years.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "Means we'll be able to lay low for a while,\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "then.",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "True. We've been conning people left and right\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "lately. The guards are starting to get antsy.",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "All right. Next time, you guys ambush her.\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "I'll jump in, save her, and she'll fall all\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "over me.",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "I mean, this sickly little noble's riskin' his\\n",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "life for her. What lady could resist?",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Attendant",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "Man, you've never been sick a day in your life,\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "and you still look like a frail little rich boy.",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "That's the only reason this shit keeps working\\n",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "so well. Thank your lucky stars I'm such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "pretty-boy.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "Yeah, sure. Just don't forget we've been\\n",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "handling the dirty work.",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "'Course I won't. Once I'm married and everything,\\n",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "you lads'll get your share.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "Attendant",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "Glad to hear it. That cash we got from selling\\n",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "off the last girl is starting to run out.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "So they've gotten to others before...",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "I take a swig of the drink--predictably, it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "awful--and then leave my money on the table.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Chalafun",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "Heh, these girls fall for this shit every time.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "Gahahahaha! You got that right!",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "Glad Kuon wasn't here this time.",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "Just remembering her expression earlier is\\n",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "already giving me the heebie-jeebies.",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "You should all be thankful she's not here.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "I leave behind the pub and the men's crude\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "laughter as I make my way out.",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "Doesn't seem like they were specifically\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "targeting Atuy...",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "Well that makes my job a little easier.\\n",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "Now, how to explain all this to Kuon and\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "the others?",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "Makes me feel like I'm siccing a crazed tiger\\n",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "on someone...",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Still, they're the ones who trod on its tail.\\n",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Everyone gets what's coming to them.",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "...Problem is, I need to figure out how to\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "explain this to Atuy.",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "Hm... Well... Guess I'll just let things play out.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "It'll all work out... probably.",
+   "pt": ""
+  }
+ ]
+}

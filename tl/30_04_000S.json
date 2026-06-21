@@ -1,0 +1,900 @@
+{
+ "file": "30_04_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "No sooner than the ship arrives in port do we\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "set out for the imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Our carriage barrels down the road, stopping\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "for nothing.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "The atmosphere isn't nearly as cheerful as when\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "we set out. Far fewer words are exchanged.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Well, we've made our way back.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "It feels like so long since we left...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Indeed. Finally, we're home...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Oh, I'm so hungry. I can't wait to eat skewers\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "again...",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Rulutieh's expression only grows gloomier the\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "closer we get to the city.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Kuon tries her best to cheer her up, but it\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "doesn't seem to be having terribly much effect.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Kuon glances back at me, hoping I might be able\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "to help somehow, but...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Sorry. I've got too much on my mind to sort out\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "right now.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Hm? Stop the carriage.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Aren't those Raiko and Dekopompo's soldiers?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "They left a lot earlier than we did.\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Why are they still outside the city?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Any particular reason the gate would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "closed...?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "It would appear they've been barred from\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "entering. Hm...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "The soldiers are being kept out? That seems\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "strange... Just what is happening in there?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Nosuri, Ougi, do you mind?",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Yes, it's worth investigating.\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "With me, Ougi.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Yes, dear sister.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "*Whistle*",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "They just... ran up the walls. Impressive.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "You seem cautious.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Yeah, well. I've just got a bad feeling about\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "this.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "...That's the only reason?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "You're a bad liar, Haku. I don't know what\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "you're hiding, but it's obvious something's\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "on your mind.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Uh huh?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "I... would like it if you'd explain it all\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "to me...eventually.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "I will. Someday. I promise.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "All right. I'll be waiting.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Thanks, Kuon. I promise I'll explain everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "to you, some day...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Sorry we took so long.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Worst news first, I suppose... The Mikado has\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "indeed passed on.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Nngh.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "The city is in mourning, and the Pillars' armies\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "are being barred from entry for the duration.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Now, I'd like to preface the following by\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "saying it's merely conjecture substantiated\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "by rumor--",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "My sources can only give me unreliable\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "information, but it seems the court is in\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "chaos.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Stop talking in circles and give it to us\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "straight.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Very well. In small words, then.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "The popular rumor is that Oshtor killed the\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Mikado.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Oshtor... assassinated the Mikado? Killed my\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "brother?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Impossible...",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Utterly ridiculous!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "My dear brother... even were the heavens to\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "crumble upon the earth, he'd NEVER betray the\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Mikado!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "That's not all. They also claim he made an\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "attempt on the princess's life.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Mercifully, Her Highness survived, but lies in\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "critical condition.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "There must be some kind of mistake!\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "He would NEVER--",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Nekone...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "H-He would... He'd never d-do such a horrible\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "thing...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "It's all right. Everyone here trusts in Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Please don't cry. OK?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Sniff...\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "OK.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "So, where is Oshtor right now?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Oh, right. He's... been arrested.\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "They're holding him in custody.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "There was another name, as well. The high\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "priestess, Lady Honoka, is accused of being\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "a conspirator.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "She was the one to actually convey the poison\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "to the Mikado via his food... or so the rumors\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "state.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Honoka killed my brother? No, that's...\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "That's just ridiculous.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Someone is definitely trying to frame her and\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Oshtor. This whole thing reeks of foul play.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Haku, what exactly are you thinking right now?",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "There aren't many who know we're Oshtor's\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "agents...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "But that doesn't mean there's no one in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "city who knows.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Worst-case scenario, I imagine we're all wanted\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "criminals.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Yeah. We can't afford to walk around in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "open. We should take care to hide our faces,\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "if we can.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "We do our best to disguise ourselves with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "supplies we have on hand.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "That being said, \"the supplies we have on\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "hand\" are scarves to hide our faces. It's more\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "of a costume.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Better than nothing, I suppose.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "The primary gates have been sealed off, but the\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "western gate remains open to allow passage to\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "merchants.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I submit we pose as merchants in order to pass\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "through.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Yeah...",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "...Phew. Looks like we managed it, somehow.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "They let us through a lot more easily than I\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "thought. There wasn't even really an inspection.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Yeah, I noticed that, too. Maybe we're being a\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "little too--No, we shouldn't let our guard down.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Considering what might lie in store for us, it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "better to be cautious than sloppy, I think.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Hey, aren't any of you hungry?\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Where'd all the vendors go...?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Man, she's right. The streets are dead. You\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "weren't kidding about the capital going into\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "mourning.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Is that the reason? I've never seen the city so\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "quiet...",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "There are people on the streets, but they all\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "walk in silence, keeping quietly to themselves.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "I... never realized how enormous this\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "thoroughfare was, before...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "How could this be...? Not only has our liege\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "left us, but the imperial princess in mortal\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "danger...",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "What will become of Yamato?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "The mood's tense. I guess I can't blame them.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "How am I supposed to do any trade with the city\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "like this?",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "One bad thing after another...\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "It's like some kind of curse.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Townsfolk",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "I hope this is the end of the bad news...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Eavesdropping on the conversations of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "cityfolk, everyone seems overwhelmingly gloomy.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "What do we do now?",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "We've no reason to tarry here. We should avoid\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "attracting attention in the street like this.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "You're right. Let's make for the Hakurokaku for\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "the time being.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Taking care not to draw too much attention to\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "ourselves, we head for the Hakurokaku Inn.",
+   "pt": ""
+  }
+ ]
+}

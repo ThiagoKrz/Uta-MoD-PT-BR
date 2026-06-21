@@ -1,0 +1,825 @@
+{
+ "file": "18_05_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Urk... This... this isn't good...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Satisfied? Come on. We're going back.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "No, no, NO! I will stay here until my Oshtor\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "comes for me!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "You little brat. I told you, Oshtor doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "know a thing about any of this.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "He'll come! Oshtor will come! He'll save me!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "I know how she feels. That princess really is\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "just a girl head-over-heels...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "This entire affair is becoming a tiresome farce.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "...Something has been bothering me for some\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "time, now. This Oshtor you keep mentioning...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I have returned, my sister.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "You're late, Ougi. What kept you?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "I made a small detour. This whole ordeal would\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "be pointless without its star, wouldn't you\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "agree?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Just as planned, he is presently on his way here.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "WHAT!?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "You speak true? Oshtor is coming!?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "I see. Chin up, men! We just have to hang in\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "there a little longer until the princess's love\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "arrives!",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Heh, that's right. A good woman always fulfills\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "her promises!",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Now hold on a minute! You--What do you mean, you\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "informed Oshtor? What the hell were you\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "thinking!?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Do you understand what's going to happen now\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "that he knows?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I haven't the slightest idea.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "This guy's out of his damn mind. Of course\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "he knows.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "If this blows up any further, it's not just\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "going to be disastrous for us, but for these\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "bandits too.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Ah, it seems he's arrived.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Wha--Wh-Wh-Wh--!?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Ah, Oshtor! Oshtor! Over here! Your Anju\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "awaits you right here!",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "It... can't be. Osh...tor...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Indeed! My most loyal retainer, Oshtor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Imperial Guard of the Right!",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Regardless of how loyal he is to you, he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "definitely not YOUR retainer...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Oshtor... loyal retainer... Anju...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Anju... the princess?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "I-It can't--You CAN'T be...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "I cannot be what?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Pardon me for asking, but... could you be Anju,\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "the imperial princess?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Hm? Ah, indeed. I am the Divine Scion Anju,\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "heiress to the Mikado and future ruler\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "of all Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Have I not mentioned this?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I-I hadn't heard it spoken of even once!\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Please, Your Highness, f-forgive any disrespect\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "I may ha--",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Bah, worry not over such trivial things.\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "We are friends, are we not?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Th-Thank you... Such words are wasted on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "likes of me!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Look to your role, now. Oshtor is here.\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "I am counting upon you, Nosuri.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Huh? Counting on... me?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Of course. Do you not remember? You shall play\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "the part of the villain and face off against\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "him.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "You mean... fight... Oshtor?",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Yes, just so!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "I-It would appear he's brought his subordinates\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "with him... All of them, in fact...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Good! Now you shall be evenly matched.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Um... but... I...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "I pity you...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Well. Now that Her Highness's escort has arrived\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "to pick her up, we'd best be on our way.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Shall we be off, my sister?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Wh-What...?",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "I've secured our escape. Now that the man she\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "loves is here, it behooves us not to interfere,\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "hm?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Y--Yes, of course. You're right. We should get\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "out of her way at once...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "We shall take our leave immediately. Farewell!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Wh--Where are you going!? You have to challenge\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Oshtor to a fateful duel for my hand!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "I fail to comprehend. Why were they so desperate\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "to leave...? {W480}Ah, but now it matters not.\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Princess Anju...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "You've done well to fly to my rescue, Oshtor!\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Truly, you are my most devoted retainer.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Is something the matter? Why are you so quiet?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "I am sorry. If not for my own negligence, your\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "judgement would never have become so clouded...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Do not be so serious. See? No harm has come to\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "me. Nary a scratch.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Were it not for these people who came to your\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "aid, who knows what might have happened to\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "you...?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "For the princess to be so easily abducted is a\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "product of my own inattention, punishable by\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "death.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Wh-What are you talking about?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "I accept full responsibility for this lapse,\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "and hereby resign from my post. I... apologize.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "W-Wait--No, I cannot allow that!",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "This evening was my fault alone. I-I won't do\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "anything of this sort again. Please!",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "What am I to tell Father, if I am to lose our\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "most devoted retainer to a childish prank?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Please, I beg of you. P-Please remain at my\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "side and aid me.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Looks like she's finally starting to grasp the\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "gravity of her actions...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "She may go overboard way too much, but at least\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "she knows when to say sorry. I can respect that,\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "a bit.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Your Highness... Please, no more tears.\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Raise your head.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "I thank you for your kindness in allowing me\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "another chance despite this grave blunder\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "I have made.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I, Oshtor, hereby swear that I shall continue\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "to uphold the peace of Yamato for you.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "S-So you will not resign? Oh, Oshtor, I've\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "never been so relieved...!",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Man. Everything seems to have worked out in\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "the end, but God...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Ah, one thing I neglected to mention.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Bwuh--You're still here!? Aren't you supposed\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "to, y'know, be making your timely escape?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Yes, but I thought of something I felt it\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "important to mention.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Your Highness, I took the liberty of informing\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "your guardian of the evening's events on my\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "\"detour.\"",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "...My guardian?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Indeed. If you'll excuse me, she appears to have\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "arrived just now.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "AAAAACK!!",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "And just where do you think you're going,\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Your Highness?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "I seem to recall advising you not to follow\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "through with this foolish idea.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "I believe some punishment is in order for\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "causing such a disturbance, wouldn't you\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "agree?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "No, please, anything but--",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "NOOOOO!!",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Cover your ears, everyone.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Wait, why exactly do we need to cover our...?",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "S-Stop! Desist! I-I'll apologize, so--",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "AAAAAAAGH!!",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "I am sorry! I'm sorry! I'M SORRY!",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Ow! Ow! OOOWWOWOW OW OW!",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "We all share a look, then cover our ears in\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "unison.",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,805 @@
+{
+ "file": "23_15_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Zzz... zzz...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Look at Nekone. She must be tired.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Thanks for letting her ride with you, Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Oh, it's no problem at all... Cocopo seems\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "happy to have her along.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "♪~",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Zzz... zzz...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "We should be there soon. The fortress is right\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "over this ridge.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Hee. Nekone's a real cutie when she's asleep,\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "huh, Kiwru? You keep stealing little glances\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "at her.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Huh!? A-Ah, well--",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Zzz...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "The sun's getting awfully low...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Yeah. Hope Munechika made it back all right.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "That man--Kurou, was it? His parting words\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "were... perturbing, wouldn't you agree?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Yeah. He mentioned something about being\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "\"too late\" for something.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "...He did.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Kurou, huh.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "He was calling Kuon \"my lady\" like he was\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "pretty familiar with her...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "What's his relationship with Kuon, anyway?\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Who exactly... IS Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "I'm burning to know, but now doesn't feel like\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "the time to ask.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "The others are probably thinking the same\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "thing, but nobody gives voice to the uneasy\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "thoughts.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Hey, boss. Isn't the fortress looking a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "weird to you?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "What?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Oh, dear. It's awfully quiet. And there's no...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "No fires, yeah. Night's falling, but I don't see\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "so much as a torch.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "We should hurry. I've got a bad feeling about\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "this. Nosuri, Ougi, could you scope it out?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Understood. Ougi, with me. Let's see what's up\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "ahead.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Right behind you.",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "...Completely empty?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "What the hell is going on? Why'd they abandon\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "the fortress?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "We searched it front and back, Haku.\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "The place is empty.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "All the footmen's tents, as well.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Hey, did the enemy get here first?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "I don't think so. There are no signs of a struggle.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Could it be they abandoned the tower?\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Sounded the retreat for some reason?",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Th-Then... did they... leave us behind?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Quite possible, but this is far too sudden to\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "be an organized retreat.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Uruuru, Saraana. Can you sense anything?",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "...Something nearing.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Somebody appears to be heading our way.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Is that you, Lord Haku?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Munechika--",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Lord Haku, all of you... I am glad to see you\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "safe.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "And you as well... We were quite worried about\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "you.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "You look like you've been through a tough fight.\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Seems like you pulled through somehow, though.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "...Yes, somehow.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "You did good. Our plan wouldn't have succeeded\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "if not for your diversion.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "It just gladdens me to see you unharmed.\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Unfortunately, we cannot continue this war\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "any longer.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Something happened, I'm guessing?\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Could Benawi have...?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Munechika, why isn't anyone here?\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Where are the other generals, the soldiers?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Lady Munechika...?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "We've received word from the mainland.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Ah... A-Are you all right? You look pale...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "My liege... has passed from this world.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Passed...?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "My brother... The Mikado is... dead?",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Th-That... No, that can't be. This is some kind\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "of joke, right?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "I... see...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "No, that can't... The Mikado, he can't just...",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "That's... That's impossible. The Mikado cannot...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "There's no way the Mikado could be gone!\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "That's not true!",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Sh-She's right. There must be some mistake.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "My liege is akin to a god...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "He... He looked just fine last time I saw him.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "And you got this from a reliable source? This\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "ain't the time for miscommunication.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Yeah, that's right...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "It's also possible it's deliberate false\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "information. We've been cut off from\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "communications until now.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "No. The message came through Lord Raiko's\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "personal network. There's no mistaking it.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I hardly want to believe such a thing, but it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "the indisputable truth.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "It... It cannot be.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Rulutieh!?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Rulutieh sways, then crumples to the ground,\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "fainting. I barely manage to catch her in time.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Lords Raiko and Dekopompo have withdrawn with\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "their troops. Of the Pillars, only I remain\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "So you've been waiting for us this entire time.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Well, I could hardly leave you behind.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "...Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "I am merely fulfilling my duties. All that\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "remains is for you to be gone from this place.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Huh? O-Oh... Yeah, right.",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Our priority right now is to get back to Yamato.\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "We can figure out how to address this from\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "there.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Everyone. We're heading back immediately.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "All right, all of you. Up on your feet. You can\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "mourn later. Mopin' won't fix anything right\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "now.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Miss Munechika, you should come with...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "I cannot. I will remain here and waylay the\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "enemy as best I'm able.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "...Munechika?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "They'll have already discerned that we've\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "abandoned the field.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Someone must remain behind to hold them at bay,\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "else they'll run our troops down and slaughter\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "them.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "I am the Guardian. My duty to my liege is to\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "protect.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Miss Munechika...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Go now. And do not worry--I hardly intend to\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "forfeit my life to these men.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Understood. We'll be looking forward to your\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "return.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "C'mon, let's go. All of you. Now.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "...Very well.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Nekone, can you stand?",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Here, take my hand.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "I-I am capable on my own.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Rulie? You OK, darling?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Yes... Thank you for you concern.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "All right. Let's organize our stuff and get out\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "of here.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "...Please stay safe, Miss Munechika.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Worry not. We'll meet again.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "I look forward to seeing you at the Hakurokaku.",
+   "pt": ""
+  }
+ ]
+}

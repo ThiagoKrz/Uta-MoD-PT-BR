@@ -1,0 +1,785 @@
+{
+ "file": "30_02_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Wh-What is the meaning of this!?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Spittle flies from Dekopompo's mouth as he\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "rages.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Raiko, much calmer than his fellow Pillar,\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "surveys his surroundings with a furrowed brow.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Their combined forces beat a hasty retreat to\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "the capital upon the news of the Mikado's\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "death...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "I DEMAND to know what's going on here!\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Our liege is DEAD, and we're barred from\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "entering the city!?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I'll have none of this! Where are the guards!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "I am Dekopompo of the Eight bloody Pillar\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "GENERALS!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Dekopompo barks at the guard post atop the\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "high gates, but no answer comes.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "ANSWER! I'll break these wretched gates down\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "MYSELF if I have to!",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Are you going to let him carry on like that?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "At this rate, he could well follow through on\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "his threats and order an assault on the gates.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Hah, as if that would accomplish anything.\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Even as one, our armies would not budge the\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "imperial gate.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "And such an order would be grounds for treason.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Truth be told, it would do my heart good to see\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "this odious cur removed from my sight.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "That--",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "RAIKO! How can you be so calm at a time like\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "this!?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Dekopompo turns his fury on Raiko, spitting and\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "flailing, but Raiko continues ignoring him.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Any news from the Tiriryarai?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "?",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "Hmph. Finally, some movement.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "NYEH!?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Beside the gates, a much smaller passage opens,\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "and through it steps--",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Woshis...?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Woshis. What exactly is happening here?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "As the two generals look upon him, demanding\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "answers, Woshis speaks with a grave expression.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "My apologies for keeping the two of you waiting.\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Our liege's death has thrown the court into\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "chaos.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "I don't want your excuses!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Dekopompo barks sharply at Woshis, his entire\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "head reddening to the point of threatening\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "to steam.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "What is the meaning of this!? The Mikado is\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "DEAD. It is our duty as PILLARS to stand firmly\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "inside th--",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Woshis quietly cuts Dekopompo off with a curt\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "shake of his head.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "I'm afraid I cannot permit that. The gates are\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "to remain closed so none may enter--nor exit.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "It is the command of Her Highness that the\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "capital mourns in silence and isolation.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Nyeh!?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "This is preposterous! What purpose do the Eight\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Pillars serve if we cannot enter OUR OWN CITY?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "I advise you watch your tongue, Lord Dekopompo.\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "This order comes directly from the princess.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Or perhaps you wish to draw your blade against\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "her and seize power while the empire is in\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "disarray?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Gah, I-I would never--That's a BASELESS\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "accusation, you...",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Dekopompo immediately becomes flustered at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "insinuation of treason.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Her Highness is the blood of the Mikado, born\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "and bred to rule. Her word is absolute.\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "However...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Her Highness is still naught but a young girl.\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "I highly doubt she's in any state to give\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "orders.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Therefore, I can only assume she's been advised--\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "or worse, coerced into making this decree.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Raiko steps forward, putting himself\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "face-to-face with Woshis.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Lord Woshis, thank you for conveying\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Her Highness' will to me.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "However, we are generals sworn to protect our\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "princess. Will you not let us pass, if not our\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "armies?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "I should like to see her in person and express\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "my condolences.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "At Raiko's words, Woshis nods.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "I understand this, Lord Raiko.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "However, I have not the authority to overturn\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "a direct order from the imperial princess.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "I shall have to express your wish to Her Highness\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "and return to you. Please, I ask for your\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "patience.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Hyargh!? We have no time for such things!\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "I will ask Her Highness in person about this!",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Dekopompo angrily storms toward the gates...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "...only for Woshis to efficiently and calmly\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "block his path.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "I would advise against that.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "HNENGH!?",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Have you not eyes to see?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Dekopompo follows Woshis' gaze up the wall,\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "then freezes.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Raiko also looks up at the parapet, clenching\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "his teeth tensely.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "So, this is HIS doing?",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Atop the walls, soldiers stand at the ready with\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "arrows nocked and bowstrings drawn, aiming\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "downward.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "That armor... That's Vurai's livery. What sort\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "of bluff is he playing at, threatening us so...?",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "No. Calculated posturing is beyond him.\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "He must truly believe he can stand against us\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "all, even Woshis.",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Raiko quickly glances toward Woshis.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "If you disobey an imperial command, I will have\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "no choice but to find you both guilty of high\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "treason.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "So, how you will choose?",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Y-You...!",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I see. He earned the princess' trust while we\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "all played at war, and now he stages a coup...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "When those gates open, the dust will have\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "settled. A man unhappy in peacetime WOULD\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "contrive this.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Who knows? I certainly can't speak to any such\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "plot.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "But I will say this: absolute rule--even by a\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "god--stifles. A vessel under pressure is bound\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "to burst.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Within the next few years, perhaps even months,\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "this empire will fracture. Yamato is doombound.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "And you think Vurai is the man to place your\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "faith in, to prevent that?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Even an overflowing vessel is preferable to a\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "shattered one.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "So, you've accepted a passive role and decided\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "to wait out the storm.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "I wish merely to spare my countrymen the horrors\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "of war. I advise you pursue a similar path.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "The transition should not take long.\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Of this I am certain.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Woshis bows deeply, then retreats behind the\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "gates via the small passage he emerged from.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Vurai... You've surely done it now.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "And here I thought to accelerate my own plans.\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "You've beaten me to the punch.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "But do not think that I, Raiko, will take this\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "lying down...",
+   "pt": ""
+  }
+ ]
+}

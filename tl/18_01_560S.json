@@ -1,0 +1,2775 @@
+{
+ "file": "18_01_560S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Uuaahh... so sleepy...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Kuon found me napping when I was supposed to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "doing accounting work, so she sent me on\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "errands.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Rulutieh is sewing and the others are all busy,\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "so I'm the only one available to go out...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "I was under the impression Kiwru is supposed\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "to do these random errands. Why is it always\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "me?",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "And Atuy tottered off on her own, claiming to\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "be patrolling the city, of course.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Urf. I'm pretty sure that's everything taken\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "care of...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "As I walk, I double-check the list of tasks\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Kuon gave me.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Yeah, looks good.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "This took a lot longer than I thought.\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Better head back.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Don't want Kuon to think I'm slacking off, or\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "else she'll cut my allowance again...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I can't really talk back when I owe her so\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "much, but man, who does she think she is,\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "my mother?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Halfway back to the Hakurokaku Inn, I stop as\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "a tantalizing smell steals across my nose...",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "This fragrant smell of sauce...\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "It must be from a kokoromo skewer.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Kokoromo dishes use the meat of a packbeast\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "that's usually slaughtered for fur and bone.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "It has a pungent scent and tends to be sinewy,\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "but when prepared well, it's a flavorful meal.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "*Grrmbl*...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "The smell the cooking skewers give off is\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "almost criminally tempting.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "I take out my wallet and check it carefully...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "I should have enough for a skewer or two.\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "It'll be a while until dinner, so a snack is\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "in order...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Man's voice",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Look, missy, that ain't gonna fly with me.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "As I follow my nose to the stall, an agitated,\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "confused voice fades into my hearing.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "What, pray tell, will not fly?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Eh?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Man's voice",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Give it a rest, already! I'm a busy man,\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "y'know!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Ah, in that case, pay me no mind. You may\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "continue your work uninterrupted.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "It is, after all, my duty as a ruler to mind\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "the will and comfort of my people.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Man's voice",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Look, missy, will you quit spouting nonsense\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "and pay up for what you've eaten already?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "It is you who spouts nonsense, sir. What is\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "this \"pay up\" you speak of?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Man's voice",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "You ate my skewers, yeah? A whole damn bunch\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "of 'em?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Indeed. I must say, your flavoring techniques\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "are crude, but it was a satisfying meal.\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "My compliments.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Man's voice",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "So now comes the part where you pay for what\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "you ate.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "...Pay?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Man's voice",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Aaaargh! Would somebody please do something\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "about this?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "The deeper voice must be the meat vendor.\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "And I have a sinking feeling I know the other\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "one...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "I really want to know what the hell she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "doing here. I've got a bad feeling about this...",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "...I'm gonna pretend I didn't hear anything.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "I better get away from here before she ropes\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "me into--",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Hm? Ah, you there.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Crap, she noticed...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Oshtor's servant boy, aren't you?\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Well met.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "What exactly are you doing here?\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "And hey, wh-who are you calling \"servant boy!?\"",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Your name was... Saku? Or was it Deku?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "It's Haku.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Ah, yes. Yaku.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "I said Haku!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Hey, you. You know this girl?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Huh? I-I--in the technical sense, I guess, sure--",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Then knock some sense into her!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "This girl's eaten a whole mess of skewers and\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "she's tryin' to get outta paying for 'em.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "I'm runnin' a business, here! I can't go\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "giving out free meals. I gotta eat too,\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "you know.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "I look at Anju's feet to find an astronomical\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "number of skewers scattered on the cobbles.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Just how much DID she eat...?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Hey.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "What is it?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Those skewers on the ground. Are those all from\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "what you ate?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Indeed. I was finally able to escape my\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "chambers again, so I decided to wander the\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "capital.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "And as I walked past this place, I found myself\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "enchanted by these skewers' arresting\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "fragrance.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "I could hardly help myself when this kind vendor\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "presented me with what he was cooking, you see.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "It would have been rude to reject such an offer,\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "and now he refuses to cease talking about\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "\"paying.\"",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Is this true?",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Well, she kept lookin' over, yeah?\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "So I asked her if she'd like one.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "She ate the thing in an instant and demanded\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "more.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "I asked if she could pay, and she said not to\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "worry...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "And then the moment she's done, she says she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "got no idea what I'm talkin' about. You get me?",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "All right, I think I understand what's going\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "on here.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Hey, Anju. Do you know what money is?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "No, what is that?",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Ever hear the words, uh.\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "\"Accounting?\" Or \"payment?\"",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Your speech is foreign to me. For your sake,\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "I hope you aren't trying to make a fool of me...",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Looks like this princess is so secluded and of\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "such high station, nobody's told her how money\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "works.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Well, you see...",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "With that in mind, I begin to explain to her\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "the concept of paying for goods and services.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "I see. So this man is requesting a reward for\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "entertaining me, is he?",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "That's not quite--you know what?\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Yes. Yes, that's exactly what he's asking for.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Hm. I suppose I understand, but ordinarily I\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "only reward those of the highest distinction...",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Ah, no matter. It is quite true that you've\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "entertained me, sir. I'll consider this an\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "exception.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Anju reaches into her pockets to withdraw\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "something...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Whoa...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "She holds up a glittering gold necklace,\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "studded with gems. Even a layman can tell\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "its value...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Hm, this should do.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Why are you just standing there? I cannot\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "present you with your reward if you do not\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "kneel.",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Wh--I-I can't accept something like that!",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Yeah, thought so.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Even at a glance, I can tell it's artisanal\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "work. It'd fetch an extremely high price.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "No matter how many skewers you scarf down,\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "it'd never match the amount of money this is\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "worth.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "And to accept it as payment for such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "mundane service...?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Anyone would be looking for the catch.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "It's not difficult to imagine heads literally\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "rolling over this necklace, if it's the real\\n",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "deal.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Only someone with a lot of guts or a complete\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "lack of sense would accept, in this vendor's\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "position.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "He seems to realize as much, sizing up the\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "unusual girl in front of him...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "He leans toward me and whispers quietly.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Hey, buddy. You said you know this girl?\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Who exactly is she?",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "No idea. Probably some rich family's kid.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Whatever. How much you got on you?",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Huh? I don't have nearly enough to pay for what\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "she--HEY!?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "I pull out my wallet to check, and the vendor\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "immediately snatches it and helps himself to\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "its contents.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "One, two, three... eh, not exactly enough,\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "but it'll do. Pleasure doin' business with you.",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "He shoves my wallet back into my hands, empty.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Hold on just a minute--",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Come on over, folks! Step right up for cheap,\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "delicious kokoromo!",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "The vendor pretends not to hear me, going back\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "to shouting at potential customers passing by.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Damn it all! My allowance... How did it come\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "to this?",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Well, where are we going next?",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "WE'RE not going anywhere. I'M going home--\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "and why are you still following me!?",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "I have arrived at the conclusion that your\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "company provides great amusement to me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "of course.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Now that you've mentioned it, visiting your\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "\"base\" may produce more of those delicious\\n",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "snacks...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Seems you've already forgotten what happened\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "to you there last time.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Ah, but now I'm reminded. Those delicacies\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "I sampled on my previous visit, what are they\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "called?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "I had never eaten, nor even laid eyes upon\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "such magnificent food before.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "I attempted to describe them to my cook, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "she assured me no such things exist!\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Preposterous.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Oh, that stuff was a recreation of something I...\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "sort of remember?",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "I'm pretty sure it can't be found in this\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "country, anyway. I wouldn't blame your cook.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Ah, is that so? I'm relieved to hear it.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Relieved?",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "The imperial cook is considered the greatest\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "paragon of her craft in all Yamato, you see.",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "That there might have been a dish she knew\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "nothing of came as quite a shock to her.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Apparently she felt so ashamed, she offered to\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "take her own life to reclaim her honor.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "I managed to convince her otherwise, but it\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "continues to perturb her daily.",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Wh--Yikes. Holy shit.",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "In any event, I have a wonderful proposal for\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "you. You shall guide me around the capital\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "this eve!",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "What? No. I'm going home, and so are you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "understand?",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "I go through all the trouble of escaping the\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "palace, and you would send me back? How\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "heartless.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Look, consider your own position. Do you have\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "any idea how much trouble you're causing right\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "now?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "I admit you have a point, but I remind you:\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "I am the heir to the Mikado, and will one day\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "inherit.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "If I am to rule with any kind of wisdom, I must\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "observe my people living their lives firsthand.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "That is why I venture out into the city.\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "To witness for myself the people I must\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "one day govern.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "I see. So you're actually thinking of Yamato's\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "people...",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Of course. What kind of fool do you take me\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "for?",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "You expect me to buy that story? It's obvious\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "you just want to sneak out and have some fun.",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "You DARE level such false accusations at me!?",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Yeah, I figured.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Y-You have no proof of such wild--",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Why don't you try looking at me? That's a habit\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "you'll have to fix if you want me to buy your\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "lie.",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "I AM looking at you. Wh-What habit is this you\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "speak of?",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "She's still playing dumb after all this?",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "M-More importantly, you will obey at once!\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Guide me around the capital. The princess\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "commands it.",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "Hold on a minu--bwuh!",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "How is she this strong? I can't stop her--",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "*Drag, drag*...",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "L-Let go of me! I said let go--",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "*Drag, drag*...",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Tell me, what is that there? What is its\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "purpose?",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Why does it always end up like this...",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "That? Oh, that's a show-tent.",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "A show-tent?",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "You've never heard of them? They're public\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "places for people to perform.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "I see. Similar to the Imperial Theater.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "They do occasionally put on plays, yes, but...\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "it looks like today they're showing off a rare\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "animal.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Oh? My interest is piqued. Let us enter.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Not happening.",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "Why is that!?",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "My wallet's completely empty. I can't pay for\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "it. Remember my explanation about payment?",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "Tch. Would this not suffice?",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "Anju produces the necklace again.",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "No, not that, please.",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "Ah, what a lively place THIS is!\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "So many different kinds of fruits, sweets...",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "This is the place that keeps the capital's\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "kitchens full, basically.",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "I would expect no less from Yamato. This is\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "unequivocally the best selection in the world.",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "Anju makes the proclamation proudly and\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "excitedly as she looks around.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "She sniffs the air as though picking out a\\n",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "particular scent, then turns in one direction...",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "*Sizzle, sizzle*...",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "You've got to be kidding. She just ate a ton.",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "Ah, it seems they rotate the meat as they roast\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "it, there.",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "Yeah, seems like it.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "Damn, but that smells good. Now I'M starting\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "to get hungry.",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "Its scent differs from the skewers I sampled\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "previously...",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "Seems like it.",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "So it is different from the dish called\\n",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "kokoromo?",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "With that, you shave off the meat that's cooked\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "and wrap it in amam. It's pretty common around\\n",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "What are you talking about? I've never seen\\n",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "such a dish. It's eaten directly from one's\\n",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "hands, I see?",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "She's never seen it before? Are the meals\\n",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "prepared for the court so different from\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "commoners' food?",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "And what of that one? The one adjacent to it?",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "That's cooked karakatsua. It's cooked whole.\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "I doubt it's really up to your refined tastes...",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "*Grumble, grumble*...",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Would you--",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "No money, remember? I'm completely broke.",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "Would you quit flashing that thing?",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "And so, Anju drags me all around the capital...",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "At long last, we reach the edge of the capital--\\n",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "the city gates. The sunset has turned the sky\\n",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "red.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "It's this late already? We must've spent a wh--\\n",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "aw, crap. I forgot I'm supposed to be running\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "errands.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "I'm getting a headache just thinking about the\\n",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "telling-off Kuon is going to give me...",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "...but I guess my first problem is what to do\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "with the princess.",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "I'm sure she's already caused some alarm in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "court, and the last thing I want to do is\\n",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "escalate it.",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "I'm the one being dragged around, but that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "not what it's going to look like if I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "caught up in it.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "Over there...",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "What lies beyond those gates?",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "Beyond the...? A lot of things, I guess.\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "Mountains, rivers, plains, other countries...\\n",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "the ocean.",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "The ocean...",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "I'm told the water stretches as far as the eye\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "can see. I wonder how far it truly goes...",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "You've never seen it?",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "I have... never been beyond the bounds of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "I've not the slightest idea of what other\\n",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "countries are like, let alone the sea.",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "I knew she was brought up sheltered, but I had\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "no idea it was this extreme.",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "No wonder she wants to leave her cage.\\n",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "I guess her line about the people of the city\\n",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "wasn't a lie...",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "'Course, it still sucks that I got roped into\\n",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "all this.",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "My knowledge of the outside world consists\\n",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "only of what my studies and Oshtor's stories\\n",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "tell me.",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "Oshtor?",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "Her voice, full of loneliness, brightens a bit\\n",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "at the mention of his name.",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "Indeed. Oshtor has shared with me a great many\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "things.",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "How beautiful the views outside are...",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "How the people of this country live...",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "The strange and varied creatures of the wilds...",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "Anju's eyes begin to fill with tears as she\\n",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "casts them downward.",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "...He used to tell me... so much...",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "Damn it, Oshtor, look what you've done.\\n",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "You make her sad by leaving her alone, and now\\n",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "I pay for it?",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Man's voice",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "You there, young man. How dare you make such\\n",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "a young girl cry?",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "Hey, hold up. I'm not the one who made her cr--\\n",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "I glance behind me to find that old candy vendor\\n",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "from before glaring daggers at me.",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "The candy vendor...",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "Old man",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "Look who it is. Not only were you dragging those\\n",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "girls around last time, now you're making one\\n",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "cry?",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "I told you, I'm not the one who made her cry.",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "Old man",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "Bah. That she's saddened in your company makes\\n",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "you just as guilty, boy.",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "Hey, that's not fair.",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "Old man",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "You're as hopeless as ever. Here--buy this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "A sweet ought to help cheer her up.",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "Sorry, but I actually don't have any money\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "right now...",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "Old man",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "Not only do you make a girl cry, but you're\\n",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "completely useless? Pathetic.",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "Nngh...",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "I can't really argue with him, but what did\\n",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "I do to deserve this...?",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "Old man",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Here, girl. Take this. I don't know what's made\\n",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "you so sad, but I hope this helps your mood.",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "Candy!",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "Anju's face immediately brightens as she sees\\n",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "the candy the old man hands her, wagging her\\n",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "tail.",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "But this is so beautiful! I've never seen such\\n",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "craftsmanship in a candy before.",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "Old man",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "Hohoho, you flatter me! And every word is true,\\n",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "of course.",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "The old vendor gives me a smirk, as if gloating\\n",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "over his victory.",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "Gh... I can't put my finger on why, but he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "starting to piss me off.",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "Old man",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "Hm? You want one too, boy? Well, since you\\n",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "asked so nicely--here!",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "The old man tosses something my way,\\n",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "and I catch it reflexively.",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "This gigiri thing again.",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "It's starting to get darker, so I decide to\\n",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "walk Anju to the palace...",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "Hey, about what you were saying earlier.",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "You mean...",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "About Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "Oh.",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "He's been kept pretty busy, lately. I mean, he\\n",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "even hired a nobody like me to help him out.",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "'Course, I don't think it's gonna be this bad\\n",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "forever. He'll be able to tell you stories\\n",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "again soon.",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Do you... really think so?",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "Yeah, I do. So try not to worry about it so\\n",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "much, all right?",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "I doubt he'd distance himself from her without\\n",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "good reason. Something must be up.",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "I see... Yes, you are surely right!",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "When the time comes, why don't you ask Oshtor\\n",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "to take you outside the walls?",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "You can tell him it's punishment for making\\n",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "you worry so much.",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "Ah, of course... I hadn't thought of framing\\n",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "it like that.",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "Geez, why am I the one telling her this\\n",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "stuff...?",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "...Incidentally, are you going to eat that\\n",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "candy?",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "Anju's eyes linger on the gigiri candy in my\\n",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "hand.",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "N-Nah, I don't really have much of a sweet\\n",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "tooth. You want it?",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "May I? Ah, this one is crafted beautifully,\\n",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "as well... Mmff.",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "The sight of a young child sucking on what by\\n",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "all appearances is an insect is nothing short\\n",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "of gross.",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "Urgh... I'm getting chills down my spine...",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "Mm! This one is quite delicious as well.",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "G-Glad to hear it...",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "This was... quite delightful.",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "Tell me, have you any aspirations of serving me\\n",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "directly?",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "I find myself taken with your brazenness.\\n",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "You know who I am, yet show no fear of me...",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "All the courtiers in the palace are so\\n",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "inflexible. I find myself suffocating in their\\n",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "company...",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "O-Oh. Right. I completely forgot she's the\\n",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "imperial princess.",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "And I find speaking with you to be a delight.\\n",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "With someone like you, life would be more\\n",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "entertaining.",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "So? What say you?",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "U-Uhm, I don't know. This is... pretty sudden.",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "So be it. I hardly intend to press an answer\\n",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "from you. Take your time and think over it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "at least.",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "As we talk, we find ourselves at our\\n",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "destination--and the point I can't go beyond,\\n",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "unfortunately.",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "I'll see you again. I thank you for your\\n",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "assistance this eve.",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "I guess we all need a break from things from\\n",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "time to time, huh?",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "Truly, it is so.",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "At least we can agree on this one thing...",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "I enjoyed myself greatly today.\\n",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "We will meet again.",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "Sure...",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "She's planning on escaping again, isn't she...",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "It's extremely late by the time I make it back\\n",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "to the inn...",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "Hey, I'm back.",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "And where have you been out to so late,\\n",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "Kuon smiles unsettlingly as she \"welcomes\" me\\n",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "back.",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "Just let me explain, please. It's not like I\\n",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "was goofing off, OK?",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "To make a very long story very short, I had\\n",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "another run-in with the princess.",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "Nngh. THAT princess again, huh?",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "I swear I was minding my own business and got\\n",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "roped into it. Complaining won't do any good.",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "I suppose you're right. It can't be helped...\\n",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "Did you finish your errands, at least?",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "Uh.",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "Shit. I totally left the groceries somewhere\\n",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "out in the city!",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "Haku...",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "Look, please, this whole day has been out of\\n",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "my control--",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "Take a seat.",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "Just let me explain!",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "I said take a seat.",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "...Yes, ma'am.",
+   "pt": ""
+  }
+ ]
+}

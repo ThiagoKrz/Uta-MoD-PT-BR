@@ -1,0 +1,1455 @@
+{
+ "file": "20_21_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Father...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Please, father, answer me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Father...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Ungh... nngh...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Father... Oh... This is so cruel...",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Entua...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "The commander's shaking hands find those\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "of his beloved daughter.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "I am so glad to see you alive...\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "You are not hurt anywhere...?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "I-I am fine. But we need to hurry and tend to\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "your wounds...",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Do not... worry about me...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "No...",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "How pitiful... To think that... I would have\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "lost so easily to him...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "I had... no idea... Yamato held this much power...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "\"Never incur the wrath of Yamato.\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "\"One must never awaken the Akuruturuka from\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "their slumber\"...",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "It seems... our ancestors... spoke true...",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "They were... no longer mere mortal soldiers...\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "That was... power from the age of gods...",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Lord Gundhurua may be a great man... but...\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "his opponent was too great...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "No man can... be victorious over a...\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Nugwisomkami...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Father...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Beyond the boulder ahead is a small cave...\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Do you know where it is? We used it to hide\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "our supplies...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "As long as you hide there...\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "You shouldn't be found...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Lay low there, until things begin to calm...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Then you will come with me, Father...!",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Haha... Leave me here... With this wound, there\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "is... no way I will live...",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "No... No...!",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "It's my body, is it not...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "I know its limits better than anyone...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "That man... The man in the mask...\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "He will pay for what he has done to you...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Leave him be. I forbid you to seek vengeance...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "...Wh--!?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Hah... Now that I recall, you enjoyed weaving\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "and cooking much more than warfare, didn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "you...?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "That's right... You... never belonged on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "battlefield...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "That is not true!",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "I am your daughter! The daughter of a brave\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Uzurushan warrior!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "That is enough...",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "You may live your life as your own woman...\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "and find your own happiness...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Father...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Haha... I suppose my only regret... is that\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "I will never see you in your... bridal...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Father?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "...F-Father...? No... This can't be happening.\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Father, please... Don't leave me... Father...\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Father!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "The girl desperately clutches the lifeless body\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "of her father, her tears flowing freely.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Yamatan soldier",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Hey! I think I heard someone's voice over here!",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Yamatan soldier",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Still survivors, huh...? I'll put them down!",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Father... forgive me...!",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Yamatan soldier",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "I found something! Over there!",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Yamatan soldier",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "What...? It's just a body.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Yamatan soldier",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "No, I'm sure I heard a voice...\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Search the area!",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Yamatan soldier",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Fine! Dammit. If we'd gone to the village\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "instead, there would've at least been some\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "women.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Yamatan soldier",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Quit your complaining! If there's a body,\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "there might be more of them around here!\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Start searching!",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "And so Yamato continues to hunt down the\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "remnants of the Uzurushan army.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Hahh... Phew...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "A-At this rate, they'll find me...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Haku and Jachdwalt, can you search around these\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "boulders?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Sure thing.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Just leave it to us, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "I hold up my torch and step into the dark areas\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "between the boulders.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "And here I thought I'd finally get to go back\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "home. Why're we stuck hunting down the\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "stragglers...?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Can't really be helped, but I know what you\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "mean.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "But we can't just leave soldiers behind if\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "they're gonna keep fighting even now.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Gotta have 'em at least seem like they're sorry,\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "otherwise it'll mean trouble for the civilians\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "and innocent folks.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "I guess you're right...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I pause, watching the face of the man who went\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "from trying to kill me to laughing at my\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "complaining.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "So why exactly are you still here?\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "The war's over. You don't have to stay, right?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Ah, yeah. About that...",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Jachdwalt scratches his head, then answers\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "nonchalantly.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "I've decided to stick with you folks, boss.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "I'm no prisoner anymore, but my homeland is\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "long gone now.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "'Course, there are those folks who want to go\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "back and rebuild, but that ain't my business.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "And while I was mulling it over, the bosslady\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "invited me to join you.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Solid roof over my head, hot meals, plus a\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "little extra cash... I dunno. Sounds like a\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "pretty nice deal to me.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Plus, Shinonon's taken a shine to all those\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "other girls.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Not to mention I still owe you bigtime, boss.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "So anyways, it'll be a pleasure workin' with you\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "from now on, boss.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "W-Well, I guess if you're OK with it, I don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "really have a problem...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Jachdwalt's got real fighting skills. I'm sure\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Kuon was pretty eager to rope him in.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Well, we might as well look like we're getting\\n",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "some work done, anyway.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "After saying that, I look around...\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "and I suddenly feel like something's off.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Something up, boss?",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Is this...?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "I walk closer to the boulder that's standing out\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "to me.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Knew it.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "The surrounding boulders and grass cast shadows,\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "so it's hard to see, but from here I can see a\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "cave.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "This'd make a perfect hiding spot.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "I cautiously look into the hole, as though I\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "just accidentally stumbled past it.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "...Well, shit.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "I was hoping they wouldn't fight to the last\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "person. It'd make negotiations a lot easier...",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I lock gazes with a girl glaring at me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "her sword drawn.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Her face is covered in mud, but her eyes still\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "glint brightly.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Just my goddamn luck...",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "What's the matter, Boss?\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "You find someth--",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "You two...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "You're--",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Why don't we talk this out?\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "I'm sure we can settle this nice and--",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Yeah, didn't think so.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "I shut my mouth after she glares at me.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "If she takes a step closer, that blade is going\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "into my throat. Jachdwalt watches cautiously.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "It feels like we're going to stand there glaring\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "at each other forever... and we suddenly hear\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "the echoes of a distant voice.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Haku! Jachdwalt!",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Entua is distracted for just a moment, but it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "enough for us to make our move.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Jachdwalt!!",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Got it!!",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "Jachdwalt dashes forward and twists her arm.\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "As soon as she drops the sword, he kicks it away.",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "He then swiftly covers her mouth with his hand.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Mng! Hnnngh! Hmmnnh!?",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Boss!",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Yeah, I know!",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "After seeing that Jachdwalt has securely subdued\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Entua, I clamber out of the cave.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Hmmmnnngh!!",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Entua struggles desperately, but Jachdwalt\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "quickly whispers in her ear, as if in warning.",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Relax. Just leave it to the boss and it'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "fine.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Haku! Were you able to find anything?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Nope! Didn't see a thing!\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Looks like everyone's cleared out already!",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Well, it's almost time we head back. We need to\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "regroup with everyone else.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "I hear you, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Once we can tell Kiwru's left the area, Jachdwalt\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "moves the hand covering the girl's mouth.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "...Pfaaah!",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "The girl quickly distances herself from\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Jachdwalt, and glares at him.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "I pick up the sword lying on the ground, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "place it in front of her.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Here, you can have it back.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "My... sword?",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "She glances down, but still keeps a wary eye\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "on him. She seems confused by what just played\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "out.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Why... do you show mercy to me, your enemy?",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "The war's over. I've kind of had enough of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "whole enemy-ally stuff.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "...!?",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Of course, if you're still going to swing that\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "sword around, we have a response for that, too.",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "But if you ask me, it sounds like a lot of\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "unnecessary trouble. And someone could get hurt.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "My job here's been over for a while now. I just\\n",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "wanna go home, have a drink, and go to bed.",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "...You are the victors.\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "You may do whatever you please.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "And the losers can do whatever they please,\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "as well.",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "In war, one side always wins and the other\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "loses. But the main thing is that you survive,\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "right?",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "...You Yamatans are so bizarre.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Trust me, I know for a fact several of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "are completely nuts.",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "...Well then, Boss Nut. How about we go tell 'em\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "we didn't see anyone?",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Jachdwalt takes off the canteen at his belt\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "and drops it on the ground.",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Guess she'll need food and water if she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "gonna get away from the search parties...",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "I also unfasten a bag of rations.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "We'll be heading back to the capital now.\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Don't really need this anymore.",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Thanks for taking care of Shinonon, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "With that, Jachdwalt turns and leaves without\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "looking back.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Of COURSE he exits with a badass one-liner.\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Wish I'd thought of one first... Ah, well.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "I follow Jachdwalt out of the cave.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Entua, now alone, falls to her knees...\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "staring blankly at the ground in front of her.",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "There, she sees her sword and the bag of rations.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Father...",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "What do I do now...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Where do I go?",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "How... How am I to live the rest of my life?",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "I...",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Her father dead, unable to avenge his death,\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "and now receiving mercy from the enemy...",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "And to even be thanked by that very enemy.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "For a warrior of Uzurusha, all humiliation\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "beyond compare.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Nngh...",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "She quickly tries to grab for her sword, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "falters, and her fingers twitch in the air.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "The anger and pride filling her heart have\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "suddenly disappeared, leaving an emptiness\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "within her.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "And deep within, the conversation moments ago\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "rings out, like the clear knell of a bell.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "And the losers can do whatever they please,\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "as well.",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "In war, one side always wins and the other\\n",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "loses. But the main thing is that you survive,\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "right?",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "...You Yamatans are so bizarre.",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "Trust me, I know for a fact several of them\\n",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "are completely nuts.",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "What is important... is that you survive...",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "She weakly reaches for the bag of rations, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "pulls out a strip of simple dried jerky.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "She puts it in her mouth, and slowly begins\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "to chew.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "...It tastes... good.",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "The tears run down her face, falling from\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "her chin to the rations in her hand.",
+   "pt": ""
+  }
+ ]
+}

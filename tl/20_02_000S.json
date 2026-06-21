@@ -1,0 +1,735 @@
+{
+ "file": "20_02_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Gundhurua sits upon his throne, a ferocious\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "grin on his face as he looks upon the Yamatan\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "messenger.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "His retainers around the room hold their breath\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "in silence.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "...So? What is it that the Mikado of Yamato\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "wishes to tell me?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "I repeat the words of our great ruler, the Mikado.\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Listen well.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Withdraw your forces at once, and leave the land\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "of Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "If you take such action, my liege will show\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "mercy to your people.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Hmph...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "What will be your answer?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "...You have not given me the full message.\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Tell it in its entirety.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "I-I am afraid I do not understand--",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Surely the message doesn't end there?\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "I am quite sure... that there is more to it.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Do not be modest. I would hear the thoughts\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "of the Mikado of Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Now fulfill your duty as messenger. Tell me all\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "you have to tell. That IS your purpose\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "here, is it not?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "U-Understood... I-I simply... I worry that the\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "contents may... offend. I ask your mercy...",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "You need not worry. I would not be so uncivilized\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "as to publicly display my anger.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "If you still doubt me, then I shall gladly\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "swear it upon our holy Onkami.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Very well... I shall continue.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Gundhurua, as proof of your submission, you\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "will... offer your head to us...",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "If you do so, the people of Uzurusha will be\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "promised peace and prosperity...\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "That is all.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "...Those are the words of my liege.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Gundhurua closes his eyes. For some time,\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "he remains still and quiet.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "An icy silence envelops the gathering.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "The messenger holds his breath anxiously,\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "standing before the throne.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Heh... Heh hah hah hah...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "After a while, a low chuckle escapes Gundhurua.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "I see... So that is what the Mikado wishes\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "to tell me.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Y-Yes, sir...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Hahaha... How amusing... Indeed, I cannot help\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "but laugh.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "To... To respond to such a proposal with laughter!\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Your benevolence astounds, sir...\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "How magnanimous.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "I did tell you, did I not? Such a proposal may\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "have made me laugh, but who could be angered\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "by it?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Do you not agree?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "I am afraid that the opinion of one as low as\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "myself would... matter little.",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Are you not amused?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "...Y-Yes, sir, I am.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Indeed? Then laugh.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "It is only natural that one laugh when they\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "hear something amusing. So... why do you\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "not laugh?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "...Or do you not find it amusing?",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Ah... A-Ahah...",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Yes. Laugh, laugh!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Ahahahaha... Hahaha...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Very good! More laughter! More!",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Ahahahaha...! Haha... Hahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "More, more! Laugh HARDER!",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Ahahahahahah! Hahahahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "DO YOU FIND THIS FUNNY!?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "...Hgkh!?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "The messenger's body trembles violently\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "for a moment.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "He slowly looks down to see Gundhurua's\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "curved blade buried deep within his gut.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Gah... hah...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "What is wrong...? Do you find it... difficult\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "to laugh?",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Gundhurua grabs the messenger by the collar,\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "keeping him upright... his face twisted in a\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "ghastly sneer.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "I believe I told you not to be so modest.\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "Go on, laugh. Laugh from the depths of your\\n",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "stomach!",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Hh... haha... hh...",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Yes, laugh! LAUGH! Khakakakaka!\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Khakakakakaka!",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Hh... hh... hh...",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Khakakakakakaka!\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Khakakakakakaka!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Yamatan envoy",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "The sword plunges into his gut again and again...\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "until his lower body tears, and falls to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "ground.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "...Hmph. I suppose one can no longer laugh with\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "no stomach.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Gundhurua mutters, as though tired of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "exchange, and casually tosses the messenger's\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "torso aside.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "The body hits with a bloody splatter, and blood\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "begins to pool around the man's remains.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Having lost interest, Gundhurua doesn't even\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "waste a second glance on the lifeless meat.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "He surveys his retainers, and roars at the\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "top of his lungs.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "We will now commence our invasion of Yamato!",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Show mercy to none. Man, woman, child...\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Trample down all the people of Yamato.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Yamato is unfit to rule this land. Show them\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "that it is Uzurusha--That I am its rightful\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "ruler!",
+   "pt": ""
+  }
+ ]
+}

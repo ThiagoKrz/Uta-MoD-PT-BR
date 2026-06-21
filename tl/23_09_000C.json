@@ -1,0 +1,1370 @@
+{
+ "file": "23_09_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Whew... We've walked a fair bit now.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Hey, bosslady. About how far are we now?",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I think we should be seeing the road soon.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "This took much longer than we anticipated.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Well, we can't help it, with these bumpy and\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "winding roads...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Perhaps it would behoove us to hurry. Our\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "progress will stall if we do not arrive by\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "nightfall.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Yeah, you're right. Let's pick up the pace,\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "everyone. Gotta get there before it gets dark.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Just as I try to rally the rest of the group\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "forward, the twins suddenly stop me.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Wait.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Please be careful, Master. Something is drawing\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "near.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "At the twins' words, Jachdwalt immediately\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "lowers himself down to put his ear to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "ground.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "...Footsteps. Not just one or two people,\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "either. Whole lot of 'em on the way.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Tuskur soldiers?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Safe bet.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "A sudden anxiety hangs in the air with\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Jachdwalt's words.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Wh-What do we do? At this rate, we're going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "run right into them...",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "We should turn back! Now!",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "We cannot turn around so easily on such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "narrow road...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "We may easily hide ourselves, but concealing\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "these carts would be nigh impossible.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Then can we... take care of them?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Atuy eagerly readies her spear. Faces grim,\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Nosuri and Jachdwalt begin drawing their own\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "weapons.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Hold on, hold on! We haven't been found out yet.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "I hastily try to calm everyone down.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "The Tuskur army must be using this road to\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "ambush the Yamatan forces.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "I'm sorry, Haku... I didn't--",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Hey, don't worry. This path was our only shot\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "anyways, and I'm glad you told us about it.",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Haku...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "The Tuskur army knows this path is here.\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "I figured there was a chance something like this\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "would happen.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Well, ain't that reassurin'.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "It sounds like you've already got a plan in that\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "clever head of yours, eh, love?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "I knew it could happen... I just hoped it\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "wouldn't come to this.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Kuon, you said that only the locals know about\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "this path, right?",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Huh? Yes...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Then... I might have an idea.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "You do, Haku!?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "It's gonna be risky, though.\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Listen up, everybody.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "I'm pretty sure the Tuskur army isn't expecting\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "any Yamatans on this path.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "So their first assumption would be that only\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "other people from Tuskur would use this road.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "A sound enough theory...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Luckily, we're not real soldiers of Yamato.\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "No uniforms or anything. We might just be able\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "to fool them.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Even if we defeat them, it won't make our job\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "any easier. Let's hide our weapons, and play it\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "cool!",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "As I'm explaining all this, I sneak a glance\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "at Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "I want to avoid bloodshed wherever possible\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "here.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Gotcha. Guess we'll go with the boss's plan\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "then, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "It is the best course of action we've come up\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "with so far.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Yes. If we can get through this without having\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "to fight, that would be the best outcome for\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "all.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "But do you really think this is going to work?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Well if it doesn't, then we just take care of\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "them, right?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "I-I suppose.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Still feeling uneasy, we shift the carts to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "roadside. Eventually, in the distance...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Just like we expected...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Fully-armed soldiers of Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "They idly chat among themselves as they close in\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "on us.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Judging by how relaxed they are, they might be\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "on patrol or just heading to an assigned post.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Maybe their guards will be down if they don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "expect the Yamatans to have found this path...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "They seem too deep in conversation at first, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "then they notice us clustered around the carts.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Hm? Who are all of you...?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "The man at the front, their apparent leader,\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "eyes us warily as he speaks.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Argh, just gonna have to wing it...!",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "I hunch slightly and put my hands together,\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "striding toward their leader with a booming\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "voice.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Heh hyeh hyeh! A most delightful and rejuvenating\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "morning to you, my good sir!",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "And you would be...?",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Y-Yes, ah, the big cheeses over at the fortress\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "needed supplies delivered, so we're on the job!",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "The fortress, hm?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "He seems to understand whatever I'm referencing,\\n",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "even though it was just a shot in the dark.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "Ah, then you must be from the nearby village...",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Y-Yes, there you have it!",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "That explains it then. Fine work you're doing.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Their leader gives me an approving nod.\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "It doesn't look like he doubts me at all...",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "He's even praising us for our efforts.",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "I'm sorry to put you through all this. Still,\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "we should have them driven back to their land\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "soon.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Th-That is most relieving to hear!\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "But I heard that the Yamatan soldiers are\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "really strong...",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "It seems they believed us to be backwater\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "bumpkins. They were all talk and no skill.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Some have genuine ability, but the majority are\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "mere novices. And their commander is simply\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "hopeless.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Hopeless?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "What was his name again? Something like Deppa...\\n",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Dekopachi, maybe, or Degarashi...?",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Wait, Dekopompo...!? I mean--I believe there\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "was a general by such, er, name.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Yes, that's it! You certainly are well-informed.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Anyhow, his name doesn't really matter.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "Th-That was a close one.\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Almost blew my cover there.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "So this Dekopachi guy yells out his name like\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "an idiot when he shows up in battle.\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Everyone knows it by now.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Well, you clearly haven't remembered it...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Yes, the commander is a lost cause. I know\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "they're the enemy, but you really have to pity\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "his soldiers...",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "We just provoke him, and he charges blindly into\\n",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "our hidden mud pits. It's worked three times\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "now.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "I-Is that so...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "He just always falls for it! We're honestly\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "starting to wonder if it's part of some scheme\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "of his.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "He is a disgrace to all of Yamato...",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "I don't know why, but... I feel like crying...",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "They should be running out of supplies soon,\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "and their patience is likely running thin.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "They may go for an all-out assault if they get\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "too desperate. Be careful on your way.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Th-Thank you. We will.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "As I nod in agreement, I feel something prodding\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "at my knees.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I look over to see Nekone, trying to send me a\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "message with her eyes alone.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "...Yeah, I know. Staying here won't do us any\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "good. We should get a move on before someone\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "slips up.",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "W-Well, we will be going on our way now, then.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "I end the conversation and turn back to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "others.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "Jachdwalt sees my intent, and goes to push the\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "carts back on the road, when--",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Hey.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "I jump a little, not expecting to be directly\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "called to.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Y-Yes? Is there something else...?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "I look back in fear, but the leader stands\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "there with an easy smile.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "The road here is pretty uneven. It'll be hard\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "setting the carts on your own. Men, we assist\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "them!",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "N-No need, my good sir. I would not want to\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "get in your way...",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "It's fine. Don't worry about it--we need to\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "help each other when we're in need, right?",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "The soldiers ignore my words and approach the\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "carts... but one of them pauses, sounding\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "unsure.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "I follow the soldier's gaze to Kuon, who is\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "determinedly looking in the opposite direction.",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Wh--Kuon!!",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "She's acting way too suspicious.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "And of course, the soldier walks over to where\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Kuon is, trying to get a look at her face.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "I swear I've seen you before...",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Kuon's neck strains slightly as she avoids the\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "peering eyes of the soldier.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "The soldier continues to step around her,\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "trying to get a good look at her face.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Gradually, the other Tuskur soldiers notice\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "this strange scene.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Hey, I know she's pretty, but that's enough\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "bothering the lady!",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "This is why you never get any girls, y'know!",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Th-That's not what this is about!",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "The soldier reddens as the other men in the unit\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "taunt him, and he yells back defensively.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "I swear I've seen her before... Not in my\\n",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "village, but at a festival after I moved to\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "the capital...?",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "He pauses a moment longer, still in thought,\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "but seems to recall something in a sudden jolt.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "I-I remember now! Are you--!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "But... you CAN'T be--",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Tch...!",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "K-Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Sh-She just chopped him right in the neck...",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "He's not dead, but he's definitely out cold.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Kuon hastily crouches down, and sits the\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "unconscious soldier up as she begins to rub\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "his shoulders vigorously.",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "A-Aha... Ahahaha... H-His shoulders looked a\\n",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "little stiff, you know...?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "But the soldier's eyes have completely rolled up\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "into his head, his body flopping limply.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Ah... um...",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Everyone's expression is frozen. The area goes\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "completely silent.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "The first one to snap back to reality is their\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "leader. He shouts, pointing an accusing finger.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Tuskur soldier",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Y-You're from Yamato, aren't you!?",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "D-Dear sister!?",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Hah... I suppose we could not deceive the keen\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "eyes of Tuskur warriors after all! Well spotted!",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "Hee hee! Finally, things are picking up a bit.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "It would seem she has given up.",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "\"Well spotted\" my ASS!",
+   "pt": ""
+  }
+ ]
+}

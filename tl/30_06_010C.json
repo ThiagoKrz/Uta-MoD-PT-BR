@@ -1,0 +1,555 @@
+{
+ "file": "30_06_010C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Dear brother... Are you... all right...?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Nekone asks, her voice quavering.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Dear brothe--",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "B-Brother...?",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Don't tell me he's--",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "...Kuon, please.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "After entering the cell, Kuon silently examines\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Oshtor for a moment... and sighs softly.",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "It's all right. He's just unconscious.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Ah...!",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Thank goodness...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "...Ah... Nekone.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Oshtor stirs, managing only a raspy murmur.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Dear brother...!",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Nekone pulls Oshtor in a tight embrace without\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "even bothering to wipe her tears.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Haku, everyone... You came.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Yeah, we sure did. Can you stand?",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Yes... We must... make haste.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "We unbind him from the chains, and lend him\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "a hand as he slowly rises.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Below his ragged clothes, we can see reddened stripes\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "and wounds from the lashes covering his body.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "He... withstood all that pain up to now?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Nekone hastens to Oshtor's side in an attempt\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "to support his weight.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Oshtor looks down at her, his eyes softening,\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "and gently holds her close.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Dear brother...",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "At that, Nekone finally relaxes, the terrified\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "tension draining from her expression and body.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Drink this. It'll only be a temporary fix, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "it should help with the pain.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Kuon takes out a pouch of medicine and hands it\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "to Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Ah... My thanks.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "If we had the time, I would've preferred to give\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "you proper treatment...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "No need. I can already feel the medicine working.\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "But we must move swiftly--Her Highness is in\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "grave danger.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "We know. Oshtor, do you have any idea where the\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "princess would be?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "It's only a matter of time until they realize\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "we're here. We don't have the luxury of searching.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Her Highness's sleeping quarters are at the apex\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "of the innermost building. I know... she is there...",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "At my nod, Oshtor puts all his weight on his own\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "legs, and tries to walk forward.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Dear brother! You must not push yourself like that...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "She's right. You can leave the rescue of\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Her Highness to us.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "That's right. You need to escape quickly, brother...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "I am sorry, but... I must go.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Whether or not my limbs can move, I will go to her.\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Even if I must crawl, I will go to her...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Dear brother...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Even Oshtor--stoic, calm, composed Oshtor--\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "has totally lost his cool...",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Guess that just shows how bad the situation's\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "gotten.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Um... If that is the case, I do not mind helping\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "you walk.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Please, take my hand.",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "You are...?",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "My apologies for the belated introduction.\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "I am the one in charge of Her Highness's\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "well-being.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "She's the one who told us you were being held\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "in this prison.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "I am truly sorry, Lord Oshtor. This is all my\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "fault...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Sorry, but I'll have to ask you to save that stuff\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "for later. We don't have time to stand around\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "apologizing.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Uruuru, Saraana, could you do your... thing?\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "One more time?",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "...As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Oshtor, are you OK walking?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "If you slow us down, I swear I'm just gonna\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "leave you in a ditch somewhere.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "I would have it no other way.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "This is how it must be, Nekone. We have no time.\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "I would rather fall behind than hinder you all.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "...I will help you walk.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Nekone--",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "I WILL help you walk.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Anju's caretaker also stands beside Oshtor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "supporting him.",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "I cannot fight like the rest of you...\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "So please, allow me to help in this small way.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Just let them handle it, Oshtor.\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Otherwise we'll be wasting all our time here\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "arguing about it.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "I suppose so... Thank you, you two.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Of course.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Lady-in-waiting",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I-It is nothing...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "You good to go, Oshtor?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Yes. Sorry for keeping you.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Don't worry about it.",
+   "pt": ""
+  }
+ ]
+}

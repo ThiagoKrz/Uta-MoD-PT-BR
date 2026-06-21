@@ -1,0 +1,2660 @@
+{
+ "file": "30_11_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Several days of travel have passed since we\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "escaped the imperial capital.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "We've avoided detection so far, but Oshtor's not\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "looking good. All of us are worn out, or fast\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "asleep.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "It's plain to see we're all still pretty messed\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "up.",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "As we pass through a deep gorge, we reach a\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "rock-strewn wasteland. Oshtor rises, looking\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "back sharply.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Dear brother...?",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "What's up? Something catch your eye?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "...So he has come.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "What!?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "I'm caught by surprise, and I quickly follow\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "his gaze, but I see nothing there.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "All I see is the gorge growing more and more\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "distant in the setting sun's light, darkness\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "spreading.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "I don't see anything. Are you sure you're\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "not just imagining things?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "No. I can sense him.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "I realize Oshtor's mask is lightly vibrating;\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "a keening high-pitched noise audible from it.",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "This intense rage... this mad thirst for\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "destruction...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "I know of only one man that gives off an aura\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "such as this.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Vurai is coming.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I feel a bead of cold sweat trickle down my\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "cheek.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "He's... still alive?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Lady Rulutieh, kindly stop the carriage.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "O-Oh, yes. Cocopo--",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "The carriage stops, and all eyes look to Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "I shall hold him off here. I wish for all of you\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "to gain as much distance as possible while I do\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "so.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "Don't be an idiot. You do realize the state\\n",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "you're in, don't you?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Boss's right, yeah? If there's gonna be a\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "showdown here, shouldn't we all take him on?",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Indeed! We have beaten him once. All we have\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "to do is to trounce him once more.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "That will not be possible, for he has already\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "released his powers.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "We are the Akuruturuka. Of all of us here,\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "I alone stand a chance against his power.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "That thing he did back in Uzurusha where he\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "wiped out an entire army on his own...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "But dear brother, if that is true, it is all\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "the more reason for us to lend you our aid...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "No. It's the opposite.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "You're saying if we stick around, we'd be\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "holding you back. Is that it?",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Oshtor doesn't respond to me, but stands there\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "silently, watching the horizon behind us.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "We're in bad shape, and we struggled against\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Vurai even back then. Can we really take him\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "at full power?",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Sure, he's probably still wounded, but he even\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "caught up to our carriage. He's not done yet.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "That is...",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Not to mention Atuy used up everything she had\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "in that last fight. She's still fast asleep.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Zzz... zzzz...",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "I'm sure she'd be happy to fight if we woke her\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "up, but...",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Ho boy. So we'd just end up slowin' you down,\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "huh?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "...I am sorry.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Don't worry about it. Can't really argue the\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "fact that we wouldn't be much help against\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "that thing.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "To be honest, we'd probably get slaughtered.\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "I feel bad for Oshtor, but this is probably\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "for the best.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "I-I will stay here too, dear brother.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Nekone...",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "I-I should be fine if I stay far enough behind\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "to simply watch over you. So please--",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "What troubles you, Nekone? It is unlike you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "ask for something so directly like this.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "But... you are still injured, dear brother.\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Yet you--",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "There is no need for concern. Nekone, could it\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "be that you truly believe I might lose?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "No, I would never suggest such a thing!\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "There is no way that you could lose--",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "That is correct. I do not lose. Ever.\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "So, Nekone, I want you to rest easy and await\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "my return.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "It'll be all right. I think there's no need for\\n",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "us to worry about Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Kuon softly embraces Nekone from behind as she\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "watches her brother, face pale.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Dear brother...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Nekone tries to keep close to Oshtor, but he\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "gently places his hand on her head, looking\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "to me.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Haku, I leave the rest to you. Head to Ennakamuy\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "first, and await my return.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "I am undoubtedly biased, but I believe it is a\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "fine home. I am sure that you will come to like\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "it as well.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Yeah? Well, I'll look forward to it.",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "...And please ensure that Nekone does not\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "linger overlong.",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "What, me? You know she's going to end up hating\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "my guts for this.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "My apologies. I promise that I will make it\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "up to you someday.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Fine, but I'm gonna hold you to that.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Aaand up you go--",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Ah!? Wh-What do you think you are doing!?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Yeah, yeah, quit struggling. Don't you forget\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "that promise, Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "L-Let me go! Unhand me! Where are you touching!?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Fwagh!? W-Would you stop flailing--Nosuri!\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Grab Nekone's legs!",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "Yes, leave it to me. Calm down, now, your\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "clothes are all a mess.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Wh-What do you think you are looking at!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Let go of me! Please, dear brother--",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "How is Her Highness?",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "She's resting much easier now, and fast asleep.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "Oshtor's expression softens a little, relief\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "clear on his face.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Ennakamuy is now only a short distance away.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "I shall join you there once I have dealt with\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Oshtor, perhaps I don't need to remind you,\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "but the medicine I gave you only suppresses\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "pain.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "I just want to remind you that it doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "necessarily mean you've healed, I suppose.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "It will serve. You have my thanks.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Rulutieh, get the carriage moving again.",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "A good woman must trust men in times like these,\\n",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "and send them off with valor. You understand.",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "...All right...",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "But if Atuy hears of this later, she may be\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "disappointed that we didn't wake her up.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Zzzz...",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Miss Atuy...",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "We should get moving.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Y-Yes.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "The carriage begins moving once more.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Oshtor's silhouette grows smaller and smaller,\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "until he disappears into the darkness.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "Nekone continues to gaze back toward where we\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "left Oshtor behind.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Nekone...",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Well, this isn't good... She's way past grumpy.\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "She's probably completely enraged.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "I can tell even with her back to me what she's\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "thinking. \"Don't touch me. Don't talk to me.\"",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "She was struggling so much, I had to lift her\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "by the legs and drag her. Probably wasn't a good\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "idea.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Nekone suddenly stands up shakily.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "Nekone, these roads are treacherous and uneven.\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "It's dangerous to stand up on the carriage like\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "that.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Miss Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Rulutieh looks over worriedly, but Nekone\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "doesn't look back at her--only staring into\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "the darkness.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Nekone--",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Kuon seems to sense something wrong, and just as\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "she straightens up, it happens.",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Nekone takes a short breath, then leaps off the\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "carriage.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "She curls her small body and rolls across the\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "ground--",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Getting to her feet, she instantly bolts\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "straight down the path back to where we came\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "from.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "You kiddin'!?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "That stubborn kid--",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "Don't tell me she's going back to Oshtor!?",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "As we speak, Nekone keeps running, her outline\\n",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "in the darkness getting smaller by the second.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "NEKONE! Rulutieh, stop the carriage!",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Huh!? R-Right!",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Miss Nekone...!",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "I'll go get her. All of you should--",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "I quickly grab Kuon's shoulder as she rises to\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "follow Nekone.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Hold it. I'll handle this.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Haku?",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Who's going to treat the princess without you\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "around? You need to stay here.",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "That's--",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "If that's the case, I shall accompany you.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "You can count me in too!",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Sorry, no. We need guards for the princess, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "with the twins asleep, we can't afford to lose\\n",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "any more.",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Our top priority right now is to get the\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "princess to safety. I'll get Nekone--you go to\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Ennakamuy.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "But, Sir Haku--",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Don't worry! When I get back, I'll have 'em\\n",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "both with me!",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "I yell behind me as I run towards the direction\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Nekone disappeared into the darkness.",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "You sure about this, Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Not really... but I guess we don't have much\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "of a choice.",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "Let's hurry. I'm sure we can leave Nekone to\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Haku.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Hm. You really do trust him with a lot...",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "I don't know if I'd call it trust.\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "I just know Haku always manages to make it out\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "alive, no matter what.",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "We'd be wasting our time worrying about him.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Heh, got that right.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Sir Haku...",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Hah... hah... hahh...\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Got you, Nekone!",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Ah!? U-Unhand me!",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Dear brother! I must go to my dear brother's\\n",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "side--",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "I have to help him!",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Didn't you hear Oshtor!? He said we'd just get\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "in the way.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "That's not--",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "Nekone bites her lip in frustration.",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "I know... I know I cannot be of any help...",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "I know that I would not be able to do anything,\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "even if I was there...",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Then--",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "I have seen my dear brother off to many a\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "battle before.",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "I always felt anxious, but I was never worried\\n",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "for him.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "I knew and believed that he would always return,\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "no matter what.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "But--",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "But there has never been a battle between two\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "Akuruturuka before.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "And on top of that, he is... so gravely\\n",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "injured...",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Look, I understand how you feel, but if we go\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "back, we're just going to get in his way.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "I know that. That is why--",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "That is why I wished to at least watch over my\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "dear brother as he fights...",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Just watching... huh?",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Would you... not even allow me that...?",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Of course I can't--is what I'd like to tell\\n",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "her...",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "But she'd probably go berserk if I outright\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "denied her. Gah, Oshtor's not going to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "happy...",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "*Sigh*...Fine. If you promise you'll stay a\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "safe distance away. And only watch. You\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "promise?",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "Can you promise me that?",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "Y-Yes, I promise, I will do so!",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "Let's go. And remember, a safe distance.\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "Make sure not to make any sounds.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "I-I understand!",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Nekone bows deeply, tears of gratitude in her\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "eyes.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Geez. If only she'd act this lovable all the\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "time.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Dear brother--",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "You idiot! I thought I told you you can't go\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "out there!",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Ah!?",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "Wh-What was that for...?",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "What, you're gonna break the promise you made\\n",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "a minute after you made it!? You can only watch.",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "Just don't get in Oshtor's way. He's coming.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "Wha--",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "OSHTOR...",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "YOU DARED SHOW ME MERCY.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "YOU WOULD HAVE KNOWN EASILY.\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "YOU COULD SEE THAT I STILL DREW BREATH.",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "YET YOU CHOSE TO LEAVE ME, WITHOUT\\n",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "DELIVERING THE KILLING BLOW...",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "I SEE. SO IT IS TRUE...",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "YOU SULLY MY HONOR AS A MONONOFU,\\n",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "AND FORCE IMMORTAL SHAME UPON ME.",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "UNFORGIVABLE...\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "THAT IS UNFORGIVABLE!",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "YOU SHALL PAY FOR YOUR MOCKERY\\n",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "WITH YOUR HEAD!",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "So you would value your honor over your\\n",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "life?",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "THIS STRENGTH WAS GRANTED BY THE MIKADO.\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "DEFEAT IS NOT AN OPTION. MY POWER CANNOT\\n",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "BE TAINTED SO!",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "THE DAY I LIE DEFEATED IS THE DAY MY LIMBS\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "ARE TORN FROM MY BODY, AND MY VERY SOUL\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "OBLITERATED!",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "AND YOU WILL NEVER CONVINCE ME OTHERWISE,\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "OSHTOR!!",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "...Then I will apologize for having tainted\\n",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "your honor. It was my own weakness that\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "stayed my hand.",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "And it is my weakness that led to this\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "confrontation today.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "However, I am afraid I cannot let you have this\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "head of mine.",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "Akuruka, open thy gates and guide my path to\\n",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "the primal origin!",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "I HAVE PROMISED A FRIEND THAT I\\n",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "SHALL RETURN... NO MATTER WHAT!",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "RRRRAAAAAAAAAAAAAAAH!!",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "HAAAAAAAAAAAAAAAHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "Dear brother!!",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "Urgh... Hold on...!",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "This has to be some kind of joke. What the hell\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "is this force!? I never imagined it'd be this\\n",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "strong...",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "Oshtor's right. No normal person would be able\\n",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "to force their way past that.",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "I thought I understood, but I had no idea\\n",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "what it would really be like...",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "GAH--",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "SUCH WEAKNESS!",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "Dear brother...",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "Oshtor's being overpowered...",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "He could barely walk. Fighting in that state\\n",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "was far more than he could take...",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "Oshtor, this better not be some martyr shit\\n",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "just to buy us time...",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "If you're planning on breaking the promise\\n",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "we made--",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "...No, this is Oshtor we're talking about.\\n",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "He's probably waiting for the perfect chance\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "to strike.",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "He just needs that one hit to end this...",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "IS THAT ALL, OSHTOR? WOULD YOU HAVE ME\\n",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "BELIEVE YOUR WOUNDS ARE HOLDING YOU BACK?",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "THIS IS WAR. AND ONE CAN NEVER STAND IN WAR\\n",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "UNSCATHED.",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "RISE, OSHTOR. OUR DUEL TO THE DEATH HAS\\n",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "ONLY JUST BEGUN!",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "GAH!?",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "HAAAAAAAHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "YES, THIS IS IT! THIS IS WHAT I SO HUNGERED\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "FOR!!",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "AKURUKA, I REQUIRE MORE! FEAST THOU UPON MY\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "SOUL, AND SHOW ME POWER THAT SURPASSES ALL!",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "GHH... NGAH...?",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "FALL, VURAI!!",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "NGH... GAAAAAAAAHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "RGH!? NNGH...!!",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "GOOD...",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "BUT NOT GOOD ENOUGH!!",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "YOU ARE WEAK! WEAK! WEAK! WEAK! WEAK!!",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "GAH... RRGH...",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "POWER! AKURUKA, GIVE ME POWER!\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "DEVOUR MY SOUL, AND GRANT IN RETURN\\n",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "THY POWER!!",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "GAAAH--",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "Oh... no... Dear brother...\\n",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "dear brother...",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "THIS IS THE END...",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "OSHTOR. YOU WERE THE ONE MAN I SAW AS\\n",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "MY EQUAL...",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "I WILL LEAVE THEM NO CORPSE TO SHAMELESSLY\\n",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "FLAUNT AND DEFILE.",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "I GRANT YOU THIS ONE MERCY. RETURN TO THE\\n",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "DUST FROM WHENCE YOU CAME... OSHTOR!!",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "Dear brother!!",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "GUH!?",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "Wh--!?",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "Ah... hh...?",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "Nekone... what... have you...",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "That would've finished him...\\n",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "if it had hit...",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "*Gasp*",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "YOU... DARE...",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Ah... ah...",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "YOU DARE...",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "Nekone, RUN!!",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "Ah... a-ah... nnh...",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "YOU DARE VIOLATE THIS DUEL BETWEEN MEN.",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "ACCURSED... CHILD!!\\n",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "RRRRRRAAAAAAAAGH!!",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "Ah... ah...",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "Ah... dear... brother...\\n",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "I am so... sorry...",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "Nekone--",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "Goddammit! What is she... There's no way in hell\\n",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "she'll survive that--",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "Shit! Think... What do I do...?",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "At the very least, I might be able to save her!",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "Osh... tor...",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "Dear... brother?",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "GHHK...",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "D-Dear brother...\\n",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "NOOOOOO!!",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "What is--",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "RRRGH... RRRRAAAAAAAHH!!",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "GATES... THE GATES TO THE ORIGIN...",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "GUIDE ME... GUIDE ME TO THE FURTHEST DEPTHS\\n",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "OF YOUR POWER!",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "His wounds... are healing...?",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "Amazing...",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "HAAAAAAAAAAAHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "GRAHH!",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "IMPOSSIBLE. HOW CAN YOU EVEN MOVE AFTER\\n",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "SUCH A BLOW...!?",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "HOW... HOW ARE YOU STILL ALIVE...!?",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "HAAAAAAAHHHH... HRRRRAAAAGH!!",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "GUH...! NNNGGHH!!",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "IMPOSSIBLE...",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "THIS IS IMPOSSIBLE...",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "YOU OVERPOWER ME...?",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "HOW... WHERE IS THIS STRENGTH COMING FROM...?",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "NO... OSHTOR... YOU HAVE--",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "VURAAAAAIIIIII!!",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "GHKHH...",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "I HAVE...",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "I HAVE LOST...?",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "NO, IT... IT CANNOT BE OVER.\\n",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "I MUST NEVER BE... DEFEATED...",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "WHY... WHY DOES MY BODY... NOT MOVE...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "I CAN STILL...",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "OSH... TOR...",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "OSHTOOOOOOOORRRRR!!",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "He... won?",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Nekone... Haku...",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "Dammit, Oshtor... just had to scare me with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "flashy finish. I was worried for a second there.",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "But he looks perfectly fine after going through\\n",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "all that... Guess the Akuruturuka really are--",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "Dear brother!!",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "Hm? What's wrong, Nekone?",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "Nngh...",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "...Legs still too shaky, huh?",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "Ow. Ow! Stop hitting me with that--",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "Here, I'll help you up. You're going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Oshtor, right?",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "Urgh... Fine, I will accept your help. But know\\n",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "that I am only doing it for my dear brother...",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "Dear brother!! A-Ah--",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "Nekone tries to hurry to him, but she stumbles\\n",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "in her haste and falls.",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "Dear... brother?",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "Ha... ku...",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "O-Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "Stop, you're--you're injured...",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "Do you remember... the day we first met...?",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "What? What're you saying...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "Look, we need to hurry and treat your wounds...",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "If memory serves, we first fought together\\n",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "under circumstances similar to this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "Back to back, at a cliff...",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "If I close my eyes, I can remember it as though\\n",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "it was yesterday.",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "I don't know where all this is coming from...\\n",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "but now's not the time for--",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "...Wait... He's not... bleeding?",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "Oh... Oh, right. That's it. His wounds must be\\n",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "healing, like... like before.",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "But then... what's all this white that's\\n",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "falling off of him...?",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "D-Dear... brother?",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "Oshtor... your leg...",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "Why is... his leg... fading away...?",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "You are... such a bizarre man...",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "Always so carefree, never taking life too\\n",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "seriously, looking for ways to get out of work...",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "But in times of greatest need, you always manage\\n",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "to figure out a solution...",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "I cannot tell you how comforting it has been to\\n",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "have you at my side... a man like a warm ray of\\n",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "the sun...",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "You always had companions nearby, and before\\n",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "I knew it, your little group had grown quite a\\n",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "lot...",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "It was my greatest pleasure to watch you grow,\\n",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "day by day, into a skilled leader...",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "And the days I spent with you...\\n",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "I truly did have fun...",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "Yes... such fun, indeed...",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "So that means... He's already...",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "No... It cannot be... Dear brother, please...\\n",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "This is not...",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "Heh. Please, do not cry... Nekone.",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "This is the fate that awaits us Akuruturuka...\\n",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "I have no regrets.",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "No... no...!!",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "Oshtor, you're--",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "...I leave Her Highness... in your hands.",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "...I'm counting on you, kid.",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "Nekone, live on... and find happiness.\\n",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "And keep the kid... out of trouble... for me...",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "AAAAAAAAAAAAAAHHHHHHHHHHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "No! NOOOOOOOOOOOOOOOO!!\\n",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "Dear brother!! Dear brother, please...!!\\n",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "AAAAAAHHHHH!!",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "Osh... tor...",
+   "pt": ""
+  }
+ ]
+}

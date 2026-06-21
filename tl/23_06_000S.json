@@ -1,0 +1,570 @@
+{
+ "file": "23_06_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Do you think this will be enough?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Kiwru seems nervous, packing his luggage onto\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "the cart.",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "That oughta be fine, yeah?",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "All the military supplies have already arrived\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "at port, so all that remains is our own luggage.",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "The port? I thought we were going to take a\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "carriage all the way over.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "It is difficult to reach Tuskur by land, so we\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "will set out from a port near the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "capital.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "After that, we stop in Shyahoro to resupply,\\n",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "then head straight to Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Shyahoro... That was your homeland, right,\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Miss Atuy?",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "That's right. If we had the time, I'd love to\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "give you all the grand tour... Ooh, what a shame.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "The morning of our departure to Tuskur, we talk\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "as happily as always, making our preparations.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "All of us seem cheerful... Maybe a little overly\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "cheerful. As if to make up for someone's absence.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "To passersby, we must look as though we're just\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "delivering some packages to the next town over.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "But our destination's nowhere close by.\\n",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Where we're headed...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Are you sure about this?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Hm? About what?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Going to Tuskur and everything. I dunno how\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "I should say this...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "I can't summon the words. About my brother's\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "plans, about fighting against our friend's\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "homeland...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "But as I stand there thinking to myself, all of\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "them answer without a moment's hesitation.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "They need supplies immediately, don't they?\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "The situation must be dire. I hope Lady\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Munechika is safe.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "It's not a bother, love. Besides, I'm bound to\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "find some strapping opponents in Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Oshtor assigned this to us, right? After all he's\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "done for us, it would be ungrateful to refuse.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Moreover, it certainly isn't a bad idea to have\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "him indebted to us.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "I highly doubt you would be able to carry all\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "these supplies on your own, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "We're all in this together, boss.\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "I'm stickin' with you 'til the very end.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "I-I wish to be of service in any way I can...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "We stay with you.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "We shall accompany you wherever your path takes\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "you.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Everyone...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Everyone nods, as though their answer is\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "obvious. However, I don't see Kuon among the\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "group.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "...Guess it can't be helped.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "I definitely saw this coming, but still, I can't\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "help a sigh of disappointment.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "We are up against her own country, after all.\\n",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "If I made her join us, it'd just make everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "worse.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "The question is how I can face her when I get\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "back. Guess I'll cross that bridge when I come\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "to it.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "I'll be on a battlefield soon. I can't let my\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "mind wander like this or it could cost my life.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "All right, everyone ready? We should probably\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "get goin--",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "I call out to everyone to try to pull myself\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "together, but I hear a voice from behind.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "And now I ask where you think you're going\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "without me, I suppose?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "At the familiar voice, I turn to see behind us--",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "K-Kuon!?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Dear sister!?",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "It isn't just Nekone and me. The others stay\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "quiet, but their astonishment is clear.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Kuon nonchalantly hands her luggage over to\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Jachdwalt, ignoring those of us still in shock.",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Jachdwalt, would you mind throwing my luggage\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "in the cart as well?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Y-Yeah... Sure thing...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Jachdwalt, still looking astounded, takes Kuon's\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "luggage in his hands.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "The fact that she brought her luggage means\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "she's not here to send us off. I quickly\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "call out.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "H-Hey, Kuon, are you--",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "W-Well, I mean... well... I, uh...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Kuon's calmness leaves me at a loss for a\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "moment. She smiles her usual smile, and asks\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "me.",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Is there some kind of problem with my joining\\n",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "you?",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Wh-Wha--No! No, it'd be a HUGE help if you came\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "with us, but--",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Then that settles the matter, right?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Sure you'd rather not turn in a sick note for\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "this one? We'd even bring you souvenirs from\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "I try to respond nonchalantly as well, but it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "pretty obvious I'm still startled. Kuon smiles\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "wryly.",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "It would be terribly boring all alone, though.\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "If you're all gone, I can't just stay in bed,\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "can I?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Haku, if you--if everyone has decided to go,\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "then I'll go too.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "That is my decision.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "...",
+   "pt": ""
+  }
+ ]
+}

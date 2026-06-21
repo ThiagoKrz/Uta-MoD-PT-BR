@@ -1,0 +1,550 @@
+{
+ "file": "17_06_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Figured as much. This network has a pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "beefy firewall in place.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Nothing an elite hacker can't slice through,\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "of course. Just one crack to widen is all I\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "need.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Wh--? Shit! Did I get traced already?",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Retreat! Tactical retreat!",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Gotta dump out, fast!",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "...Urgh. I think I got away before the trace\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "could get all the way back to me, but...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Man. Their security protocols are getting\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "tighter and tighter.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Gotta wonder what they're scrambling so\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "desperately to hide at the first sign of\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "trouble...",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Must be something shady, for sure. It'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "worth it, but I should wait awhile before I try\\n",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "again.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Ah, well. I'll just kill time 'til that whole\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "storm blows over.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Hello? Yes, who's calli--Oh, hey, what's up?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Don't you \"what's up\" me. You haven't contacted\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "us in days.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Huh...? Oh. Oh, right. Yeah, I totally forgot\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "to call, sorry.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "You never change, do you? Why don't you go out\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "for a bit--get some fresh air, enjoy nature?",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "I had enough \"nature\" to last me when you made\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "me visit that growth experiment farm, thanks.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "How did that end up shaking out, anyway?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "The project lead had nothing but good things to\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "say about you. They seem to want to offer you\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "the job.",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "No thanks. Roots that scream when you pull\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "them out, daikon with LEGS? And that giant\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "nepenthes?",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "I don't want any part of that monster movie\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "world they're trying to cultivate up on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "surface.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "...I see. Have you given any thought to my\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "other proposal, at least?",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Helping you out with your research? Gonna have\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "to pass on that one too, sorry.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "I'm pretty confident in my skills, but I don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "think I'm on a level where I can be of any use\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "to you.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "You have a habit of severely underestimating\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "yourself. You know that, right?",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Having witnessed your abilities firsthand, I'm\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "fully confident you can help with this project.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "And I'M fully confident you're just playing at\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "nepotism to get me a job.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "I'm hardly so sentimental as to let my feelings\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "cloud my judgement on this.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "We'll talk about this another time.\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "But for now...",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Have you been eating well? Don't think I don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "know you've been shutting yourself away in\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "there.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Huh? Yeah, I've been eating.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "You're getting enough sleep, too?\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "And I hope you're cleaning up after yourself.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "I'm not a child! I'm perfectly capable of\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "taking care of myself.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "I see. So if someone came around for a visit\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "right now, your room would be in presentable\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "order?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Wh-What?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Excellent. It relieves me to hear there'll be\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "no problems.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "What are you on about?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "They should be arriving any minute, now...",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Arriving? Wait, hold on, who--",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Hello there! How have you been?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Wh-Whoa, what are you--",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Ah, you've gone and made a mess of the place.\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Are these MREs...? Do you have ANY clean\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "dishes?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Just hold on and I'll pull a meal together out\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "of all this... Somehow.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "A meal...? L-Look, uh--I appreciate the thought,\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "really, but... your cooking's, uh...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "So rude. But worry not, brother dear!\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "I have the esteemed master with me today.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Master?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Hey, uncle! I came to visit!",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Aw, come on, don't be like that! I'm gonna fix\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "up some curry just for you. Cheer up a little!",
+   "pt": ""
+  }
+ ]
+}

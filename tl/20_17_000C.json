@@ -1,0 +1,1015 @@
+{
+ "file": "20_17_000C.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Raaaaaaaaaaaaah!",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "Ghaaaaaaahhk!",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Ah... AAAGH!",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "N-Nngh... We can't get close...\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "The arrows just keep raining down...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "They seem to have two rows of archers,\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "alternating fire.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "And even if we pass the barrage, the path is\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "blocked by stakes and spearmen. We cannot\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "charge up...",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Damn it! We cannot reach their camp...! Cowards!\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Come down and fight! How long will they hide!?",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Or are they... They must be!\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "They're thinning our numbers in preparation\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "for a grand charge!",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Uzurushan commander",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Damn. At this rate...",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "The Yamatan army has begun their counterassault.\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Our frontline is slowly being pushed back.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Impossible... We had them in shambles mere\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "moments ago. How did they turn the tables so\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "quickly...?",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Khukakakaka! So, they DO know more than idling\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "in their golden city. They resist us with these\\n",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "tricks...",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Hmph. So this is the Akuruturuka...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "You amuse me, Mikado. Creating a nation protected\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "by abominations such as these...",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "But wars are not decided on the might of one\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "soldier alone.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Main force, advance! Our numbers will finish\\n",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "this. This ends on the plains! Their tricks\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "are useless!",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Let our roars resound in the air!\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Sound the gongs!",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Surround all soldiers with shields!\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Our numbers shall crush them! Our iron wills\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "shall dispel their tricks!",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "That damned old prune... You shall know what it\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "means to challenge Gundhurua, soon enough.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Hyahahahaha! Look at those Yamatan soldiers,\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "so full of themselves! They will crumble once\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "we charge!",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Brave of you to show yourselves, but do you\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "truly think you stand a chance against a\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "frontal assault!?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Hyahahahahaha! Pathetic! Utterly pathetic!\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Besides the Nugwisomkami, there's nothing to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "afraid of!",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Forward! Forwaaaaaard!",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "They didn't even put up a fight before they\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "fled! After them!",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "We'll finish them in one fell--\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "What!? What is this?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "A smokescreen...? Damned Yamatan cowards!\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "They're trying to escape in this smoke!",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Don't let their tricks confuse you! The enemy\\n",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "is still right before us! Chaaaaarge!",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Gah!",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "What!? Was this... a trap!?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Damn it! What happened to the unit in front?\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "I can't see a thing!",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Wh-What's going on?",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Th-They're coming! They're coming!",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Huh...?",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "RAAAAAAAAAAAAAAH!",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "!?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Uzurushan soldier",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Ghaaah!",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Our pursuing unit was scattered by a smokescreen.\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Yamatan archers then fired on them in the chaos.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "They attempted retreat, but they were blocked\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "by the unaware units behind them, causing more\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "confusion.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "They were then charged by the enemy cavalry,\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "and... wiped out.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "This must have been their plan. The Yamatan\\n",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "soldiers fled only to lead our soldiers into\\n",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "a trap.",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "A daring plan. If they had missed their timing\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "by even a second, we would have overrun them.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Adviser",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Yes. Without precise coordination, such a plan\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "would be impossible. How did they accomplish\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "it...?",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Rrrrrgh...",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Hm.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Raiko's sharp eyes survey a map spread on a\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "massive desk adorned in beautiful engravings.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Those behind Raiko constantly give him new\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "reports, as though witness to every movement\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "of the army.",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "The enemy's main force will soon be in range\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "of our perierai's arrows!",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "All progressing as intended. Spread the units\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "on the side of the enemy as planned.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Proceed as planned! Perierai, move to flank the\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "enemy! Coordinates: the hill at 4234, 4541!",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Our third unit seems to be taking heavy\\n",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "casualties. Call them back and advance the\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "fourth unit.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "Those around the table quickly move translucent\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "gamepieces across the map according to his\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "orders.",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "Hmph, is this really all...? I suppose an owlo\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "of barbarians is still only a barbarian himself.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Lord Raiko, it would be unwise to underestimate\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "the enemy. A beast is most dangerous when\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "cornered.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Then perhaps I will do just that.\\n",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "That way, they may actually provide me some\\n",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "entertainment.",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Now, let us see just what you will do when\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "cornered... Hmhmhm.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Come now. What will your next move be?\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "I could use a bit more excitement.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Lord Raiko, you mustn't treat this as a game...",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "War is decided by tactics. Man and beast alike\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "dance in the palm of my hand, to whatever tune\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "I wish.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Oh... Lord Raiko, a new report has come in.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "It is from Lord Mikazuchi. He has succeeded in\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "saving Lord Dekopompo.",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Hmhm. Saved, eh? And here I might never have\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "had to see that fattened face again. His luck,\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I suppose.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "That was quite the feat for Lord Mikazuchi.\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "One can only wonder how he resolved such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "dire situation.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "It is only the natural outcome. He is my brother,\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "and one granted honor and title by the Mikado.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "It may serve you to be more honest about your\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "feelings, Lord Raiko...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Hmph...",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "Lord Mikazuchi thrives in the heat of battle.\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "A flower, one might say, that blooms on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "field of war...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "The field of war, hm...?",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "What Mikazuchi does is altogether different\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "from what I would call war.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Lord Raiko...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "Animalistic instinct and impulse, requiring\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "neither intellect nor forethought. Mere violence.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "War, however, is a science. Know your enemy,\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "know your own power and all properties thereof,\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "and calculate an answer thusly.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "In all situations, we must quickly adapt, move\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "before the enemy does, and strike at their\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "weakness.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Through that, one may conquer even with few\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "soldiers, as inevitably as objects must fall\\n",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "from height.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Even without relying on the strength of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "select few...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Bravery and heroes do not win wars.\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "What DOES is power... how you use it, and how\\n",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "you control it.",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "But how boorish of me, to cheapen my own\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "brother's victory so.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Perhaps it smacks of jealousy, hm?\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "The bitterness of a man who wields only the pen,\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "and never the sword?",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Not at all, milord.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "I jest, of course. But perhaps I can show my\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "unworthy brother what a perfect battlefield\\n",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "looks like.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Alert all forces! We end this war now!\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Send every soldier available! We eliminate\\n",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "them once and for all!",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Yes, Lord Raiko.",
+   "pt": ""
+  }
+ ]
+}

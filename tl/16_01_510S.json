@@ -1,0 +1,1940 @@
+{
+ "file": "16_01_510S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "...I'm bored.",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "It's one of those rare days where, for once,\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "no crisis needs my attention. A free\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "afternoon...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Everyone seems to be out of the inn, too.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Kuon went out with Nekone and Rulutieh.\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "They did invite me, but I'm not up for being\\n",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "a pack mule.",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Kiwru seemed perfectly happy to go carry stuff\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "for them in my stead, anyway...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "Gotta wonder if being treated so dismissively\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "is that guy's kink or something.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Now that I think about it...",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "I take a sip of tea, ruminating.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "We've been calling this place our\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "\"headquarters,\" but I don't really know much\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "about the Hakurokaku.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "I guess this is my opportunity to explore the\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "place a bit. And who knows? I might find\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "something.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "With my mind made up, I venture out of my room\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "and into the hallway.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "Huh, it's a lot more spacious back here than\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "I'd have thought...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "And all these stairs... It's like a labyrinth\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "with multiple floors.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Well, I guess I'll explore the upper floors,\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "since I haven't been up there at all yet.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "The stairs all lead to different places, too.\\n",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Hope I don't get lost. Why would they design it\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "like this?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "I wander around the upper floors of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Hakurokaku, occasionally passing workers\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "cleaning the rooms.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Walking around like this is giving me a sense\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "for how strangely laid-out this building is...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "What's this place...?",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "Finally, after a long ascent, I emerge into a\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "spacious room with no more stairs that lead\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "upward.",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Can't go up any more. Is this the top floor...?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "The room's wide windows lie open to the outside.\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "An observatory of some kind...?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Wow, that view... I think I can see the\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "whole imperial capital from here.",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "The patterns of greenery in the city's gardens\\n",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "are a sight to behold from above like this.",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Hm. Kuon might appreciate this place.\\n",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Guess I'll let her know about it whenever\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "she gets back.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Ah... What a nice day, though.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "A warm breeze filters in through the open\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "windows, and I stretch my arms with a long\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "sigh.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Not a single cloud mars the perfection of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "blue sky, and the sun makes the city sparkle.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "A nice, cold drink to enjoy under the sun would\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "be great on a day like this...",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Might as well go and get something to drink,\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "since I found this place to savor it in.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "With Kuon and the others gone, it isn't like\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "I'm going to get told off for day-drinking.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Guess I'll head d--huh?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Just as I turn to go back to my room, my eyes\\n",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "fall on a strange pattern on the wall.",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "This pattern...",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Upon closer inspection, it appears to be made\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "of multiple wooden, interlocking square pieces.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "And it looks... decidedly jumbled. All over\\n",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "the place.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Are the pieces in the wrong order, maybe?\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "I could swear this piece goes here...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "*CLACK*",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "It moves?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "When I touch a piece of the apparent puzzle,\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "it slides ever-so-slightly to the side.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Does that mean...?",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "*CLACK, CLICK*",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "If this goes here, and that slides into place\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "down there...",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Is it really a puzzle, then? My curiosity gets\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "the better of me, and I begin to move the\\n",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "pieces.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "*CLICK, CLACK*...",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Gradually, the pieces begin to form a proper\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "geometric pattern, coaxed out of their\\n",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "disarray.",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "And that should do it...",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "*CLUNK*",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "*Rumble, rumble*...",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Wh-",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "As the last piece slots into its place, some\\n",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "mechanism triggers, and a staircase slides\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "into view.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "A staircase... So there's another floor above\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "this one?",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "This is quite an elaborate setup.\\n",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Now I HAVE to see what's up there.",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "I hesitate only a moment, failing to fight\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "down my curiosity as I ascend the revealed\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "steps.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "A faintly sweet-smelling fragrance wafts down\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "the stairs...",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Hm? Ah, that... That smells nice. Some kind of\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "incense?",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "This is...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "The stairs emerge into a room filled with the\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "smoke of the mysterious incense.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Though dark, my eyes quickly grow accustomed,\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "and I can tell the room is furnished lavishly.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "I thought I would find an unused attic or\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "something up here, but...",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "...Maybe I shouldn't have come up here without\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "permission.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Well, now. Do I have a visitor?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Bwuh!?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "In a corner of the room draped with furs,\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "a beautiful, elegantly-dressed woman reclines\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "on a couch.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "She has an alluring, graceful air about her,\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "coiled and composed like a self-assured\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "predator.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "The sight is enough to take me off guard,\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "enamored for a fleeting moment. She sips her\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "drink.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "That looks good, whatever it is.\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Wish I had a cup.",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Did you have some business here?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "O-Oh, uh, no. Sorry for entering without\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "permission.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "I'm not up to anything shady, promise--I just\\n",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "sort of... wandered in here. I'll excuse\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "myself now.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Mm. Hm hm. There's no need to be in such a\\n",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "hurry.",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "Halfway to the door, the woman's amused laugh\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "gives me pause.",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "How about this instead?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "She tosses something toward me.",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "I almost drop it in my surprise, but somehow\\n",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "manage to recover and maintain a good grip.",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "Um... A cup?",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "There are rules to this place, you know.\\n",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Any who enter must partake in at least one\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "drink with me.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "You have entered, and so the rules must be\\n",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "observed.",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "What is this awesome rule? Drinking in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "middle of the day? Outrageous, surely.",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "Of course, I don't want to break the rules,\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "so I GUESS I have no choice. I'll just have\\n",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "to drink.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "I quickly step over to the couch and avail\\n",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "myself of an odd-shaped bottle nearby.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "Oh, come now. I'm not a barbarian. It would be\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "uncouth to make a guest pour his own drink.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "The woman takes the bottle from my hands,\\n",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "tilting it toward me in offering.",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "Shall we start with just the one cup, then?",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "...Whoa, whoa.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "Her graceful, honest air catches me off-guard\\n",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "once again, and my cup nearly overflows.",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Welp. Without further ado...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "I bring the cup to my lips and drink deeply.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Ahh... That's the good stuff.",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "Smooth, rich flavors, faintly sweet, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "refreshing brightness, to say nothing of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "scent...",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "Whew. This, truly, is the meaning of enjoying\\n",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "something to its fullest.",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "I wonder what kind of alcohol this is...?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I would say I've never tasted anything like it,\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "but it's a... nostalgic flavor?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "I've definitely had this before, but where...?",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "What is this?",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "Mm, you like it? It's nothing less than the\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "crown jewel of my reserves. A masterpiece.",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "It's foreign in origin, of course, so it may\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "taste strange to you.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "Foreign?",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "I almost remember something, but the alcohol\\n",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "slowly begins to take effect, and the memory\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "evaporates.",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Is something the matter?",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "It's nothing, just...",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "I think I've had this somewhere before.",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "I don't really remember it, but it's...\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "just a feeling.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "...I see.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "The woman gives a small, quiet smile, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "gracefully tilts her cup back and drains it.",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "After seeing that, I pick up the bottle and offer\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "it towards her empty cup.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Hmhm...",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "I was curious as to what kind of man you are,\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "you know. I'm pleased to find you good drinking\\n",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "company.",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Huh? You know who I am?",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Nothing that goes on in this inn escapes my\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "notice. You've been the talk of my employees,\\n",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "you know.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "...Talk of your employees?",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "What does she mean by that?",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "To hear them talk, it seems a man of great\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "wealth has moved in, said to be especially fond\\n",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "of baths...",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "They also whisper of a menacing nugwisomkami\\n",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "that threatens to devour the kitchen's whole\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "larder.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Wait, wait, hold on. That's definitely my\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "partner they're talking about, not me.",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "I genuinely had no idea rumors like that were\\n",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "spreading among the staff.",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "I guess it's only natural, when you consider\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "her appetite and the time she spends bathing...",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "Ah, is that so? Then you're her companion,\\n",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "or...?",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Or?",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "Mm, nothing.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "...I don't know why, but now I'm really curious\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "as to what she was going to say.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Maybe it's a little late to be asking this now,\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "but... just who is this person?",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Judging by the luxurious room, the hidden\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "entryway, the fact that it's on the top\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "floor...",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "The unusual architecture's to the owner's\\n",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "personal taste, apparently.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Just between us, the proprietress is a drop-dead\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "gorgeous woman. She's got crazy strength, too.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "This woman must be the owner of the Hakurokaku\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "Inn.",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "That she said \"my employees\" and knows about\\n",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "everything in the inn only makes me more sure\\n",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "of that.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "What bugs me more are the vibes I keep getting\\n",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "off of her...",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "She reminds me of someone, but who...?",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Is there something on my face?",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Oh... S-Sorry, no.",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Crap. I was staring, wasn't I?",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Lady",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Ah, but how rude of me. I've yet to introduce\\n",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "myself. You may call me Karulau, if it pleases\\n",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "you.",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Karulau... I guess it was my imagination.\\n",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "I don't know anyone by that name.",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "I go by Haku.",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "...Haku?",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "That's... quite a rare name, these days.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "Yeah, well. It sounds pretty simple and\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "bland to me.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "It's not a name from around here, that much is\\n",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "certain--and parents avoid using it in its\\n",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "homeland.",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "...What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "It's the name of a great, beloved owlo in that\\n",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "country. A household name, one even children\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "respect.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "It would be as if a Yamatan parent named their\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "child after the Mikado himself. A name beyond\\n",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "station.",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Now that I think about it, Kuon did say she\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "got my name from a famous person...",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Wonder why she decided on it.",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "That girl... gave you that name, did she?",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Yeah. When she found me, I was an amnesiac.\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "Having no name would be inconvenient, so she\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "gave me one.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "...I guess there isn't really any reason to\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "hide that. It won't hurt to tell her.",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "Is that... so? Your memories...\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "That must be very difficult for you.",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "Well, I guess...",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "I mean, the first thing I remember is almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "getting eaten by a gigiri and a Tatari, in that\\n",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "order.",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "I thought I was saved, but then I was forced\\n",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "to walk until my legs seized with pain...",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "I don't know how many times I said I couldn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "go on any more.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "It appears you've endured quite an ordeal,\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "then.",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "You seem to have led a rather amu--\\n",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "Ahem, eventful life. Would you be opposed to\\n",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "sharing more details?",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "Being pent up in a place like this all the time,\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "it's hard to come by entert--ah, stories of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "world.",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "...The way she says it kinda bugs me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "but whatever. Sure.",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "...And after we dispatched the gigiri, we\\n",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "decided to head for the capital together--\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "whoop, that's enough...",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "Karulau nods along with my story, refilling my\\n",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "cup with impeccable timing as it runs empty.",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "Through the whole retelling of the gigiri hunt,\\n",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "she's been wordlessly keeping me topped off...",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "And on the road to the capital, of course, we\\n",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "end up fighting a group of bandits and their\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "chief.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "Seriously, why does this stuff keep happening\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "to me?",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "I have a feeling you're just the sort of man\\n",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "who attracts danger.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "It's a rare fate, but not unheard of. Some\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "people are born under odd stars, destined to\\n",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "lead odd lives.",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "Stars? Fate? Not sure if I put any stock in\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "all that...",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "You believe such things are absurdities, don't\\n",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "you?",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "But sometimes they're all we have to explain\\n",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "the inexplicable. I'm sure you know all about\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "it, hm?",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "Urgh. Give me a break.",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "Although... Now that she frames it like that,\\n",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "maybe fate IS to blame for how my life's been\\n",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "going.",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "Of course, it's not all bad. Poor fortune isn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "all that's attracted to you, is it?",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "It's also been facilitating meetings, putting\\n",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "you in the paths of those you now hold dear...",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "An enviable quality, to be sure.\\n",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "And a rare one.",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "My cup fills again just as quickly as it\\n",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "emptied.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "Yooouuuu really think sho...?",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "Urk. Alcohol's getting to me.\\n",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "I can't seem to form my words properly...",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "Sssho, where did I leave off...?",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "Ahh... Mmrgnh. Sleepy... Maybe I got carried\\n",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "away with the expensive booze.",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "Is something the matter? You've stopped\\n",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "drinking.",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "Oh... right...",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "Oh, my. Asleep already, are we?",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "Hm hm. Such an innocent expression when you\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "sleep...",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "Yes...",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "That gift you hold is a rare one indeed.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "The same gift, I think, as the man you take\\n",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "your name from...",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "It can only be fate that led you to meet.\\n",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "Yes, you were destined to cross one another's\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "paths...",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "Everything in its proper place and time,\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "predetermined by providence.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "What paths does fate hold for you from here on,\\n",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "I wonder...?",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "Will you become a conqueror, plunging the land\\n",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "into turmoil as you recklessly make your wars?",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "Or... perhaps you will shoulder the burdens of\\n",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "the many, and rule with kindness and love.",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "I thought I could hear a voice...",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "It tickled my ears, whispering pleasantly.",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "It... felt soft. Like Kuon's tail.",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "Oh... That was it. That's... who she reminded\\n",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "me of.",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "Kuon...",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "When I awaken, I find myself in my own bed.",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "...Was all that just a dream?",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "A familiar, oddly-shaped bottle sitting next\\n",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "to the water pitcher begs to differ.",
+   "pt": ""
+  }
+ ]
+}

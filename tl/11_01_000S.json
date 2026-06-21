@@ -1,0 +1,505 @@
+{
+ "file": "11_01_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Ngh... ghh...",
+   "pt": "Ngh... ghh..."
+  },
+  {
+   "id": 1,
+   "en": "Nn...\\n",
+   "pt": "Nn...\n"
+  },
+  {
+   "id": 2,
+   "en": "It's... warm...?",
+   "pt": "Está... quente...?"
+  },
+  {
+   "id": 3,
+   "en": "Nh?",
+   "pt": "Nh?"
+  },
+  {
+   "id": 4,
+   "en": "Wh-Who...",
+   "pt": "Q-Quem..."
+  },
+  {
+   "id": 5,
+   "en": "...calls... to me...?",
+   "pt": "...me... chama...?"
+  },
+  {
+   "id": 6,
+   "en": "Wait... I'm still...!",
+   "pt": "Espera... eu ainda...!"
+  },
+  {
+   "id": 7,
+   "en": "INITIALIZING AWAKENING PROCESS.",
+   "pt": "INICIANDO PROCESSO DE DESPERTAR."
+  },
+  {
+   "id": 8,
+   "en": "SYSTEMS YELLOW. RESTARTING IN 5 SECONDS.",
+   "pt": "SISTEMAS EM AMARELO. REINICIANDO EM 5 SEGUNDOS."
+  },
+  {
+   "id": 9,
+   "en": "SYSTEM ERROR.",
+   "pt": "ERRO DE SISTEMA."
+  },
+  {
+   "id": 10,
+   "en": "PROBLEM DETECTED IN AWAKENING PROCESS.\\n",
+   "pt": "PROBLEMA DETECTADO NO PROCESSO DE DESPERTAR.\n"
+  },
+  {
+   "id": 11,
+   "en": "SUBJECT SEVERELY AFFECTED.",
+   "pt": "SUJEITO GRAVEMENTE AFETADO."
+  },
+  {
+   "id": 12,
+   "en": "ABORT COMMAND: CANCELLED. \\n",
+   "pt": "COMANDO DE ABORTAR: CANCELADO. \n"
+  },
+  {
+   "id": 13,
+   "en": "PROCESS UNABLE TO BE TERMINATED.\\n",
+   "pt": "PROCESSO NÃO PODE SER ENCERRADO.\n"
+  },
+  {
+   "id": 14,
+   "en": "COMMENCING COUNTDOWN.",
+   "pt": "INICIANDO CONTAGEM REGRESSIVA."
+  },
+  {
+   "id": 15,
+   "en": "5, {W75}4, {W75}3, {W80}2, {W80}1...",
+   "pt": "5, {W75}4, {W75}3, {W80}2, {W80}1..."
+  },
+  {
+   "id": 16,
+   "en": "H{W10}A{W10}V{W10}E {W10}A{W10} P{W10}L{W10}E{W10}A{W10}S{W10}A{W10}N{W10}T{W10} A{W10}W{W10}A{W10}K{W10}E{W10}N{W10}I{W10}N{W10}G{W10}--",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "...",
+   "pt": "..."
+  },
+  {
+   "id": 18,
+   "en": "Wh... Where...?",
+   "pt": "O-Onde...?"
+  },
+  {
+   "id": 19,
+   "en": "Where... am I...?",
+   "pt": "Onde... estou...?"
+  },
+  {
+   "id": 20,
+   "en": "Above me... some kind of... cloth ceiling...?",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Barely any light...... Or is it just dark out...?",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "...Noise... Sounds like... fire?",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "U... Urgh... Everything's... distorted...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Why... am I...?",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "Are you awake?",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "Ngh... hh...?",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "How are you feeling? I didn't see any injuries,\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "but do you feel any pain anywhere?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "...I suppose you might still be delirious...?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Who... are you...?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "That's... Well, how do I put it...? I think that\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "might be a bit too hard to explain right now.",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Well, anyway... do you remember anything about\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "what happened to you?",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Me...?",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Urgh...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Oh--just try to relax...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "I can tell you everything you want to know later.",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Ah... I get it...",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "This is... all just... a dream...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Just relax for now... and rest.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Nn... hh...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "Good night...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Oh dear, your room is a mess again...",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Hey, hey, Uncle! I'm here to visit!",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Heh heh... You better be really happy! Cause today,\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "I'm gonna cook you your favorite      !",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Hmmm... Then if you still aren't married even\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "when you're really old, I can marry you, OK?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "I really do worry... You don't have to stay here.\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "You can always...",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "...You know you can come back anytime.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "...You seem so distant, these days.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Woman",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Back then, it felt like you were always trailing\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "around after the two of us... ",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "...You took the medicine, then?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "There'll be a whole new world waiting for you\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "when you wake up... Hmhmhm.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "Man",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Yes... You are the first... and the last...",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "I'm not gonna make it for you anymore.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Right?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Hee hee, OK.",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "You better come. Pinky swear! Cross your heart\\n",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "and hope to die!",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "It's a promise.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Nn...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "That's... right...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "The promise...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Have to... go...",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "She's waiting...",
+   "pt": ""
+  }
+ ]
+}

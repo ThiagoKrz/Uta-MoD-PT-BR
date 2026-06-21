@@ -1,0 +1,505 @@
+{
+ "file": "17_01_570S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Praise the day... Ere the fateful hour comes,\\n",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "my debts are settled.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "Maroro walks the busy street alone, having just\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "dashed about the city making payments to his\\n",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "creditors.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Wherefore must poor Maroro run this moneyed\\n",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "gauntlet with each new moon...?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "Alas. Erelong, I should slake my thirst and\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "seek an evening's rest.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "With tired steps, Maroro trudges toward his\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "favorite bar--one that keeps a drinking tab\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "open for him.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Relief and comfort wash over him as he settles\\n",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "into his usual seat.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Ah... Mayhap Master Haku and his company would\\n",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "enjoy an evening hereabouts.",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Welcome. What will it be today?",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "Prithee, drinkmaster--my throat is in need of\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "fire to warm and wet it. Bring thee something\\n",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "strong.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "We have an excellent imported liquor this\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "evening. Shall I open a bottle for you?",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "Though mindful of his finances, Maroro\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "considers it, and decides to put the bottle\\n",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "on his tab.",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "Surely, besiege'd Maroro deserveth an\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "indulgence once each while...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Here we are, sir. The finest sake, aged no less\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "than thirty years.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Ah, such color! Such fragrance. A fine potation,\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "ere I laid eyes upon it.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "*Sip*",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "A strong, honey-like fragrance fills his\\n",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "nostrils as he drinks, flavors harmonizing\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "on his tongue.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "An elixir most deserving of its prestige.\\n",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Methinks Master Haku would take to it with\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "glee.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Mayhap, ere I return here, I shall entreat him\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "for his company on some lonesome eve...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Slowly nursing the sake, Maroro allows his\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "worries to melt away, enjoying a gentle, tipsy\\n",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "buzz.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "...Bah. A lone cup ill satisfies the demands\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "my thirst doth make of me.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "Would you like another?",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Seeing Maroro staring wistfully into his empty\\n",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "cup, the bartender speaks up.",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "So be it. Prithee, barman--another.",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "Unable to resist the temptation of fine sake,\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "Maroro continues to drink.",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Gadzooks. An exercise in excess, methinks.\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "My poor head, how it doth spin...",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "Barkeep, speak words. What coin do I owe thee?",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Here, your bill.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Maroro accepts the bill as the bar's owner\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "hands it to him, eyes scanning the total...",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Ah, m-more a strain on the pocketbook than one\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "expected, I see...",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Yes, it's a very rare sake. We only have a\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "few dozen bottles left in our stores.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "On top of that, I'm only barely charging you\\n",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "above cost, since you're one of my regulars.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "I-I see. Pray forgive me, sir, but wouldst\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "thou consider adding the sum to my tab...?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "Upon hearing that, the bartender shakes his\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "head apologetically.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Any other day, I'd be willing to do that for\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "you, but... the head of your family came in\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "earlier.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "Mine own father? Wh-What did he seek?\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Tell me!",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "He stopped in to see to some items that had\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "accumulated, and...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Speak! Wh-What did he say to you!?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "He said... \"Having a tab at a bar besmirches our\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "family's name. Pay it all in one lump sum.\"",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Wh-What!?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "After working and apologizing frantically in\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "his father's place, this is the treatment\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Maroro gets.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "O, woe. How could it have come to this...?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Maroro rubs his face, letting out a tired groan.",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "The barkeep, watching on, sheds a sympathetic\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "tear for him.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Barkeep",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "I, ah... Please, forget about it for tonight.\\n",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "You can pay for it next time you visit.",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "That small mercy is all the barkeep can do\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "for him.",
+   "pt": ""
+  }
+ ]
+}

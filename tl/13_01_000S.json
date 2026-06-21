@@ -1,0 +1,2900 @@
+{
+ "file": "13_01_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Nngh... Gah...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "The room is already painfully bright by the time\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "I dare to open my eyes. I can hear voices, but...",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "I'm alone in the room.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Urgh, my head... Hi, hangover. How're you.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Definitely drank too much last night...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "I manage to pour myself a jug of water and down the\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "whole thing in one go, clearing my head.",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "Just how late was I up partying last night?",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "They made me drink with them after I came back with\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Ukon, and... Everything after that is hazy.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Seems like I managed to make it to bed, at least.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Halfway into my second jug of water, Kuon enters,\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "already fully dressed.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Morning, sleepyhead. Back in the world of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "living now?",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Yeah, I just woke up.",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "You don't look like you're doing too well. I guess\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "I shouldn't be surprised, considering last night.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Nnhh. Yeah. I've got a bit of a hangover.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "Hmm. I thought that might be the case, so I prepared\\n",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "a little something to help. Here.",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "Kuon holds out a bowl in her hands...",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "...filled to the brim with something dark green and\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "viscous.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "It's medicine that'll help sober you up. Be careful,\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "though--it's got a bit of a strong flavor.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "Ah, thank you.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "PFFFEH!?",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "Aah! What'd you spit it out for!?",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "Guh... g-gah... ghhh...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Wh-What is... it's... What is this flavor? I-It's\\n",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "somehow bitter, hot, sweet, and s-sour all at once...",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "The best medicine always has a bitter taste! You\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "may not like it, but I can guarantee its effects.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "Why, you--Is this--? *Cough, cough--*",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "*Cough, cough--* I-Is this just punishment for\\n",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "sleeping in too late?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Hmph! Nothing of the sort. This medicine is my\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "SPECIALTY. It even earned my father's praise.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Either he was biased because you're his child, or\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "he couldn't bring himself to tell the truth.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "You get used to the flavor. It's almost addicting--\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "a mature, nuanced profile, for refined palates...",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Kuon puts her lips to the bowl in her hands...",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Mm. Delicious. The bitterness lends it a depth of\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "complexity that's almost indescribable.",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Seeing her drinking the vile stuff down readily,\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "I nearly gag.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "Hurk--",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Guh. The inside of my mouth is still...",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "There's no doubt my hangover is receding, but that\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "foul taste is still lingering in my mouth.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "If she was feeding this stuff to her father on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "regular, she was definitely trying to murder him.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "A rising noise in the distance interrupts my\\n",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "thoughts. Some kind of commotion outside the inn?",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Poking my head out to find the source of the hubbub,\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "I spy large carts parked in the central plaza.",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "A number of new faces chat with the villagers--the\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "people who came with the caravan, no doubt.",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Heya, kid. Sleep well?",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "Well enough that I don't remember a damn thing.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Bahahaha! I don't doubt it. Even our missy was\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "having trouble waking you up.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "It was somethin' to see, her nursing you diligently\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "while you were dead-ass drunk.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Nngh... Don't say that.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Ahahaha! It's fine, c'mon. I think some of the men\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "wanted you dead from envy, seeing her taking care\\n",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "of you.",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "That's not \"fine\" at all.",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Forget it. So what's in the carts?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Examining one of the caravan's wagons more closely,\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "it looks larger than the ones around the village...",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "Escorting this cargo to the capital is why we\\n",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "originally came out here. We got hired for it.",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "Then you'll be on your way soon, huh?",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "Yeah, we're in the middle of the handover. Soon as\\n",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "everything's squared away, we'll be off.",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "Which means this is goodbye for now. Since we're\\n",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "all bound for the city, we'll no doubt meet again.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "I know I already asked, but are you sure you won't\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "come with us? It really wouldn't be any trouble.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Ah, well--I wouldn't mind it, but Kuon's the one who\\n",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "makes those decisions for us.",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Whatever you say. How 'bout it, missy? Considered\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "my offer any further?",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Glancing over my shoulder, I notice Kuon, who\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "hadn't been standing there just a moment ago.",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Conspicuously silent, her eyes seem focused on the\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "caravan, quietly scrutinizing it...",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Huh? Ah, what's up?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "That's what I was gonna ask you. The offer to go\\n",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "with them--are you sure about refusing?",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "Ah, about that...",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Kuon mumbles, seeming to nod and think for an\\n",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "extended moment.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "Considering her quick refusal last night, I doubt\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "she'll have changed her mind so quickly...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "I believe... we'll take you up on your offer.",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "I thought it over. Considering the danger yesterday\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "presented, it'd be best if we all stuck together.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "Aha! Well then. Welcome aboard, you two. I doubt\\n",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "there'll ever be a dull moment with you around.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "If you're comin' along, then you oughta pack up.\\n",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "We're out of here as soon as our business is done.",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "OK. We'll see you shortly, then.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Why the sudden change of heart?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Whatever could you mean?",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "Feigning ignorance, Kuon spares another glance\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "toward the loaded caravan, smiling faintly.",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "Curiosity gets the better of me, and I turn to\\n",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "follow her gaze...",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "*FOOMP*",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "And the moment I stop looking where I'm going,\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "I bump into a... really big, fluffy wall?",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "Oh, pardon me.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Then I hear a female voice from above me.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "Bird?",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "♪-♪-♪!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Holy--!?",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "When I look back in front of me, an enormous bird\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "creature blocks my path, ridden by a young girl.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "I'm... sorry about, um...",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "It's, uh, OK. I'm the one who bumped into you.",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "That thing is HUGE. And that girl is RIDING it.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "That's a relief... Come on, Cocopo. We'll just be\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "in everybody's way, standing here...",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Bird?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "♪...",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "\"Cocopo\"--probably the bird's name?--disobeys its\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "master, edging closer to put its face up to mine.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "What's with this thing...?",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "♪...\\n",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "♪...!",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "*Sshff, sshff*...",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "And then it starts to rub its gigantic, fluffy-\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "feathered body against my face.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Gh--Wh--",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "W-What's with it, all of a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "Cocopo...?",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Is it... trying to snuggle up to me?",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I've... never seen Cocopo become attached to\\n",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "someone like this...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "It'd be fine if it were, y'know, a SMALL animal.\\n",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Not something that could accidentally crush me.",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "This is just a pain in the neck. It's so big, it's\\n",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "more gently shoving me around than snuggling.",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "A woman's pet becomes attached to a man, and they\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "grow closer for it... This is nothing like those\\n",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "stories.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "♪-♪-♪!",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "*Sshhff, sshhff*...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "And this thing is coming on to me WAY too strong.\\n",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "Too close for comfort.",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "W-Well, I'll just... be going, then.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "I'm starting to get a little creeped out by this\\n",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "thing, so I'll try to beat a hasty retreat and--",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "*Tmp-tmp-tmp-tmp*",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "...It's following me.",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "*Tmp-tmp-tmp--!*",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "*TUP-TUP-TUP-TUP*",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "Why is it FOLLOWING ME!?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Even as I quicken my pace, I can hear its footsteps\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "right behind me.",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "*Tmp-tmp-tmp-tmp--!!*",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "*TUPTUPTUPTUPTUP--*",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "*TMP-TMP-TMP-TMP-TMP--*",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "*TUKKATUKKATUKKATUKKATUKKA--*",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "Hhnnnnggh--!!",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "*TAKKA-TAKKA-TAKKA-TAK--*",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "If I run as fast as I can, I doubt it'll--\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "♪♪♪, ♪♪♪~!!",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "God DAMN it, it's too fast!",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "C-Cocopo, no. Stop... please...",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "Try to stop it with a more assertive voice than that\\n",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "little mouse whisper, damn it!",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "♪~ ♪~ ♪♪♪~",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Wait, AAAAACK--!!",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "*THUD*",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "Gah!",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Even running as hard as I can, I can't outpace it.\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "It tackles me with enthusiasm, and I go flying.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "♪~!",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "*WHUMF*",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "G-Gurgh--It's heavy--!",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Then it sits its entire bulk happily on top of me.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Nngh--I can't--move--!",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "A-Are you all right, sir...?",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "The young girl looks at me with worry from her\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "place in the saddle.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "I'm sorry, I'm sorry... I'm v-very sorry!",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "She dismounts and begins to apologize profusely.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Y-You don't need to say sorry, just--\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "Please get it off of me.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "Y-Yes, of course...",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "♪--!",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Come on, Cocopo, stand up... You mustn't cause\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "trouble...",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "♪~?",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "Here, just step a little to the...",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "♪♪♪!",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "*STOMP STOMP STOMP*",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "N-No, I said step, not two-step! Come on, move,\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "please...?",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "*TUG-TUG-TUG--*",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "She tries everything she can to get the bird to\\n",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "move, pushing, pulling, shoving--all to no avail.",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "I-I'm sorry... It's no use...",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "You're giving up too quickly! Try a little harder,\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "please...!",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "O-OK... Here we go...! T-Take this!",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "*TUUUUUUG--*",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Is she really putting her all into it...?",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "Guess it can't be helped. Just grab my hand, would\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "you?",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "H-Huh?",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "For some reason, she goes red at that request,\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "becoming flustered.",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Please. It's not gonna budge, that much is clear.",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "O-OK...",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Red in the face, she uncertainly takes my hand.",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Be sure to pull with all your might.",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Y-Yes, of course... Here I go...!! Take this!",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "*STREEEETCH--*",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "GYAAAH!",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "Nnnngh--!!",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "*RRRRRIP--*",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Ow ow OW OW THINGS ARE MAKING NOISE\\n",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "THAT SHOULDN'T BE MAKING NOISE.",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Hnnnnnnnngh!!",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Wait, wait, stop, STOP, MY HAND'S GONNA\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "TEAR OFF--",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "...Eh?",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Girl",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "O-Oh... I'm sorry... Y-You said to do it with all\\n",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "my might, so...",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Gah. That's some strength on her. So she's not so\\n",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "weak after all...?",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "Hm? What're you doing over here, kid?",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Can't you tell by looking!?",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "Well, it LOOKS like you're being crushed by a giant\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "bird.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "I'm glad we got THAT cleared up! A little help,\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "please!?",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "How 'bout we put it aside for the moment, yeah?\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "Introductions first.",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "This is Princess Rulutieh. She's the daughter of\\n",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "Lord Ozen, owlo of Kujyuri and one of the Eight\\n",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "Pillars.",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "Don't \"put it aside\"! I kinda need a little help, h--",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "Wait, what did he just say?",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "Oh...",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "As I glance back at the young bird rider, she\\n",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "hurriedly bows her head.",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "A prin...cess?",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "Lady Rulutieh, this is Haku. He'll be comin' along\\n",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "with us to the capital as our consultant.",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "Y-Yes... My name is Rulutieh. It's a pleasure to\\n",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "make your acquaintance.",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "Y-Yeah.",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "...Hey, Ukon?",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "Yeah? What's up?",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Did you say \"princess\"?",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "Yep. Sure did.",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "What's a princess doing in a place like this?",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "What do you mean, \"a place like this\"? Kujyuri is\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "Lady Rulutieh's country.",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "No, I don't mean it like that. I mean why is she\\n",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "way out here in a backwater village?",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "That's 'cause she's on her way to present\\n",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "offerings to the Mikado.",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "Eh?",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "Offerings to the Mikado?",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "That's our cargo. It's proper for a princess to\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "escort her country's offerings to the capital.",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "...Yeah, but. \"Mikado\"?",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "Eh? Oh, right. Your memories, huh.",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "The Mikado's a great man who rules over most\\n",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "countries on this continent.",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "The guy commands immense respect, deep wisdom,\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "unparalleled power...",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "The owlos of each country under his control only\\n",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "rule because the Mikado allows them their autonomy.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "So when a country sends tribute, someone of properly\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "high station's gotta present it themselves, see?",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "Which means this girl's coming with us.",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "That's what I'm trying to say, yeah.",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "The cargo's that valuable, then?",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "Sure. Preserved meats, textiles, furs, incense, ore.\\n",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "A whole bunch of good stuff.",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "I see... But isn't that, uh, sort of a huge\\n",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "responsibility?",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "I didn't sign up to see my head roll if something\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "goes wrong with all this.",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "Eh? I told you before, we'll be fine. Nobody's gonna\\n",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "be stupid enough to try it with our numbers.",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "No, I don't mean it like that...",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "Don't worry so much! You and Missy just sit back and\\n",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "enjoy the trip, huh? Gwahahaha!",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "Man, I just can't shake this feeling...",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "I look over to Rulutieh again, and she shrinks back\\n",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "a bit.",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "She doesn't seem... frightened, exactly? More\\n",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "uncomfortable. She's probably just the timid type.",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "Um...",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "I'm, ah... s-sorry about, um...",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "...Oh, right. The princess's stupid bird is still\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "sitting on me.",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "Hey, hey, it's all right. Not like it's your fault.",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "But Cocopo is mine, so...",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "Really. It's OK. You didn't exactly order it to\\n",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "do this.",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "But a princess, huh...?",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "...?",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "She certainly seems like one. Now that I look at\\n",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "her, she's dressed much more finely than the others.",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "Quite a nice girl, too...",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "And she definitely has that princess-like cuteness\\n",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "about her.",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "Hey, are you hitting on her all of a sudden?",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "What do you mean?",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "...Eh. Never mind.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "Um... uh... ah...",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "...And now the princess is fidgeting restlessly.\\n",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "Does she need the bathroom or something?",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "A-Ah, Sir Ukon... please take this.",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "Rulutieh abruptly thrusts a scroll toward Ukon,\\n",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "as if trying to change the subject forcibly.",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "M-My father asked me to... give this to you.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "Oh, that's...",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "Ukon accepts the scroll and unties it, beginning\\n",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "to read.",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "Hey, never mind that! Can I get a little help, here?",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "Trying to get the princess' attention only seems\\n",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "to make her withdraw further. Why?",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "And she's still fidgeting. Really, if she needs\\n",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "the bathroom, she should just excuse herself.",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "...Hm. Princess.",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "YEEK!?",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "...Somethin' wrong? What was that noise you made\\n",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "just now?",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "N-No... I-It's nothing.",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "If you say so. Did Lord Ozen say anything besides\\n",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "what's in this letter?",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "He, ah... told me to follow any orders you gave me,\\n",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "Sir Ukon.",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "I see. All right, then, princess! You just leave\\n",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "everything to us.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "Y-Yes, of course...",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "Rulutieh puts her hands to her chest and\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "breathes a sigh of relief.",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "Good. I'll go and get the men prepped for departure.",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "Very well... Thank you.",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "H-Hey, now. You aren't gonna help me out, here?",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "Ukon leans down to whisper in my ear.",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "See, the thing is, the bird's got a bit of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "mischievous streak.",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "Seems it'll mess with anything it finds interesting,\\n",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "and it's been a pain in the ass all the way here.",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "...What are you trying to say?",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "It finds YOU interesting. So play with it for a few\\n",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "hours and keep it out of everyone's way, will you?",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "Wh--",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "Sorry. I'll owe you a drink when we hit the capital.",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "Hey, wait!",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "Thanks for volunteering! I'm counting on you.",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "Will you just w-- Damn it, he's gone.",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "Ah...",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "*Sigh*... Don't worry about it, OK? I'm gonna keep\\n",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "saying that until you stop apologizing.",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "I know the bird's not doing this because you want\\n",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "it to.",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "*Poke*...",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "*Poke, poke*...",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "Suddenly, something pokes into my cheek.",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "*Poke, poke, poke*...",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "Above me stands an unfamiliar person wrapped from\\n",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "head to toe in thick cloth, poking my face.",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "...And you are?",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "I can't even tell if they're male or female. Their\\n",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "wrap-like robes totally obscure everything.",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "The stranger remains silent at my question,\\n",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "continuing to prod my cheek inscrutably.",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "Hello?",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "YEEEEEK!?",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "O-Oh, um. I wasn't talking to you, but--is this an\\n",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "acquaintance of yours?",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "N-No...",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "*Poke-poke-poke*...",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "What's up with this guy?",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "*Poke--*",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "*--squish*...",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "And then I feel a pressure against my other cheek.\\n",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "More poking?",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "But this person isn't the one doing it. Someone else\\n",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "is prodding me from the opposite side.",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "Who the--",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "*Squish, squish*...",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "*Poke-poke-poke--*\\n",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "*Squish-squish-squish--*",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "On my other side, another figure dressed in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "same mysterious clothing pokes at me...",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "I am being poked in the cheeks by two identically-\\n",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "dressed people who don't care to explain themselves.",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "What the HELL is going on?",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "I have officially stopped understanding any of this.\\n",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "Why is this happening to me?",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "Sorry to keep you waiting. We got into a long\\n",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "conversation, and...{W210} What are you doing?",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "By all means, you tell me.",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "Who were those two?",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "That's what I want to kn--Eh? ...And they're\\n",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "gone. The robed cheek-pokers have straight-up\\n",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "vanished.",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "Glancing around as best I'm able, I can't catch a\\n",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "glimpse of them anywhere...",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "I only looked away for a moment, and they\\n",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "disappeared right out from under me.",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "What the hell was that about?",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "Hmm. You've made a friend, I see.",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "♪-♪-♪...",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "*Lick-lick-lick--*",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "No! No, don't lick my face, that beak is HUGE AND\\n",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "YOU'RE GONNA CRUSH MY HEAD PLEASE DON'T--",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "I-I'm sorry! I'm sorry--Cocopo, please, stand up...!",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "♪♪♪, ♪~!",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "Rulutieh struggles to push Cocopo off of me, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "once again, she can't bring it to even budge.",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "Cocopo...!",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "...May I?",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "Perhaps it's only because she can't bear to watch anymore, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "Kuon walks up beside Rulutieh...",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "You're a hopeless little thing, aren't you? You\\n",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "mustn't be naughty, you know...",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "Kuon murmurs to the bird and gently strokes its\\n",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "neck... And it nonchalantly stands.",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "Aaahhh. That was... an experience. I can breathe\\n",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "again. Thank you, Kuon.",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "Hmhm. You're very welcome.",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "Cocopo... When I asked, you didn't... Why...?",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "♪...",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "It's because you're so close, I think.",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "Cocopo thinks of you more as a friend than an\\n",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "owner...",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "...so your \"commanding\" was interpreted as \"playing,\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "I think.",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "...Is that true, Cocopo?",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "♪~?",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "I'm Kuon, by the way. Pleased to meet you. You\\n",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "are...?",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "Would you mind telling me your name?",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "Oh... Y-Yes, of course. It's Rulu... Rulutieh.",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "Miss Rulutieh, huh? It's a pleasure to make your\\n",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "acquaintance.",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "Y-Yes, a pleasure...",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "Eh heh heh. She's cute. She's almost like a little\\n",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "princess.",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "Kuon whispers into my ear, most likely so Rulutieh\\n",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "can't hear, so I whisper my reply back in turn.",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "Not \"almost.\" She actually is the princess of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "country, apparently.",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "Oh, so she's really a princess? Go figure...",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "Yeah. And you're right; she IS pretty cute.",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "Oh, that's right. She's coming with us to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "capital--or, well, WE'RE going with HER, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 518,
+   "en": "Hmm hmm. Is that so...?",
+   "pt": ""
+  },
+  {
+   "id": 519,
+   "en": "Hm. Well, Miss Rulutieh... Would you like to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 520,
+   "en": "friends?",
+   "pt": ""
+  },
+  {
+   "id": 521,
+   "en": "H-Huh?",
+   "pt": ""
+  },
+  {
+   "id": 522,
+   "en": "Ah--If you don't want to, it's...",
+   "pt": ""
+  },
+  {
+   "id": 523,
+   "en": "U-Uhm... No, I...",
+   "pt": ""
+  },
+  {
+   "id": 524,
+   "en": "Hey, is that OK, Kuon? Asking a princess that so\\n",
+   "pt": ""
+  },
+  {
+   "id": 525,
+   "en": "casually?",
+   "pt": ""
+  },
+  {
+   "id": 526,
+   "en": "...I think it'll be fine. I'm not from this country,\\n",
+   "pt": ""
+  },
+  {
+   "id": 527,
+   "en": "so it's not like she's my liege or something.",
+   "pt": ""
+  },
+  {
+   "id": 528,
+   "en": "That's not what I meant. Like, wouldn't she mind?",
+   "pt": ""
+  },
+  {
+   "id": 529,
+   "en": "You say that, but you don't seem exactly flustered,\\n",
+   "pt": ""
+  },
+  {
+   "id": 530,
+   "en": "yourself.",
+   "pt": ""
+  },
+  {
+   "id": 531,
+   "en": "What are you talking about? I've been showing her\\n",
+   "pt": ""
+  },
+  {
+   "id": 532,
+   "en": "nothing but respect.",
+   "pt": ""
+  },
+  {
+   "id": 533,
+   "en": "I mean--Yeah, it's probably because of my memories,\\n",
+   "pt": ""
+  },
+  {
+   "id": 534,
+   "en": "but social status stuff hasn't really... sunk in?",
+   "pt": ""
+  },
+  {
+   "id": 535,
+   "en": "So, you wouldn't rather be friends, princess?",
+   "pt": ""
+  },
+  {
+   "id": 536,
+   "en": "Rulutieh shakes her head rapidly, clearly anxious.",
+   "pt": ""
+  },
+  {
+   "id": 537,
+   "en": "But...",
+   "pt": ""
+  },
+  {
+   "id": 538,
+   "en": "I-I don't know... what to, um, do...?",
+   "pt": ""
+  },
+  {
+   "id": 539,
+   "en": "Nobody's ever... asked me that. I don't really\\n",
+   "pt": ""
+  },
+  {
+   "id": 540,
+   "en": "have... friends...",
+   "pt": ""
+  },
+  {
+   "id": 541,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 542,
+   "en": "Ah, I get it. Because she's a princess, she doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 543,
+   "en": "really have a group of peers to befriend.",
+   "pt": ""
+  },
+  {
+   "id": 544,
+   "en": "I suppose it'll be the first time for both of us,\\n",
+   "pt": ""
+  },
+  {
+   "id": 545,
+   "en": "then.",
+   "pt": ""
+  },
+  {
+   "id": 546,
+   "en": "Huh?",
+   "pt": ""
+  },
+  {
+   "id": 547,
+   "en": "I don't really have anyone I can call a friend,\\n",
+   "pt": ""
+  },
+  {
+   "id": 548,
+   "en": "either. So it'll be a first for us both!",
+   "pt": ""
+  },
+  {
+   "id": 549,
+   "en": "This IS Kuon we're talking about, so...",
+   "pt": ""
+  },
+  {
+   "id": 550,
+   "en": "Forever alone because you're always on the road,\\n",
+   "pt": ""
+  },
+  {
+   "id": 551,
+   "en": "huh? Can't be tied down for too long?",
+   "pt": ""
+  },
+  {
+   "id": 552,
+   "en": "I won't say I'm not surprised, but I guess I can\\n",
+   "pt": ""
+  },
+  {
+   "id": 553,
+   "en": "understaAARGH OW OW OW--",
+   "pt": ""
+  },
+  {
+   "id": 554,
+   "en": "*Crrraaaaackkk--!!*",
+   "pt": ""
+  },
+  {
+   "id": 555,
+   "en": "Ow, ow, that HURTS--Why are you squeezing so damn\\n",
+   "pt": ""
+  },
+  {
+   "id": 556,
+   "en": "HARD!?",
+   "pt": ""
+  },
+  {
+   "id": 557,
+   "en": "So. Will you be my very first friend?",
+   "pt": ""
+  },
+  {
+   "id": 558,
+   "en": "Saying that, Kuon offers her hand to Rulutieh,\\n",
+   "pt": ""
+  },
+  {
+   "id": 559,
+   "en": "smiling gently...",
+   "pt": ""
+  },
+  {
+   "id": 560,
+   "en": "...as her tail's deathgrip around my head tightens\\n",
+   "pt": ""
+  },
+  {
+   "id": 561,
+   "en": "dangerously.",
+   "pt": ""
+  },
+  {
+   "id": 562,
+   "en": "Gah, my skull's gonna crack, it's gonna crack!",
+   "pt": ""
+  },
+  {
+   "id": 563,
+   "en": "O-Of course I will, but...",
+   "pt": ""
+  },
+  {
+   "id": 564,
+   "en": "I don't know... what friends are supposed to really\\n",
+   "pt": ""
+  },
+  {
+   "id": 565,
+   "en": "do with each other...?",
+   "pt": ""
+  },
+  {
+   "id": 566,
+   "en": "Talking, playing... Anything is fine, I think.",
+   "pt": ""
+  },
+  {
+   "id": 567,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 568,
+   "en": "I hope we can be good friends.",
+   "pt": ""
+  },
+  {
+   "id": 569,
+   "en": "Kuon keeps her hand held out as she speaks.",
+   "pt": ""
+  },
+  {
+   "id": 570,
+   "en": "...Yes.",
+   "pt": ""
+  },
+  {
+   "id": 571,
+   "en": "I... I would very much like to be friends with you.",
+   "pt": ""
+  },
+  {
+   "id": 572,
+   "en": "Rulutieh bashfully reaches out and squeezes Kuon's\\n",
+   "pt": ""
+  },
+  {
+   "id": 573,
+   "en": "hand.",
+   "pt": ""
+  },
+  {
+   "id": 574,
+   "en": "It's a heartwarming sight. It WOULD be touching,\\n",
+   "pt": ""
+  },
+  {
+   "id": 575,
+   "en": "even...",
+   "pt": ""
+  },
+  {
+   "id": 576,
+   "en": "...if I weren't being crushed by a vice on the side.",
+   "pt": ""
+  },
+  {
+   "id": 577,
+   "en": "I'm sure it's an emotional moment, but this REALLY\\n",
+   "pt": ""
+  },
+  {
+   "id": 578,
+   "en": "HURTS.",
+   "pt": ""
+  }
+ ]
+}

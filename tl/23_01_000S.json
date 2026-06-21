@@ -1,0 +1,2595 @@
+{
+ "file": "23_01_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "How...",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "I have no idea how things ended up like this.",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "As per usual, Ukon asked to see me, and I left\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "for his manor...",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "But it was Oshtor waiting for me. And he dragged\\n",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "me all the way to the throne hall...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "What the hell am I doing in a place like this?",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "I feel like every time I've come here so far,\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "it's been related to something extremely\\n",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "important...",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "And just as I expected, I look around to see all\\n",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "the bigwigs of Yamato lining the place.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Oshtor on one side.",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "Mikazuchi on the other.",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "Munechika, standing a little ways away.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "And that giant... Vurai, I think? One of the\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "bearers of the Akuruka, like Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "And that skinny guy over there's Woshis... He's\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "the one who keeps the Eight Pillar Generals in\\n",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "line.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "And over there is Mikazuchi's brother, Raiko...\\n",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "the undefeated general, if I remember correctly.",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "...Great. He's here too. Talk about a cliche\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "corrupt government official.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "In a weird way, though, it's kind of a relief\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "to see him. He's easier to read than the others.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "In any case...",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "All the government and military officials I've\\n",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "glimpsed within the court are all here.",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "It's quite the distinguished gathering.",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "And a civilian like me... definitely doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "belong here.",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "Hey... Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "Yes?",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Why exactly am I here? It's pretty obvious I\\n",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "don't fit in with this crowd.",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "You were summoned here by direct order of my\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "liege. You belong here without question, Haku.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "What!? Bro, what the hell are you thinking...!?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "He was talking about having me \"succeed\" him\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "and all, but is this part of that?",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "He better not be planning on revealing our\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "relationship to all these people...",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Official",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "Who is that man?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "Official",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "The face is not one I've seen before...",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "Official",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "What is a man like that doing in our midst...?",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "The curious gazes of the officials around us\\n",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "are all concentrating on me.",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "It's like sleeping on a bed of nails. Why does\\n",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "this kind of stuff always happen to me?",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "I don't know what this is all about, but I just\\n",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "want to go home and sleep...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "As I stand there thinking to myself, I notice\\n",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "the hall's suddenly gone quiet.",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "He comes.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "Our liege now enters!",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "The austere bamboo blinds open up to reveal\\n",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "a man in an extravagant wheelchair.\\n",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "The Mikado--my brother.",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Beside him is Honoka, followed by a number of\\n",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "court ladies.",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "You may all lift your heads.",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "At Honoka's voice, all the retainers within\\n",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "the hall humbly raise their heads.",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "The Mikado lazily casts his eyes across the\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "hall.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "Your valor in the previous war was commendable.",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Those Uzurushans have now surely learned their\\n",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "place, and will trouble us no longer.",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "We need no such praise. We hone our skills for\\n",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "your use, my liege. We conquer all who oppose\\n",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "the throne.",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Good. The recent past has given me much cause\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "to rethink my philosophy on the governance of\\n",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "this country.",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "I have concluded that sitting idle and content\\n",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "on this land will not bring us further\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "prosperity.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "That is why... I have chosen to continue our\\n",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "path onward.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "The time has come for Yamato to commence an\\n",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "attack on a foreign land.",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "We shall begin our invasion of Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "!!",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "So, the time has finally come to set foot in\\n",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "that land...",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "Very well... I shall annihilate all who stand\\n",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "in our way.",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "...Invade Tuskur?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "Wait, why!? Didn't they just send their\\n",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "ambassadors here?",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "Did they start something...? No, can't be.\\n",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "I haven't heard anything of the sort.",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "So this invasion is... completely unprovoked?",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "Bro, why are you doing this...? And what am\\n",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "I going to tell Kuon?",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "My liege.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "I would hear your opinion on this matter.",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "The hall suddenly fills with restless murmuring.",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "Nyurrrgh...",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "It's clear the other generals are upset.\\n",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "They can't understand why Oshtor was chosen,\\n",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "and not them.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Understood.",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "Oshtor bows as all eyes focus on him.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "It pains me to say... that I must disagree with\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "you, my liege.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "...Oh?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "The air in the hall freezes at these words.",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "It has been mere days since Yamato peacefully\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "welcomed ambassadors from the country in\\n",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "question.",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "The two kamunagi wished for peace between our\\n",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "nations. We have the chance to forge a strong\\n",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "alliance.",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "What is more, the invasion would require that\\n",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "we cross the sea, costing ample resources and\\n",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "time.",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Even should we claim victory, their differences\\n",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "in ideology would cause unrest in occupation\\n",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "and governance.",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "I ask that you please reconsider your decision,\\n",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "my liege.",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "The surrounding murmur raises in volume and\\n",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "indignant outrage.",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Oshtor's argument is a reasonable one, but those\\n",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "in the hall don't seem to have taken it that\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "way.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "S-Silence that impudent tongue of yours, Oshtor!\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "How dare you talk to our liege with such\\n",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "audacity!?",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "Bold of him. A bold move, indeed.",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "Lord Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "Mikazuchi remains silent.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "Munechika seems to want to say something, but\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "she can't seem to gather the right words.",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "This isn't good... Nobody's on our side for\\n",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "this one.",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Control yourselves. You are in the presence\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "of our ruler.",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "Hm. I see.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "And what about you? What do you think... Haku?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "I'm caught completely by surprise. For several\\n",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "seconds, I just stand there, dumbfounded.",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "I would hear your perspective on the matter.\\n",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "You may speak.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "For some reason, he turns to me next.",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "I feel all eyes turn to me.",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "DAMMIT, MAN! What the hell are you DOING!?",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Wh-What...?",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "All besides Oshtor, Munechika, and Mikazuchi\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "stare, as if unable to believe what's happening.",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Believe me, I'm with you guys on this one.",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "This is how anyone would react if the Mikado\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "suddenly asked some random nobody for their\\n",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "opinion.",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "I can feel countless piercing gazes boring into\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "me.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Surprise, confusion, curiosity... Among the\\n",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "emotions in their gazes, I also sense anger...\\n",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "even enmity.",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Gimme a break. I've attracted enough attention\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "from just being here. What are you thinking,\\n",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "man?",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "But standing there silently is just going to\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "make things worse.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "I should probably give my honest opinion in\\n",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "this case.",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "I... agree with what Oshtor has to say.",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "*Murmur*... *Rumble*...",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "So, you too would defy our liege's will.",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "Gah, this guy's scaring the shit out of me...",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "I wouldn't say defying. I just answered\\n",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "honestly, since he asked for my opinion...",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "And who permitted your presence here?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "A worm like you is unfit to even exist in such\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "a place.",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "Yeah, you definitely have a point, but \"worm\"\\n",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "might be a bit much.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "Lord Vurai, you will desist.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Hm...?",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Lord Haku has been granted leave by our liege\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "to be present here as Oshtor's subordinate.",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "If you would question his presence, that is\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "tantamount to questioning the will of our liege.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "It was I who gave him permission. Stand down, Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "The giant man gives a deep bow to the Mikado,\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "and backs down from me.",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "You could cut the tension in the air with a\\n",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "knife...",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "Oshtor, and Haku.",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "Your argument is sound.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "Your conclusions are only natural when viewing\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "this situation in a more objective manner.",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "Thank you, my liege. I do not deserve such\\n",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "praise.",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "Nyerrrgh...",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "Truly, the kamunagi of Tuskur were persons of\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "great character, as leaders and as individuals.",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "As you said, Oshtor, we might have established\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "a lasting and fruitful relationship with them.",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "My liege.",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "However... my decision remains unchanged.",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "Wha--!?",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "...As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Oshtor, what're y--",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Lord Haku.",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Oshtor halts me with one raised hand, and I have\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "no choice but to keep silent.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "There is no further opposition?",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "Your will is our command, my liege. There shall\\n",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "be none that question your command.",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "Good. Then our next task would be to decide who\\n",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "to send to Tuskur...",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "Nya-HA! If that is the case, then please let--",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Nyegh!?",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "As the pudgy man begins to waddle forward, one\\n",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "glare from Vurai immediately shuts him up.",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "My liege. Please allow me to execute this task.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "My annihilation of Tuskur's feeble army shall\\n",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "be swift and inevitable.",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "The grim smile on Vurai's face is almost\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "predatory as he clenches his fists.",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "Please, my liege, a moment. My sources say that\\n",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Tuskur's military is well-trained and organized.",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "A mere show of brute force will not bring us\\n",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "victory. If it please you, allow me the honor.",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "Be silent, Raiko. I need no help from the likes\\n",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "of you.",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "Help? Perhaps you misunderstand me, Vurai.\\n",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Allow me to clarify: I shall succeed alone.",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "And what do you hope to accomplish with those\\n",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "frail scribe's-arms? Stay out of my way.",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "Hmph. However one may pride their martial\\n",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "ability, brute strength does not command the\\n",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "battlefield.",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "What is your decision, my liege?",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "Hmmm...",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Woshis, please present your assessment.",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Yes, my liege.",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "My humble opinion is that...",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "To begin with, we must secure Lord Soyankekur's\\n",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "aid in order to cross the ocean to Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "There exists a path by land, but its viability\\n",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "varies with the tide. It will not serve a large\\n",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "army.",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "Thus, a sea route would prove the far better\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "option.",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Mm. Send word to Soyankekur, then.",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "Yes, my liege. The arrangements will be made\\n",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "immediately.",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "And the rest?",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "Just as the generals seem ready to say their\\n",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "pieces again, Woshis interrupts with his calm\\n",
+   "pt": ""
+  },
+  {
+   "id": 270,
+   "en": "counsel.",
+   "pt": ""
+  },
+  {
+   "id": 271,
+   "en": "I would nominate Lord Raiko, Lord Dekopompo, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 272,
+   "en": "Lady Munechika for this task.",
+   "pt": ""
+  },
+  {
+   "id": 273,
+   "en": "Ngh...",
+   "pt": ""
+  },
+  {
+   "id": 274,
+   "en": "What...?",
+   "pt": ""
+  },
+  {
+   "id": 275,
+   "en": "Oh...?",
+   "pt": ""
+  },
+  {
+   "id": 276,
+   "en": "I would appoint Lord Raiko as marshal of this\\n",
+   "pt": ""
+  },
+  {
+   "id": 277,
+   "en": "campaign.",
+   "pt": ""
+  },
+  {
+   "id": 278,
+   "en": "As we must cross the ocean for this invasion,\\n",
+   "pt": ""
+  },
+  {
+   "id": 279,
+   "en": "our numbers will necessarily be limited.",
+   "pt": ""
+  },
+  {
+   "id": 280,
+   "en": "Moreover, Tuskur would have the advantage of\\n",
+   "pt": ""
+  },
+  {
+   "id": 281,
+   "en": "terrain. Lord Raiko would be perfectly suited.",
+   "pt": ""
+  },
+  {
+   "id": 282,
+   "en": "Hm...",
+   "pt": ""
+  },
+  {
+   "id": 283,
+   "en": "And Lord Dekopompo shall serve as our offense.",
+   "pt": ""
+  },
+  {
+   "id": 284,
+   "en": "In the previous war, he... was able to turn the\\n",
+   "pt": ""
+  },
+  {
+   "id": 285,
+   "en": "tides when faced with extremely dire\\n",
+   "pt": ""
+  },
+  {
+   "id": 286,
+   "en": "circumstances.",
+   "pt": ""
+  },
+  {
+   "id": 287,
+   "en": "I know he will be more than capable of meeting\\n",
+   "pt": ""
+  },
+  {
+   "id": 288,
+   "en": "your expectations in this war, my liege.",
+   "pt": ""
+  },
+  {
+   "id": 289,
+   "en": "Wasn't Dekopompo the one who dumped his army\\n",
+   "pt": ""
+  },
+  {
+   "id": 290,
+   "en": "into such \"dire circumstances\" in the first\\n",
+   "pt": ""
+  },
+  {
+   "id": 291,
+   "en": "place?",
+   "pt": ""
+  },
+  {
+   "id": 292,
+   "en": "And I thought I heard Mikazuchi was the one that\\n",
+   "pt": ""
+  },
+  {
+   "id": 293,
+   "en": "made it just in time to save them...",
+   "pt": ""
+  },
+  {
+   "id": 294,
+   "en": "I guess he's trying to gloss over that part,\\n",
+   "pt": ""
+  },
+  {
+   "id": 295,
+   "en": "so Dekopompo gets some credit.",
+   "pt": ""
+  },
+  {
+   "id": 296,
+   "en": "H-Hmhmhm... Very well then.",
+   "pt": ""
+  },
+  {
+   "id": 297,
+   "en": "You may leave it in my hands!",
+   "pt": ""
+  },
+  {
+   "id": 298,
+   "en": "Dekopompo energetically puffs his chest out.",
+   "pt": ""
+  },
+  {
+   "id": 299,
+   "en": "I get it... Woshis is giving him a chance to\\n",
+   "pt": ""
+  },
+  {
+   "id": 300,
+   "en": "redeem himself, in a way that doesn't hurt\\n",
+   "pt": ""
+  },
+  {
+   "id": 301,
+   "en": "his pride.",
+   "pt": ""
+  },
+  {
+   "id": 302,
+   "en": "And certainly, I believe Lady Munechika would\\n",
+   "pt": ""
+  },
+  {
+   "id": 303,
+   "en": "be the obvious choice for our defense.",
+   "pt": ""
+  },
+  {
+   "id": 304,
+   "en": "I am sure she will fight in a fashion befitting\\n",
+   "pt": ""
+  },
+  {
+   "id": 305,
+   "en": "one bestowed with the title of Guardian.",
+   "pt": ""
+  },
+  {
+   "id": 306,
+   "en": "Lord Woshis.",
+   "pt": ""
+  },
+  {
+   "id": 307,
+   "en": "It is my responsibility to defend the imperial\\n",
+   "pt": ""
+  },
+  {
+   "id": 308,
+   "en": "capital with my life, should the need ever\\n",
+   "pt": ""
+  },
+  {
+   "id": 309,
+   "en": "arise.",
+   "pt": ""
+  },
+  {
+   "id": 310,
+   "en": "This duty was granted me by our liege, and must\\n",
+   "pt": ""
+  },
+  {
+   "id": 311,
+   "en": "be held over all else. I cannot leave this\\n",
+   "pt": ""
+  },
+  {
+   "id": 312,
+   "en": "land.",
+   "pt": ""
+  },
+  {
+   "id": 313,
+   "en": "Yet the invasion of Tuskur is the will of our\\n",
+   "pt": ""
+  },
+  {
+   "id": 314,
+   "en": "liege, as well.",
+   "pt": ""
+  },
+  {
+   "id": 315,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 316,
+   "en": "Our liege's desires are our own desires.\\n",
+   "pt": ""
+  },
+  {
+   "id": 317,
+   "en": "Is this not so?",
+   "pt": ""
+  },
+  {
+   "id": 318,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 319,
+   "en": "Very well. I humbly accept this task.",
+   "pt": ""
+  },
+  {
+   "id": 320,
+   "en": "As Munechika bows her head, Woshis gives her an\\n",
+   "pt": ""
+  },
+  {
+   "id": 321,
+   "en": "apologetic look.",
+   "pt": ""
+  },
+  {
+   "id": 322,
+   "en": "And in Lady Munechika's absence, Lord Oshtor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 323,
+   "en": "her duty of defending the imperial capital falls\\n",
+   "pt": ""
+  },
+  {
+   "id": 324,
+   "en": "to you.",
+   "pt": ""
+  },
+  {
+   "id": 325,
+   "en": "...Understood.",
+   "pt": ""
+  },
+  {
+   "id": 326,
+   "en": "That is all. Lord Raiko as marshal, Lord\\n",
+   "pt": ""
+  },
+  {
+   "id": 327,
+   "en": "Dekopompo for offense, and Lady Munechika for\\n",
+   "pt": ""
+  },
+  {
+   "id": 328,
+   "en": "defense...",
+   "pt": ""
+  },
+  {
+   "id": 329,
+   "en": "These would be my nominations to lead the\\n",
+   "pt": ""
+  },
+  {
+   "id": 330,
+   "en": "conquest of Tuskur.",
+   "pt": ""
+  },
+  {
+   "id": 331,
+   "en": "My liege.",
+   "pt": ""
+  },
+  {
+   "id": 332,
+   "en": "Hm. Very well.",
+   "pt": ""
+  },
+  {
+   "id": 333,
+   "en": "Hold, Woshis.",
+   "pt": ""
+  },
+  {
+   "id": 334,
+   "en": "You have some objection?",
+   "pt": ""
+  },
+  {
+   "id": 335,
+   "en": "My name was not mentioned.",
+   "pt": ""
+  },
+  {
+   "id": 336,
+   "en": "...Indeed not. Lord Vurai, I would have you\\n",
+   "pt": ""
+  },
+  {
+   "id": 337,
+   "en": "protect the imperial capital alongside\\n",
+   "pt": ""
+  },
+  {
+   "id": 338,
+   "en": "Lord Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 339,
+   "en": "Rrrgh...",
+   "pt": ""
+  },
+  {
+   "id": 340,
+   "en": "Vurai's eyes narrow at Woshis' curt response.",
+   "pt": ""
+  },
+  {
+   "id": 341,
+   "en": "Whoa, geez... Can he really talk to him like\\n",
+   "pt": ""
+  },
+  {
+   "id": 342,
+   "en": "that? The guy looks ready to explode...",
+   "pt": ""
+  },
+  {
+   "id": 343,
+   "en": "I have read the reports from the campaign in\\n",
+   "pt": ""
+  },
+  {
+   "id": 344,
+   "en": "Uzurusha.",
+   "pt": ""
+  },
+  {
+   "id": 345,
+   "en": "It would appear you dispatched a great many of\\n",
+   "pt": ""
+  },
+  {
+   "id": 346,
+   "en": "the enemy forces on your own.",
+   "pt": ""
+  },
+  {
+   "id": 347,
+   "en": "What of it?",
+   "pt": ""
+  },
+  {
+   "id": 348,
+   "en": "It would also appear that a majority of those\\n",
+   "pt": ""
+  },
+  {
+   "id": 349,
+   "en": "you killed were nakwans.",
+   "pt": ""
+  },
+  {
+   "id": 350,
+   "en": "...What is it you are trying to say?",
+   "pt": ""
+  },
+  {
+   "id": 351,
+   "en": "As you may already know, the nakwans were forced\\n",
+   "pt": ""
+  },
+  {
+   "id": 352,
+   "en": "to fight after their families were taken hostage.",
+   "pt": ""
+  },
+  {
+   "id": 353,
+   "en": "If you had eliminated the enemy commander\\n",
+   "pt": ""
+  },
+  {
+   "id": 354,
+   "en": "sooner, the nakwans may well have surrendered.",
+   "pt": ""
+  },
+  {
+   "id": 355,
+   "en": "And much of this bloodshed could have been\\n",
+   "pt": ""
+  },
+  {
+   "id": 356,
+   "en": "avoided.",
+   "pt": ""
+  },
+  {
+   "id": 357,
+   "en": "Laughable. You would have had me show mercy to\\n",
+   "pt": ""
+  },
+  {
+   "id": 358,
+   "en": "weaklings such as those?",
+   "pt": ""
+  },
+  {
+   "id": 359,
+   "en": "Our upcoming campaign requires us to fight our\\n",
+   "pt": ""
+  },
+  {
+   "id": 360,
+   "en": "enemy in a wholly unfamiliar land.",
+   "pt": ""
+  },
+  {
+   "id": 361,
+   "en": "It is imperative that we move according to plan,\\n",
+   "pt": ""
+  },
+  {
+   "id": 362,
+   "en": "and maintain order in the ranks.",
+   "pt": ""
+  },
+  {
+   "id": 363,
+   "en": "But you have been observed to take far too much\\n",
+   "pt": ""
+  },
+  {
+   "id": 364,
+   "en": "pleasure in the thrill of battle.",
+   "pt": ""
+  },
+  {
+   "id": 365,
+   "en": "Woshis...",
+   "pt": ""
+  },
+  {
+   "id": 366,
+   "en": "One might almost think you aim to say that I am\\n",
+   "pt": ""
+  },
+  {
+   "id": 367,
+   "en": "a liability.",
+   "pt": ""
+  },
+  {
+   "id": 368,
+   "en": "All I mean to say is that each person is fit\\n",
+   "pt": ""
+  },
+  {
+   "id": 369,
+   "en": "for specific duties, and unfit for others.",
+   "pt": ""
+  },
+  {
+   "id": 370,
+   "en": "You DARE!",
+   "pt": ""
+  },
+  {
+   "id": 371,
+   "en": "Calm yourself, Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 372,
+   "en": "Rrrgh...",
+   "pt": ""
+  },
+  {
+   "id": 373,
+   "en": "Your might is a great asset to me. I promise you\\n",
+   "pt": ""
+  },
+  {
+   "id": 374,
+   "en": "that the day I need your strength will come\\n",
+   "pt": ""
+  },
+  {
+   "id": 375,
+   "en": "again.",
+   "pt": ""
+  },
+  {
+   "id": 376,
+   "en": "Such words are wasted on the likes of me...",
+   "pt": ""
+  },
+  {
+   "id": 377,
+   "en": "Thus do I ask you to stand down. Preserve that\\n",
+   "pt": ""
+  },
+  {
+   "id": 378,
+   "en": "strength, until the day comes when I require\\n",
+   "pt": ""
+  },
+  {
+   "id": 379,
+   "en": "it again.",
+   "pt": ""
+  },
+  {
+   "id": 380,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 381,
+   "en": "Woshis' words seem harsh, but with the Mikado's\\n",
+   "pt": ""
+  },
+  {
+   "id": 382,
+   "en": "support behind them, there's not much Vurai can\\n",
+   "pt": ""
+  },
+  {
+   "id": 383,
+   "en": "say.",
+   "pt": ""
+  },
+  {
+   "id": 384,
+   "en": "...As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 385,
+   "en": "Although his reluctance is clear, Vurai finally\\n",
+   "pt": ""
+  },
+  {
+   "id": 386,
+   "en": "backs off, calm and stone-faced.",
+   "pt": ""
+  },
+  {
+   "id": 387,
+   "en": "As for Lord Mikazuchi, I wish for you to\\n",
+   "pt": ""
+  },
+  {
+   "id": 388,
+   "en": "continue the eradication of remaining Uzurushan\\n",
+   "pt": ""
+  },
+  {
+   "id": 389,
+   "en": "resistance.",
+   "pt": ""
+  },
+  {
+   "id": 390,
+   "en": "Mikazuchi's kept his silence through all this\\n",
+   "pt": ""
+  },
+  {
+   "id": 391,
+   "en": "chaos, but seems to have no qualms with his\\n",
+   "pt": ""
+  },
+  {
+   "id": 392,
+   "en": "task.",
+   "pt": ""
+  },
+  {
+   "id": 393,
+   "en": "Very well.",
+   "pt": ""
+  },
+  {
+   "id": 394,
+   "en": "That is his only response, along with a nod.",
+   "pt": ""
+  },
+  {
+   "id": 395,
+   "en": "Woshis continues to instruct the government and\\n",
+   "pt": ""
+  },
+  {
+   "id": 396,
+   "en": "military officials lining the hall.",
+   "pt": ""
+  },
+  {
+   "id": 397,
+   "en": "Damn, he's good. He managed to organize all\\n",
+   "pt": ""
+  },
+  {
+   "id": 398,
+   "en": "these temperamental individuals just like\\n",
+   "pt": ""
+  },
+  {
+   "id": 399,
+   "en": "that.",
+   "pt": ""
+  },
+  {
+   "id": 400,
+   "en": "I'd have figured him to be much more helpless\\n",
+   "pt": ""
+  },
+  {
+   "id": 401,
+   "en": "from his looks, but I guess I was wrong.",
+   "pt": ""
+  },
+  {
+   "id": 402,
+   "en": "The Mikado nods approvingly from his throne.",
+   "pt": ""
+  },
+  {
+   "id": 403,
+   "en": "Looks like that Woshis guy has my brother's\\n",
+   "pt": ""
+  },
+  {
+   "id": 404,
+   "en": "complete trust.",
+   "pt": ""
+  },
+  {
+   "id": 405,
+   "en": "He's not skilled on the field like Oshtor and\\n",
+   "pt": ""
+  },
+  {
+   "id": 406,
+   "en": "the rest, but I guess he's a master of all things\\n",
+   "pt": ""
+  },
+  {
+   "id": 407,
+   "en": "political.",
+   "pt": ""
+  },
+  {
+   "id": 408,
+   "en": "Woshis, huh...",
+   "pt": ""
+  },
+  {
+   "id": 409,
+   "en": "The conference eventually comes to an end, and\\n",
+   "pt": ""
+  },
+  {
+   "id": 410,
+   "en": "the officials begin filing out one by one.",
+   "pt": ""
+  },
+  {
+   "id": 411,
+   "en": "Official",
+   "pt": ""
+  },
+  {
+   "id": 412,
+   "en": "To have a man of such questionable background\\n",
+   "pt": ""
+  },
+  {
+   "id": 413,
+   "en": "as subordinate... Learn to temper your caprice,\\n",
+   "pt": ""
+  },
+  {
+   "id": 414,
+   "en": "Lord Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 415,
+   "en": "Official",
+   "pt": ""
+  },
+  {
+   "id": 416,
+   "en": "And you! I hope you do not forget that our\\n",
+   "pt": ""
+  },
+  {
+   "id": 417,
+   "en": "liege's great magnanimity is the only reason\\n",
+   "pt": ""
+  },
+  {
+   "id": 418,
+   "en": "you're here.",
+   "pt": ""
+  },
+  {
+   "id": 419,
+   "en": "Sure. Whatever.",
+   "pt": ""
+  },
+  {
+   "id": 420,
+   "en": "As we leave, we're bombarded on all sides with\\n",
+   "pt": ""
+  },
+  {
+   "id": 421,
+   "en": "harsh criticism. I keep my face polite and\\n",
+   "pt": ""
+  },
+  {
+   "id": 422,
+   "en": "blank.",
+   "pt": ""
+  },
+  {
+   "id": 423,
+   "en": "I thank you for your words of caution.",
+   "pt": ""
+  },
+  {
+   "id": 424,
+   "en": "On the other hand, Oshtor turns to them and\\n",
+   "pt": ""
+  },
+  {
+   "id": 425,
+   "en": "gives a grand bow in response.",
+   "pt": ""
+  },
+  {
+   "id": 426,
+   "en": "I guess he doesn't want to cause even more\\n",
+   "pt": ""
+  },
+  {
+   "id": 427,
+   "en": "trouble by retorting back at them.",
+   "pt": ""
+  },
+  {
+   "id": 428,
+   "en": "Well, he'd never have become an Imperial Guard\\n",
+   "pt": ""
+  },
+  {
+   "id": 429,
+   "en": "if he couldn't do something as simple as this...",
+   "pt": ""
+  },
+  {
+   "id": 430,
+   "en": "In any case, no point in me staying in an awful\\n",
+   "pt": ""
+  },
+  {
+   "id": 431,
+   "en": "place like this. I'd better get back to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 432,
+   "en": "Hakurokaku...",
+   "pt": ""
+  },
+  {
+   "id": 433,
+   "en": "But just as I'm thinking to myself--",
+   "pt": ""
+  },
+  {
+   "id": 434,
+   "en": "...Hm?",
+   "pt": ""
+  },
+  {
+   "id": 435,
+   "en": "My vision goes completely dark.",
+   "pt": ""
+  },
+  {
+   "id": 436,
+   "en": "I look up to see what's going on, and find a\\n",
+   "pt": ""
+  },
+  {
+   "id": 437,
+   "en": "giant wall before me.",
+   "pt": ""
+  },
+  {
+   "id": 438,
+   "en": "I'm pretty sure this path didn't lead to a\\n",
+   "pt": ""
+  },
+  {
+   "id": 439,
+   "en": "dead end...?",
+   "pt": ""
+  },
+  {
+   "id": 440,
+   "en": "Gah!?",
+   "pt": ""
+  },
+  {
+   "id": 441,
+   "en": "Vurai!?",
+   "pt": ""
+  },
+  {
+   "id": 442,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 443,
+   "en": "Vurai looks down at me with cold, sharp eyes,\\n",
+   "pt": ""
+  },
+  {
+   "id": 444,
+   "en": "as though he's trying to intimidate me.",
+   "pt": ""
+  },
+  {
+   "id": 445,
+   "en": "I'm sure he could kill someone with his stare\\n",
+   "pt": ""
+  },
+  {
+   "id": 446,
+   "en": "alone.",
+   "pt": ""
+  },
+  {
+   "id": 447,
+   "en": "Uh... Can I help you?",
+   "pt": ""
+  },
+  {
+   "id": 448,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 449,
+   "en": "It almost feels like he can't hear a single\\n",
+   "pt": ""
+  },
+  {
+   "id": 450,
+   "en": "thing I say.",
+   "pt": ""
+  },
+  {
+   "id": 451,
+   "en": "Vurai stares at me and Oshtor in cold silence\\n",
+   "pt": ""
+  },
+  {
+   "id": 452,
+   "en": "for a while...",
+   "pt": ""
+  },
+  {
+   "id": 453,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 454,
+   "en": "And eventually, he turns and leaves.",
+   "pt": ""
+  },
+  {
+   "id": 455,
+   "en": "I can't help but let out a sigh of relief.",
+   "pt": ""
+  },
+  {
+   "id": 456,
+   "en": "H-Holy shit... that was scary...",
+   "pt": ""
+  },
+  {
+   "id": 457,
+   "en": "I am sorry. The fault is mine. Vurai does not\\n",
+   "pt": ""
+  },
+  {
+   "id": 458,
+   "en": "think very highly of me.",
+   "pt": ""
+  },
+  {
+   "id": 459,
+   "en": "I once managed to tarnish his reputation as\\n",
+   "pt": ""
+  },
+  {
+   "id": 460,
+   "en": "undefeated champion by besting him in a\\n",
+   "pt": ""
+  },
+  {
+   "id": 461,
+   "en": "tournament.",
+   "pt": ""
+  },
+  {
+   "id": 462,
+   "en": "It took all my cunning to outsmart him and\\n",
+   "pt": ""
+  },
+  {
+   "id": 463,
+   "en": "claim victory, but he deemed my strategy\\n",
+   "pt": ""
+  },
+  {
+   "id": 464,
+   "en": "despicable.",
+   "pt": ""
+  },
+  {
+   "id": 465,
+   "en": "A wry laugh escapes Oshtor as he speaks.",
+   "pt": ""
+  },
+  {
+   "id": 466,
+   "en": "Wait, he actually managed to beat Vurai\\n",
+   "pt": ""
+  },
+  {
+   "id": 467,
+   "en": "before...?",
+   "pt": ""
+  },
+  {
+   "id": 468,
+   "en": "God. Oshtor's a monster too.",
+   "pt": ""
+  },
+  {
+   "id": 469,
+   "en": "Vurai, huh...",
+   "pt": ""
+  },
+  {
+   "id": 470,
+   "en": "All the generals besides Munechika seem pretty\\n",
+   "pt": ""
+  },
+  {
+   "id": 471,
+   "en": "quirky, but I might never see eye to eye with\\n",
+   "pt": ""
+  },
+  {
+   "id": 472,
+   "en": "that guy.",
+   "pt": ""
+  },
+  {
+   "id": 473,
+   "en": "You must not speak so. That man's loyalty to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 474,
+   "en": "Mikado is beyond reproach. None compare as an\\n",
+   "pt": ""
+  },
+  {
+   "id": 475,
+   "en": "ally.",
+   "pt": ""
+  },
+  {
+   "id": 476,
+   "en": "As an ally... huh?",
+   "pt": ""
+  },
+  {
+   "id": 477,
+   "en": "But it did look like he held a fair amount of\\n",
+   "pt": ""
+  },
+  {
+   "id": 478,
+   "en": "animosity toward Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 479,
+   "en": "Guess the existence of my br--the Mikado is\\n",
+   "pt": ""
+  },
+  {
+   "id": 480,
+   "en": "absolute enough to unite them all.",
+   "pt": ""
+  },
+  {
+   "id": 481,
+   "en": "I really don't want to be thrown in the\\n",
+   "pt": ""
+  },
+  {
+   "id": 482,
+   "en": "spotlight like that again... Come on, Bro,\\n",
+   "pt": ""
+  },
+  {
+   "id": 483,
+   "en": "give me a break...",
+   "pt": ""
+  },
+  {
+   "id": 484,
+   "en": "Later that night, Raiko sits in a room within\\n",
+   "pt": ""
+  },
+  {
+   "id": 485,
+   "en": "the palace, deep in thought.",
+   "pt": ""
+  },
+  {
+   "id": 486,
+   "en": "I do not understand...",
+   "pt": ""
+  },
+  {
+   "id": 487,
+   "en": "Does something trouble you, Lord Raiko...?",
+   "pt": ""
+  },
+  {
+   "id": 488,
+   "en": "Yes. This invasion of Tuskur... it feels much\\n",
+   "pt": ""
+  },
+  {
+   "id": 489,
+   "en": "too rushed. Why would our liege rush to such\\n",
+   "pt": ""
+  },
+  {
+   "id": 490,
+   "en": "a decision?",
+   "pt": ""
+  },
+  {
+   "id": 491,
+   "en": "What are your thoughts on this, Shichirya?",
+   "pt": ""
+  },
+  {
+   "id": 492,
+   "en": "...I'm afraid I cannot say. Perhaps it is simply\\n",
+   "pt": ""
+  },
+  {
+   "id": 493,
+   "en": "beyond us to try to understand the mind of a\\n",
+   "pt": ""
+  },
+  {
+   "id": 494,
+   "en": "god...",
+   "pt": ""
+  },
+  {
+   "id": 495,
+   "en": "Haha... Perhaps that is true. Even I do not\\n",
+   "pt": ""
+  },
+  {
+   "id": 496,
+   "en": "have an answer to that.",
+   "pt": ""
+  },
+  {
+   "id": 497,
+   "en": "Perhaps our liege believes his prior military\\n",
+   "pt": ""
+  },
+  {
+   "id": 498,
+   "en": "passivity is to blame for the Uzurushan invasion...?",
+   "pt": ""
+  },
+  {
+   "id": 499,
+   "en": "That was my first theory.",
+   "pt": ""
+  },
+  {
+   "id": 500,
+   "en": "However, there was far too much amiss with\\n",
+   "pt": ""
+  },
+  {
+   "id": 501,
+   "en": "today's assembly. He is moving far too\\n",
+   "pt": ""
+  },
+  {
+   "id": 502,
+   "en": "quickly...",
+   "pt": ""
+  },
+  {
+   "id": 503,
+   "en": "I can only assume that a new factor has been\\n",
+   "pt": ""
+  },
+  {
+   "id": 504,
+   "en": "added to the equation.",
+   "pt": ""
+  },
+  {
+   "id": 505,
+   "en": "A... new factor?",
+   "pt": ""
+  },
+  {
+   "id": 506,
+   "en": "Yes. It may be appalling to say so... but\\n",
+   "pt": ""
+  },
+  {
+   "id": 507,
+   "en": "perhaps... our liege does not have much longer\\n",
+   "pt": ""
+  },
+  {
+   "id": 508,
+   "en": "to live.",
+   "pt": ""
+  },
+  {
+   "id": 509,
+   "en": "Lord Raiko!? Such talk is--",
+   "pt": ""
+  },
+  {
+   "id": 510,
+   "en": "You believe it blasphemous? Yet if a new age is\\n",
+   "pt": ""
+  },
+  {
+   "id": 511,
+   "en": "dawning on this land, I will not sit idly by...",
+   "pt": ""
+  },
+  {
+   "id": 512,
+   "en": "Shichirya.",
+   "pt": ""
+  },
+  {
+   "id": 513,
+   "en": "Sir.",
+   "pt": ""
+  },
+  {
+   "id": 514,
+   "en": "The time may soon come when I ask you to act\\n",
+   "pt": ""
+  },
+  {
+   "id": 515,
+   "en": "where I cannot. Matters may shortly become...\\n",
+   "pt": ""
+  },
+  {
+   "id": 516,
+   "en": "chaotic.",
+   "pt": ""
+  },
+  {
+   "id": 517,
+   "en": "As you command...",
+   "pt": ""
+  }
+ ]
+}

@@ -1,0 +1,1355 @@
+{
+ "file": "30_05_000S.BIN",
+ "lines": [
+  {
+   "id": 0,
+   "en": "Kuon, where to next?",
+   "pt": ""
+  },
+  {
+   "id": 1,
+   "en": "Take a right on the next corner.\\n",
+   "pt": ""
+  },
+  {
+   "id": 2,
+   "en": "From there, it's a straight shot to a water\\n",
+   "pt": ""
+  },
+  {
+   "id": 3,
+   "en": "channel.",
+   "pt": ""
+  },
+  {
+   "id": 4,
+   "en": "Got it. Rulutieh, careful not to fall.",
+   "pt": ""
+  },
+  {
+   "id": 5,
+   "en": "Y-Yes... Thank you. Cocopo, please be careful...",
+   "pt": ""
+  },
+  {
+   "id": 6,
+   "en": "♪♪♪♪♪...",
+   "pt": ""
+  },
+  {
+   "id": 7,
+   "en": "We've been walking for quite a while.\\n",
+   "pt": ""
+  },
+  {
+   "id": 8,
+   "en": "Wonder what's above us right now...",
+   "pt": ""
+  },
+  {
+   "id": 9,
+   "en": "You kinda lose track of directions when everything\\n",
+   "pt": ""
+  },
+  {
+   "id": 10,
+   "en": "keeps twisting and turning like this.",
+   "pt": ""
+  },
+  {
+   "id": 11,
+   "en": "Wooow, look how huge that water channel is.",
+   "pt": ""
+  },
+  {
+   "id": 12,
+   "en": "Whoa, a river? That's a river, right?",
+   "pt": ""
+  },
+  {
+   "id": 13,
+   "en": "The water channel before us is about as wide\\n",
+   "pt": ""
+  },
+  {
+   "id": 14,
+   "en": "as the main street.",
+   "pt": ""
+  },
+  {
+   "id": 15,
+   "en": "Multiple small waterways flow into it, like\\n",
+   "pt": ""
+  },
+  {
+   "id": 16,
+   "en": "angular tributaries.",
+   "pt": ""
+  },
+  {
+   "id": 17,
+   "en": "Upstream is a slight slope, and there are large\\n",
+   "pt": ""
+  },
+  {
+   "id": 18,
+   "en": "bars that keep anyone from going further forward.",
+   "pt": ""
+  },
+  {
+   "id": 19,
+   "en": "One, two, three... Here. It's this one.",
+   "pt": ""
+  },
+  {
+   "id": 20,
+   "en": "Kuon grabs the bar and begins to rotate it.",
+   "pt": ""
+  },
+  {
+   "id": 21,
+   "en": "There...",
+   "pt": ""
+  },
+  {
+   "id": 22,
+   "en": "After a little while, the bar comes loose from\\n",
+   "pt": ""
+  },
+  {
+   "id": 23,
+   "en": "the floor, unscrewed.",
+   "pt": ""
+  },
+  {
+   "id": 24,
+   "en": "With the bar loose, there's a gap just wide\\n",
+   "pt": ""
+  },
+  {
+   "id": 25,
+   "en": "enough for a person to get through.",
+   "pt": ""
+  },
+  {
+   "id": 26,
+   "en": "If we climb this all the way up, it should lead\\n",
+   "pt": ""
+  },
+  {
+   "id": 27,
+   "en": "onto the palace grounds.",
+   "pt": ""
+  },
+  {
+   "id": 28,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 29,
+   "en": "We rip the map up into meaningless shreds, then\\n",
+   "pt": ""
+  },
+  {
+   "id": 30,
+   "en": "throw them into the water channel.",
+   "pt": ""
+  },
+  {
+   "id": 31,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 32,
+   "en": "...Well?",
+   "pt": ""
+  },
+  {
+   "id": 33,
+   "en": "All clear. There's no one around.",
+   "pt": ""
+  },
+  {
+   "id": 34,
+   "en": "Nice. Looks like we made it in.",
+   "pt": ""
+  },
+  {
+   "id": 35,
+   "en": "Hm... So where exactly is this?",
+   "pt": ""
+  },
+  {
+   "id": 36,
+   "en": "It looks to be the garden near the inner\\n",
+   "pt": ""
+  },
+  {
+   "id": 37,
+   "en": "building.",
+   "pt": ""
+  },
+  {
+   "id": 38,
+   "en": "♪♪♪♪?",
+   "pt": ""
+  },
+  {
+   "id": 39,
+   "en": "Shhh...! Cocopo, please... we need you to be\\n",
+   "pt": ""
+  },
+  {
+   "id": 40,
+   "en": "quiet.",
+   "pt": ""
+  },
+  {
+   "id": 41,
+   "en": "Haku, I don't think we have much time. We might\\n",
+   "pt": ""
+  },
+  {
+   "id": 42,
+   "en": "only have moments until a patrol walks by.",
+   "pt": ""
+  },
+  {
+   "id": 43,
+   "en": "Uruuru, Saraana, we made it in just like we\\n",
+   "pt": ""
+  },
+  {
+   "id": 44,
+   "en": "planned. Can you take care of the rest?",
+   "pt": ""
+  },
+  {
+   "id": 45,
+   "en": "As you wish.",
+   "pt": ""
+  },
+  {
+   "id": 46,
+   "en": "Veiled from the eyes of heaven,\\n",
+   "pt": ""
+  },
+  {
+   "id": 47,
+   "en": "veiled from the eyes of the sun...",
+   "pt": ""
+  },
+  {
+   "id": 48,
+   "en": "Bend natural law to our Master's will,\\n",
+   "pt": ""
+  },
+  {
+   "id": 49,
+   "en": "and open the path.",
+   "pt": ""
+  },
+  {
+   "id": 50,
+   "en": "A mist...?",
+   "pt": ""
+  },
+  {
+   "id": 51,
+   "en": "Whooaa. Look, it's all foggy!",
+   "pt": ""
+  },
+  {
+   "id": 52,
+   "en": "After Saraana and Uruuru close their eyes and\\n",
+   "pt": ""
+  },
+  {
+   "id": 53,
+   "en": "chant, a white mist begins to form around us.",
+   "pt": ""
+  },
+  {
+   "id": 54,
+   "en": "It's this mist...",
+   "pt": ""
+  },
+  {
+   "id": 55,
+   "en": "Now they cannot see us.",
+   "pt": ""
+  },
+  {
+   "id": 56,
+   "en": "We have shifted the planes. If we follow this\\n",
+   "pt": ""
+  },
+  {
+   "id": 57,
+   "en": "path, no one should be able to detect us.",
+   "pt": ""
+  },
+  {
+   "id": 58,
+   "en": "This way.",
+   "pt": ""
+  },
+  {
+   "id": 59,
+   "en": "Please, follow us.",
+   "pt": ""
+  },
+  {
+   "id": 60,
+   "en": "Hey, Rulie, what exactly does all that mean?",
+   "pt": ""
+  },
+  {
+   "id": 61,
+   "en": "Um... well... I think we can... reach where Sir\\n",
+   "pt": ""
+  },
+  {
+   "id": 62,
+   "en": "Oshtor is without anyone finding us...? I think?",
+   "pt": ""
+  },
+  {
+   "id": 63,
+   "en": "Oooh, you actually understood all that, Rulie?\\n",
+   "pt": ""
+  },
+  {
+   "id": 64,
+   "en": "But are you sure it'll be that simple?",
+   "pt": ""
+  },
+  {
+   "id": 65,
+   "en": "Well...",
+   "pt": ""
+  },
+  {
+   "id": 66,
+   "en": "Um... are you sure we'll be all right?",
+   "pt": ""
+  },
+  {
+   "id": 67,
+   "en": "Hm... I don't think there's much to worry about.\\n",
+   "pt": ""
+  },
+  {
+   "id": 68,
+   "en": "Those two should be able to take care of it.",
+   "pt": ""
+  },
+  {
+   "id": 69,
+   "en": "You can tell?",
+   "pt": ""
+  },
+  {
+   "id": 70,
+   "en": "Yes... I've got a good hunch.",
+   "pt": ""
+  },
+  {
+   "id": 71,
+   "en": "Are you serious...?",
+   "pt": ""
+  },
+  {
+   "id": 72,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 73,
+   "en": "Haku, did you know that they could do this?",
+   "pt": ""
+  },
+  {
+   "id": 74,
+   "en": "Do this...? Oh, you mean the \"path\" thing?",
+   "pt": ""
+  },
+  {
+   "id": 75,
+   "en": "Well, yeah. I've actually used it a number of\\n",
+   "pt": ""
+  },
+  {
+   "id": 76,
+   "en": "times already.",
+   "pt": ""
+  },
+  {
+   "id": 77,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 78,
+   "en": "What's wrong?",
+   "pt": ""
+  },
+  {
+   "id": 79,
+   "en": "No, it's nothing. Some things you're just better\\n",
+   "pt": ""
+  },
+  {
+   "id": 80,
+   "en": "off not knowing, I guess.",
+   "pt": ""
+  },
+  {
+   "id": 81,
+   "en": "Huh? Wait, what's that supposed to mean...?",
+   "pt": ""
+  },
+  {
+   "id": 82,
+   "en": "S-Somebody's coming.",
+   "pt": ""
+  },
+  {
+   "id": 83,
+   "en": "We can see multiple shadows heading our way.",
+   "pt": ""
+  },
+  {
+   "id": 84,
+   "en": "Worry not.",
+   "pt": ""
+  },
+  {
+   "id": 85,
+   "en": "Please rest assured. They will not take notice\\n",
+   "pt": ""
+  },
+  {
+   "id": 86,
+   "en": "of anything we do.",
+   "pt": ""
+  },
+  {
+   "id": 87,
+   "en": "Not anything?",
+   "pt": ""
+  },
+  {
+   "id": 88,
+   "en": "Heeey!",
+   "pt": ""
+  },
+  {
+   "id": 89,
+   "en": "Shinonon suddenly walks away from Kiwru, and heads\\n",
+   "pt": ""
+  },
+  {
+   "id": 90,
+   "en": "for the shadows while waving her hand cheerily.",
+   "pt": ""
+  },
+  {
+   "id": 91,
+   "en": "Gah--!?",
+   "pt": ""
+  },
+  {
+   "id": 92,
+   "en": "Shinonon!?",
+   "pt": ""
+  },
+  {
+   "id": 93,
+   "en": "...Huh?",
+   "pt": ""
+  },
+  {
+   "id": 94,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 95,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 96,
+   "en": "Soldier",
+   "pt": ""
+  },
+  {
+   "id": 97,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 98,
+   "en": "...What...?",
+   "pt": ""
+  },
+  {
+   "id": 99,
+   "en": "But the patrol doesn't even seem to notice her.",
+   "pt": ""
+  },
+  {
+   "id": 100,
+   "en": "Actually, the soldiers' bodies just phase through\\n",
+   "pt": ""
+  },
+  {
+   "id": 101,
+   "en": "hers as they walk past obliviously.",
+   "pt": ""
+  },
+  {
+   "id": 102,
+   "en": "Whooaa, so cool! Did you see that, Kiwru!?",
+   "pt": ""
+  },
+  {
+   "id": 103,
+   "en": "Shinonon, fascinated, keeps pace with them as she\\n",
+   "pt": ""
+  },
+  {
+   "id": 104,
+   "en": "waggles her hand in and out of the soldiers'\\n",
+   "pt": ""
+  },
+  {
+   "id": 105,
+   "en": "shins.",
+   "pt": ""
+  },
+  {
+   "id": 106,
+   "en": "*Sigh*... Please don't scare me like that...",
+   "pt": ""
+  },
+  {
+   "id": 107,
+   "en": "Now that is quite an impressive sight. A fellow\\n",
+   "pt": ""
+  },
+  {
+   "id": 108,
+   "en": "cannot help but marvel at such a spectacle.",
+   "pt": ""
+  },
+  {
+   "id": 109,
+   "en": "Didn't think it'd work THAT well. Holy shit.",
+   "pt": ""
+  },
+  {
+   "id": 110,
+   "en": "A warning.",
+   "pt": ""
+  },
+  {
+   "id": 111,
+   "en": "Please do not stray from our barrier. If you\\n",
+   "pt": ""
+  },
+  {
+   "id": 112,
+   "en": "wander off, you may never return to reality.",
+   "pt": ""
+  },
+  {
+   "id": 113,
+   "en": "Sh-Shinonon! Come back! You can't go off on your\\n",
+   "pt": ""
+  },
+  {
+   "id": 114,
+   "en": "own like that.",
+   "pt": ""
+  },
+  {
+   "id": 115,
+   "en": "Hm?",
+   "pt": ""
+  },
+  {
+   "id": 116,
+   "en": "Aw, Kiwru. Do you need me to hold your hand?\\n",
+   "pt": ""
+  },
+  {
+   "id": 117,
+   "en": "I guess a woman's gotta make sure a man doesn't\\n",
+   "pt": ""
+  },
+  {
+   "id": 118,
+   "en": "feel scared, right?",
+   "pt": ""
+  },
+  {
+   "id": 119,
+   "en": "*Sigh*...",
+   "pt": ""
+  },
+  {
+   "id": 120,
+   "en": "Ngh...!",
+   "pt": ""
+  },
+  {
+   "id": 121,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 122,
+   "en": "Why don't you just admit to your crimes,\\n",
+   "pt": ""
+  },
+  {
+   "id": 123,
+   "en": "Lord Oshtor?",
+   "pt": ""
+  },
+  {
+   "id": 124,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 125,
+   "en": "The evidence against you is undeniable.\\n",
+   "pt": ""
+  },
+  {
+   "id": 126,
+   "en": "Staying silent will not help your cause.",
+   "pt": ""
+  },
+  {
+   "id": 127,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 128,
+   "en": "...Ghh!",
+   "pt": ""
+  },
+  {
+   "id": 129,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 130,
+   "en": "We serve a different general, but we all looked up\\n",
+   "pt": ""
+  },
+  {
+   "id": 131,
+   "en": "to you. Please--do not disgrace yourself further.",
+   "pt": ""
+  },
+  {
+   "id": 132,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 133,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 134,
+   "en": "...I'm afraid this must continue, then. As long as\\n",
+   "pt": ""
+  },
+  {
+   "id": 135,
+   "en": "you keep silent, you will be whipped and lashed.",
+   "pt": ""
+  },
+  {
+   "id": 136,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 137,
+   "en": "If you will not tell us where Lady Honoka has\\n",
+   "pt": ""
+  },
+  {
+   "id": 138,
+   "en": "hidden herself, we will make you.",
+   "pt": ""
+  },
+  {
+   "id": 139,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 140,
+   "en": "I suggest you prepare--",
+   "pt": ""
+  },
+  {
+   "id": 141,
+   "en": "Gah...!",
+   "pt": ""
+  },
+  {
+   "id": 142,
+   "en": "The first thing we hear upon entering the prison\\n",
+   "pt": ""
+  },
+  {
+   "id": 143,
+   "en": "is the sound of a whip hitting flesh.",
+   "pt": ""
+  },
+  {
+   "id": 144,
+   "en": "A rasping wheeze of pain soon follows.\\n",
+   "pt": ""
+  },
+  {
+   "id": 145,
+   "en": "The scent of blood hangs heavy in the air...",
+   "pt": ""
+  },
+  {
+   "id": 146,
+   "en": "We've arrived in the middle of Oshtor's interrogation.",
+   "pt": ""
+  },
+  {
+   "id": 147,
+   "en": "Dear brother!!",
+   "pt": ""
+  },
+  {
+   "id": 148,
+   "en": "Once we exit the \"path,\" Nekone shouts out and\\n",
+   "pt": ""
+  },
+  {
+   "id": 149,
+   "en": "starts towards Oshtor. I quickly grab hold of her\\n",
+   "pt": ""
+  },
+  {
+   "id": 150,
+   "en": "before she can blow our cover.",
+   "pt": ""
+  },
+  {
+   "id": 151,
+   "en": "Hmngh!?",
+   "pt": ""
+  },
+  {
+   "id": 152,
+   "en": "Don't be an idiot! If we make a scene now,\\n",
+   "pt": ""
+  },
+  {
+   "id": 153,
+   "en": "they're going to find us!",
+   "pt": ""
+  },
+  {
+   "id": 154,
+   "en": "Mngh! Mmmf!!",
+   "pt": ""
+  },
+  {
+   "id": 155,
+   "en": "Shh! Someone's coming from behind us!",
+   "pt": ""
+  },
+  {
+   "id": 156,
+   "en": "I lift Nekone and quickly hide behind a pillar.",
+   "pt": ""
+  },
+  {
+   "id": 157,
+   "en": "Vurai the Vanguard...",
+   "pt": ""
+  },
+  {
+   "id": 158,
+   "en": "Has he revealed the location of the vixen yet?",
+   "pt": ""
+  },
+  {
+   "id": 159,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 160,
+   "en": "N-No, sir... Not yet. I am terribly sorry.",
+   "pt": ""
+  },
+  {
+   "id": 161,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 162,
+   "en": "No matter how much pain we cause him,\\n",
+   "pt": ""
+  },
+  {
+   "id": 163,
+   "en": "he refuses to speak...",
+   "pt": ""
+  },
+  {
+   "id": 164,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 165,
+   "en": "I suppose we should have expected such resolve\\n",
+   "pt": ""
+  },
+  {
+   "id": 166,
+   "en": "of Lord Oshtor...",
+   "pt": ""
+  },
+  {
+   "id": 167,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 168,
+   "en": "The two soldiers immediately fall silent,\\n",
+   "pt": ""
+  },
+  {
+   "id": 169,
+   "en": "shuddering as Vurai glares at them--eyes blazing.",
+   "pt": ""
+  },
+  {
+   "id": 170,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 171,
+   "en": "I-I... I meant nothing by that, sir.",
+   "pt": ""
+  },
+  {
+   "id": 172,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 173,
+   "en": "Vurai coldly stares down at the bound Oshtor,\\n",
+   "pt": ""
+  },
+  {
+   "id": 174,
+   "en": "chained and bowed.",
+   "pt": ""
+  },
+  {
+   "id": 175,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 176,
+   "en": "...The man I once considered my equal has fallen\\n",
+   "pt": ""
+  },
+  {
+   "id": 177,
+   "en": "far indeed.",
+   "pt": ""
+  },
+  {
+   "id": 178,
+   "en": "Ghh...Vurai...",
+   "pt": ""
+  },
+  {
+   "id": 179,
+   "en": "What is it...? Begging for your life now?",
+   "pt": ""
+  },
+  {
+   "id": 180,
+   "en": "Her Highness... Is she safe...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 181,
+   "en": "What is her... condition...?",
+   "pt": ""
+  },
+  {
+   "id": 182,
+   "en": "You... You still spout these absurd pretenses!?\\n",
+   "pt": ""
+  },
+  {
+   "id": 183,
+   "en": "She is safe because YOU have been locked in here!",
+   "pt": ""
+  },
+  {
+   "id": 184,
+   "en": "I see...",
+   "pt": ""
+  },
+  {
+   "id": 185,
+   "en": "How long do you intend on continuing this\\n",
+   "pt": ""
+  },
+  {
+   "id": 186,
+   "en": "pathetic display?",
+   "pt": ""
+  },
+  {
+   "id": 187,
+   "en": "Why did you not use the power of the Akuruka to\\n",
+   "pt": ""
+  },
+  {
+   "id": 188,
+   "en": "evade capture? A man of your ability could have\\n",
+   "pt": ""
+  },
+  {
+   "id": 189,
+   "en": "escaped easily.",
+   "pt": ""
+  },
+  {
+   "id": 190,
+   "en": "...It is simple.",
+   "pt": ""
+  },
+  {
+   "id": 191,
+   "en": "I have no reason to run or hide.",
+   "pt": ""
+  },
+  {
+   "id": 192,
+   "en": "Still you persist in this facade of loyalty?\\n",
+   "pt": ""
+  },
+  {
+   "id": 193,
+   "en": "Do you intend for your death to prove your\\n",
+   "pt": ""
+  },
+  {
+   "id": 194,
+   "en": "innocence?",
+   "pt": ""
+  },
+  {
+   "id": 195,
+   "en": "Words are not necessary. My life belongs to the\\n",
+   "pt": ""
+  },
+  {
+   "id": 196,
+   "en": "imperial house... I remain loyal to Her Highness.",
+   "pt": ""
+  },
+  {
+   "id": 197,
+   "en": "Laughable. And what do you believe can come of that?",
+   "pt": ""
+  },
+  {
+   "id": 198,
+   "en": "Be you guilty or innocent, I have no reason to\\n",
+   "pt": ""
+  },
+  {
+   "id": 199,
+   "en": "pledge my loyalty to a girl as weak as she!",
+   "pt": ""
+  },
+  {
+   "id": 200,
+   "en": "Vurai... have you gone mad...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 201,
+   "en": "Such a statement is treachery to the throne...\\n",
+   "pt": ""
+  },
+  {
+   "id": 202,
+   "en": "Know your place!",
+   "pt": ""
+  },
+  {
+   "id": 203,
+   "en": "Silence! Our glorious liege has passed on.\\n",
+   "pt": ""
+  },
+  {
+   "id": 204,
+   "en": "The powerless have no right to speak of lofty\\n",
+   "pt": ""
+  },
+  {
+   "id": 205,
+   "en": "ideals.",
+   "pt": ""
+  },
+  {
+   "id": 206,
+   "en": "I have finally realized this. Yes...\\n",
+   "pt": ""
+  },
+  {
+   "id": 207,
+   "en": "Yamato can only be governed by one who wields\\n",
+   "pt": ""
+  },
+  {
+   "id": 208,
+   "en": "true power!",
+   "pt": ""
+  },
+  {
+   "id": 209,
+   "en": "And so you would put yourself forth for the task...\\n",
+   "pt": ""
+  },
+  {
+   "id": 210,
+   "en": "Vurai.",
+   "pt": ""
+  },
+  {
+   "id": 211,
+   "en": "No! The heavens alone decide who reigns supreme!\\n",
+   "pt": ""
+  },
+  {
+   "id": 212,
+   "en": "But a girl of such weakness will never be the\\n",
+   "pt": ""
+  },
+  {
+   "id": 213,
+   "en": "Mikado!",
+   "pt": ""
+  },
+  {
+   "id": 214,
+   "en": "Oshtor, you shall understand that the truly strong\\n",
+   "pt": ""
+  },
+  {
+   "id": 215,
+   "en": "are the truly righteous!",
+   "pt": ""
+  },
+  {
+   "id": 216,
+   "en": "With our liege gone, we must prove Yamato's\\n",
+   "pt": ""
+  },
+  {
+   "id": 217,
+   "en": "unwavering might! One so weak can never inherit\\n",
+   "pt": ""
+  },
+  {
+   "id": 218,
+   "en": "the throne!",
+   "pt": ""
+  },
+  {
+   "id": 219,
+   "en": "Vurai... why? Why has a man like yourself--",
+   "pt": ""
+  },
+  {
+   "id": 220,
+   "en": "Has our liege's death... twisted you so...?\\n",
+   "pt": ""
+  },
+  {
+   "id": 221,
+   "en": "Has such grief truly driven you to madness?",
+   "pt": ""
+  },
+  {
+   "id": 222,
+   "en": "Call me a madman if you wish.\\n",
+   "pt": ""
+  },
+  {
+   "id": 223,
+   "en": "Your words have only rid me of all doubt.",
+   "pt": ""
+  },
+  {
+   "id": 224,
+   "en": "My only course is to continue onward!",
+   "pt": ""
+  },
+  {
+   "id": 225,
+   "en": "What... do you intend to do?",
+   "pt": ""
+  },
+  {
+   "id": 226,
+   "en": "It matters not to you. You shall rot in this\\n",
+   "pt": ""
+  },
+  {
+   "id": 227,
+   "en": "prison. Without your Akuruka, you have no escape.",
+   "pt": ""
+  },
+  {
+   "id": 228,
+   "en": "Do not think that you will ever see the sun's\\n",
+   "pt": ""
+  },
+  {
+   "id": 229,
+   "en": "light again.",
+   "pt": ""
+  },
+  {
+   "id": 230,
+   "en": "Stop... Vurai! Are you--You dare to--\\n",
+   "pt": ""
+  },
+  {
+   "id": 231,
+   "en": "Her Highness--Nghh...!",
+   "pt": ""
+  },
+  {
+   "id": 232,
+   "en": "Gah...! Hahh... hahh... hahh...",
+   "pt": ""
+  },
+  {
+   "id": 233,
+   "en": "The moment Vurai's footsteps pass, a collective\\n",
+   "pt": ""
+  },
+  {
+   "id": 234,
+   "en": "exhale escapes the entire group.",
+   "pt": ""
+  },
+  {
+   "id": 235,
+   "en": "Holy shit... that guy's scary as hell...",
+   "pt": ""
+  },
+  {
+   "id": 236,
+   "en": "Damn... That guy's a monster!",
+   "pt": ""
+  },
+  {
+   "id": 237,
+   "en": "Even just viewing him from afar makes my hair\\n",
+   "pt": ""
+  },
+  {
+   "id": 238,
+   "en": "stand on end...",
+   "pt": ""
+  },
+  {
+   "id": 239,
+   "en": "...",
+   "pt": ""
+  },
+  {
+   "id": 240,
+   "en": "Ahaha, you can let go of me now, Kuon...\\n",
+   "pt": ""
+  },
+  {
+   "id": 241,
+   "en": "I'll behave now.",
+   "pt": ""
+  },
+  {
+   "id": 242,
+   "en": "I'd rather not have to go head-to-head against\\n",
+   "pt": ""
+  },
+  {
+   "id": 243,
+   "en": "a guy like that...",
+   "pt": ""
+  },
+  {
+   "id": 244,
+   "en": "How long do you intend on keeping hold of me\\n",
+   "pt": ""
+  },
+  {
+   "id": 245,
+   "en": "like this?",
+   "pt": ""
+  },
+  {
+   "id": 246,
+   "en": "Right, I forgot I was holding her back.",
+   "pt": ""
+  },
+  {
+   "id": 247,
+   "en": "Oh, sorry.",
+   "pt": ""
+  },
+  {
+   "id": 248,
+   "en": "Forgot it was a person I was holding onto\\n",
+   "pt": ""
+  },
+  {
+   "id": 249,
+   "en": "and not just some pillar...",
+   "pt": ""
+  },
+  {
+   "id": 250,
+   "en": "...Rrrgh!",
+   "pt": ""
+  },
+  {
+   "id": 251,
+   "en": "GYAGH!?",
+   "pt": ""
+  },
+  {
+   "id": 252,
+   "en": "Haku!?",
+   "pt": ""
+  },
+  {
+   "id": 253,
+   "en": "You need to keep your voice down...",
+   "pt": ""
+  },
+  {
+   "id": 254,
+   "en": "Dear brother!",
+   "pt": ""
+  },
+  {
+   "id": 255,
+   "en": "Nekone!?",
+   "pt": ""
+  },
+  {
+   "id": 256,
+   "en": "Nekone jumps out from behind the pillar and\\n",
+   "pt": ""
+  },
+  {
+   "id": 257,
+   "en": "dashes toward Oshtor.",
+   "pt": ""
+  },
+  {
+   "id": 258,
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 259,
+   "en": "...!",
+   "pt": ""
+  },
+  {
+   "id": 260,
+   "en": "Shit!",
+   "pt": ""
+  },
+  {
+   "id": 261,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 262,
+   "en": "What the--!? What was that simpering little\\n",
+   "pt": ""
+  },
+  {
+   "id": 263,
+   "en": "voice!?",
+   "pt": ""
+  },
+  {
+   "id": 264,
+   "en": "Yamatan Soldier",
+   "pt": ""
+  },
+  {
+   "id": 265,
+   "en": "How did--Where did you all come from!?",
+   "pt": ""
+  },
+  {
+   "id": 266,
+   "en": "Uh-oh, looks like they found us...",
+   "pt": ""
+  },
+  {
+   "id": 267,
+   "en": "That idiot...",
+   "pt": ""
+  },
+  {
+   "id": 268,
+   "en": "We gotta move, boss! The little lady's in danger!",
+   "pt": ""
+  },
+  {
+   "id": 269,
+   "en": "Dammit! Everyone, positions!",
+   "pt": ""
+  }
+ ]
+}
